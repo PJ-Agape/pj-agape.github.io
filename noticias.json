@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T12:16:33.669Z",
+ "actualizado": "2026-11-28T20:31:03.078Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,76 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Líderes pentecostales: rezamos con el Papa y por él",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/lideres-pentecostales-vaticano-audiencia-leon-xiv-oracion.html",
+   "d": "2026-11-28T18:15:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/28/tom5369aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Pontífice recibió en audiencia, este sábado 28 de noviembre, a William Wilson, presidente de la Fraternidad Mundial Pentecostal (Pentecostal World…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Este ese el tema elegido por el Papa León XIV para la Cuaresma 2027",
+   "u": "https://www.ewtnnews.com/es/vaticano/tema-leon-xiv-cuaresma-2027",
+   "d": "2026-11-28T17:47:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/_RBK2788_uzmwir.jpg",
+   "r": "El mensaje para Cuaresma 2027 se basa en 2 Corintios 12,9 y en Magnifica humanitas."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Cardenal bendice lápices de 120 presos que rendirán examen de acceso a la universidad en Chile",
+   "u": "https://www.ewtnnews.com/es/mundo/america/cardenal-bendice-lapices-presos-chile",
+   "d": "2026-11-28T16:52:25.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Bendicion-lapices-Chomali-1_kkejpb.png",
+   "r": "En una cárcel de Santiago, el Cardenal Fernando Chomali bendijo los lápices de 120 presos que se preparan para la prueba de acceso a la universidad y les…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Las Fuerzas Armadas deben servir con respeto a la dignidad humana, dice el Papa",
+   "u": "https://www.ewtnnews.com/es/vaticano/fuerzas-armadas-dignidad-humana-leon",
+   "d": "2026-11-28T15:35:03.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Papa-Comisariado-Maritimo_z7v65q.jpg",
+   "r": "El Pontífice recibió en audiencia a los miembros del Cuerpo de Comisariado Militar Marítimo y sus familias, que este año llegó a su 150° aniversario."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León habla del diálogo interreligioso: La Verdad no es una idea, sino la Persona misma de Cristo",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-dialogo-interreligioso-verdad-cristo",
+   "d": "2026-11-28T14:14:35.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/_MAR3169_rav1o1.jpg",
+   "r": "El Papa León indicó que la búsqueda de la Verdad y la profesión de fe “nunca son motivo de odio, sino más bien caminos que se recorren juntos, con honestidad…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV a los comisarios marítimos: construyan la paz sirviendo al bien común",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-a-los-comisarios-maritimos-construyan-la-paz-sirviendo.html",
+   "d": "2026-11-28T12:10:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/28/2026-11-28-ufficiali-del-corpo-di-commissariato-militare-maritti/1795866467452.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa recibe a los oficiales del Cuerpo de Comisariado Militar Marítimo con motivo del 150.º aniversario de su fundación y les recuerda que el servicio de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "En Madrid beatificado Ignacio Aláez Vaquero y diez compañeros mártires",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/madrid-celebra-beatificacion-ignacio-alaez-vaquero-martires.html",
+   "d": "2026-11-28T12:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/28/24.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Ignacio Aláez Vaquero y diez compañeros seminaristas y familiares mártires del siglo XX fueron beatificados este 28 de noviembre en Madrid. El prefecto del…"
+  },
   {
    "src": "vatican",
    "fuente": "Vatican News",
@@ -172,16 +242,6 @@
    "r": "Después de años de adicción y desesperación, Andrew Foote logró la sobriedad, descubrió su fe, y pedaló hacia Tierra Santa tras una experiencia transformadora…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV saludó a capellanes taurinos y recibió un capote bordado en seda con su nombre",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-capellanes-taurinos-capote",
-   "d": "2026-11-27T15:03:59.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/PAPA_Capote_25N26_01VM_x1fxeo.jpg",
-   "r": "León XIV recibió el miércoles 25 de noviembre a un grupo de capellanes taurinos, presididos por la Infanta Elena, hermana del Rey Felipe VI, que buscan…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -190,16 +250,6 @@
    "d": "2026-11-27T14:57:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/agosto/27/IMG_5663.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Al alcanzar Mary’s Meals el hito de los cuatro mil millones de comidas servidas en las escuelas, su fundador, Magnus MacFarlane-Barrow, recuerda al niño de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV: El deporte ayuda a los jóvenes a salir del aislamiento digital",
-   "u": "https://www.ewtnnews.com/es/vaticano/deporte-ayuda-jovenes-aislamiento-digital",
-   "d": "2026-11-27T14:24:15.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/_MAT1760_cj9fa4.jpg",
-   "r": "León XIV destacó que el deporte es una de las actividades que más impulsa a los jóvenes a “salir” y “enfrentarse a la realidad física”."
   },
   {
    "src": "vatican",
@@ -220,56 +270,6 @@
    "d": "2026-11-27T13:45:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2019/10/30/000197_13032019.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El nuevo mandato trienal se prolongará hasta la aprobación de las cuentas del ejercicio 2028. «Agradecido por la confianza, un compromiso que debe renovarse…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La conversión que cambió su vida: entró ateo en la capilla que visitará León XIV y salió cristiano",
-   "u": "https://www.ewtnnews.com/es/vaticano/conversion-ateo-cristiano-leon-xiv",
-   "d": "2026-11-27T13:41:11.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/IMG_6128_1_yahibu.jpg",
-   "r": "La historia tuvo lugar en una de las capillas de la iglesia de Sant’Andrea delle Fratte, en Roma, que este viernes visita el Papa."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "IOR: revocada la resolución del Tribunal de Budapest",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/ior-revocada-la-resolucion-del-tribunal-de-budapest.html",
-   "d": "2026-11-27T13:27:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2019/08/10/FOTO%202%20Torrione%20di%20Niccol%C3%B2%20V,%20sede%20dello%20Ior.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La resolución del 21 de octubre, relativa a la inversión en el Fondo Kappa y a la operación vinculada al edificio de la antigua Bolsa de Budapest disponía el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Un Adviento al ritmo de Verdi y Puccini: regresa a España “Dios en la Ópera”",
-   "u": "https://www.ewtnnews.com/es/eventos/adviento-verdi-puccini-dios-opera",
-   "d": "2026-11-27T13:15:36.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/WhatsApp_Image_2026-11-27_at_14.04.56_hxs0yn.jpg",
-   "r": "Dios en la Ópera, el concierto que reunió cerca de 500 personas en su estreno el año pasado y llenó la antigua Mezquita y Catedral de Córdoba, vuelve a España…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Haití, nueva masacre de pandillas: se extiende la misión salvadoreña",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-11/haiti-nueva-masacre-de-pandillas-se-extiende-la-mision-salvado.html",
-   "d": "2026-11-27T13:06:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/11/24/20/1795547286033.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Al menos diez personas murieron y siete resultaron heridas en un ataque contra agricultores en el municipio de Kenscoff, cerca de Puerto Príncipe. El gobierno…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Castellaro: El Papa nos invita a preparar el corazón para acoger a Jesús",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/castellaro-el-papa-nos-invita-a-preparar-el-corazon-para-acoger.html",
-   "d": "2026-11-27T12:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/27/radio-vaticana.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Este viernes, 27 de noviembre, en nuestro programa Estudio 9 dialogamos con Juan Ignacio Castellaro, Coordinador de Comunicación de la Red Mundial de Oración…"
   },
   {
    "src": "diocesis",
