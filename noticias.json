@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T02:36:30.274Z",
+ "actualizado": "2026-11-29T12:31:28.055Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa pide en Adviento acallar los “ruidos externos” para escuchar la voz de Dios",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-adviento-acallar-ruidos-externos",
+   "d": "2026-11-29T11:07:48.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/_TEO7563_qaufnc.jpg",
+   "r": "Aseguró que el Adviento representa una “ocasión preciosa” para “detenernos y reflexionar sobre el significado auténtico de lo que nos sucede”."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El huracán León pasó como una brisa suave",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/el-huracan-leon-paso-como-una-brisa-suave.html",
+   "d": "2026-11-29T08:55:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/10/2026-11-10-viaggio-apostolico-in-argentina---trasferimento-e-sal/1794327012951.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Leer todo"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "San Saturnino, obispo y mártir, asesinado por invocar el nombre del Dios verdadero",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-29-de-noviembre-se-celebra-a-san-saturnino-obispo-de-tolosa",
+   "d": "2026-11-29T03:00:35.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/SanSaturnino_yhgsv3.jpg",
+   "r": "Cada 29 de noviembre la Iglesia Católica celebra a San Saturnino, obispo de Tolosa (Toulouse), Galia (actual Francia) en el siglo III, fallecido alrededor del…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Con el Primer Domingo de Adviento se inicia el Año Litúrgico 2026-2027: “¡Velen y estén preparados!”",
+   "u": "https://www.ewtnnews.com/es/mundo/con-el-primer-domingo-de-adviento-inicia-el-nuevo-ano-liturgico-2022-2023",
+   "d": "2026-11-29T03:00:19.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/PrimerDomingoAdviento26_1_a3yhq7.jpg",
+   "r": "El Primer Domingo de Adviento da inicio a un Nuevo Año Litúrgico para la Iglesia Católica."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -192,26 +232,6 @@
    "r": "Durante su visita a la basílica, situada en el centro de Roma, León XIV se reunió en dos ocasiones distintas con los grupos presentes en la parroquia y con el…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Sacerdote nicaragüense exiliado agradece a obispos centroamericanos “por no callar”",
-   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-nicaraguense-agradece-obispos-centroamericanos",
-   "d": "2026-11-27T18:49:13.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/whatsapp-image-2023-12-08-at-9.14.41-am-2.webp",
-   "r": "Un sacerdote nicaragüense exiliado agradeció a los obispos centroamericanos por su carta de solidaridad y cercanía espiritual con los presbíteros expulsados…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Papa León XIV en santuario de Roma: \"La fe debe hacerse caridad\"",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-en-santuario-romano-la-fe-debe-hacerse-caridad",
-   "d": "2026-11-27T17:41:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/WhatsApp_Image_2026-11-27_at_8.36.26_AM_wwz7ul.jpg",
-   "r": "En una parroquia de Roma, el Papa exhortó a la comunidad a servir a personas que frecuentemente pasan desapercibidas: los pobres, los ancianos y los…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -232,16 +252,6 @@
    "r": "Hoy se conmemora a la Virgen María de la Medalla Milagrosa, una advocación que llevó al Papa León XIV a trasladarse a la Iglesia de San Andrés de las Fratte,…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Vaticano nombra tres nuevos comisarios para supervisar a los Heraldos del Evangelio",
-   "u": "https://www.ewtnnews.com/es/vaticano/vaticano-nombra-comisarios-heraldos-evangelio",
-   "d": "2026-11-27T16:39:38.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/PXL_20260730_152101772_hhtse3.jpg",
-   "r": "La asociación pontificia laical había sido impedida previamente de ordenar nuevos sacerdotes durante los últimos 7 años."
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -260,16 +270,6 @@
    "d": "2026-11-27T14:57:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/agosto/27/IMG_5663.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Al alcanzar Mary’s Meals el hito de los cuatro mil millones de comidas servidas en las escuelas, su fundador, Magnus MacFarlane-Barrow, recuerda al niño de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Ucrania, la luz de los pesebres en la oscuridad de la guerra",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/ucrania-la-luz-de-los-pesebres-en-la-oscuridad-de-la-guerra.html",
-   "d": "2026-11-27T14:15:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/23/i-giovani-di-zhytomyr-al-lavoro-sul-presepe-2026.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La iniciativa de un grupo de jóvenes de Zhytomyr, que producen y venden figuras de la Natividad para autofinanciarse el viaje a la JMJ de Seúl: no son solo…"
   },
   {
    "src": "diocesis",
