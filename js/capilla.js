@@ -367,7 +367,7 @@ function wheelHTML(mk, my, now) {
     { k: "cancionero", t: "Cancionero", go: [["Entrar", "#/cancionero"]] },
     { k: "intenciones", t: "Intenciones", go: [["Entrar", () => { if (!altarOpen) setAltar(true); setTimeout(scrollTo("cap-velas"), 60); }]] },
   ];
-  return `<div class="cg" role="list">${wheelItems.map((x, i) => `<button class="cg-it" data-cg="${i}" role="listitem" aria-label="${esc(x.t)}">
+  return `<div class="cg" role="list">${wheelItems.map((x, i) => `<button class="cg-it" data-cg="${i}" role="listitem" aria-label="${esc(x.t)}"${x.k === "lampara" ? " hidden" : ""}>
       <span class="cg-ico">${WICO[x.k]}</span><span class="cg-lbl">${esc(x.t)}</span></button>`).join("")}</div>
     <div class="cg-more" id="cgMore" hidden></div>`;
 }
@@ -418,6 +418,8 @@ export function view(opt = {}) {
     paintVelas();
   });
   ctx.onAfterRender(() => { wheelInit(); });
+  // Lámpara aparece cuando hay al menos una ficha revisada (el administrador la ve siempre)
+  ctx.onAfterRender(() => { import("./lampara.js").then((m) => m.mostrar()).then((ok) => { const b = document.querySelector('.cg-it[aria-label="Lámpara"]'); if (b && ok) b.hidden = false; }).catch(() => {}); });
   // El saludo de buenos días para compartir: se carga aparte para no demorar la Capilla
   ctx.onAfterRender(() => { import("./saludos.js").then((m) => m.capillaHTML()).then((h) => { const b = document.getElementById("capSaludo"); if (b && h) b.innerHTML = h; }).catch(() => {}); });
   const row = (attrs, ico, t, sub) => `<${attrs.startsWith("href") ? "a" : "button"} class="cap-row" ${attrs}>

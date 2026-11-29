@@ -5574,3 +5574,4 @@ dialog.cv-dlg::backdrop { background: rgba(15, 12, 28, .18); backdrop-filter: no
   body.lam-print .lam-frase { background: #fff7dc; }
   body.lam-print .lam-ficha::after { content: "Lámpara · agAPPe, Pastoral Juvenil Ágape · pj-agape.github.io"; display: block; margin-top: 12mm; font-size: 9pt; color: #555; }
 }
+.cg-it[hidden] { display: none !important; }

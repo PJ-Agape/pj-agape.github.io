@@ -231,6 +231,11 @@ async function pintarHoy() {
       <div class="row-wrap" style="gap:8px"><a class="btn btn-primary btn-sm" href="#/lampara/${esc(p.id)}">Estudiar este Evangelio</a><a class="btn btn-ghost btn-sm" href="#/oracion">${icon("flame")} Ir a la Capilla</a></div></section>`
     : `<p class="lam-hoy-sin small muted">El Evangelio de hoy es ${esc(cita)}. Todavía no tiene ficha · <a href="#/oracion">Ir a la Capilla</a></p>`;
 }
+// Para la Capilla: ¿se muestra Lámpara? Sí, si hay alguna ficha revisada o si es el administrador.
+export async function mostrar() {
+  if (!(await cargar())) return false;
+  return admin() || indice.pasajes.some((p) => revisada("pasaje", p)) || libros.libros.some((l) => revisada("libro", l));
+}
 // Para la Capilla: enlace bajo el Evangelio del día cuando ese pasaje tiene ficha revisada.
 export async function capillaLink(cita) {
   if (!cita || !(await cargar())) return "";
