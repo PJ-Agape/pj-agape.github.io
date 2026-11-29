@@ -1,0 +1,1989 @@
+{
+ "version": 1,
+ "nota": "Fichas de libro de Lámpara. Solo se muestran las que tienen estado «revisado».",
+ "biblia": {
+  "nombre": "El Libro del Pueblo de Dios",
+  "sitio": "vatican.va",
+  "url": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM"
+ },
+ "libros": [
+  {
+   "id": "gn",
+   "n": "Génesis",
+   "abr": [
+    "gn",
+    "gen",
+    "génesis"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Pentateuco",
+   "orden": 1,
+   "cap": 50,
+   "autor": "Tradición de Israel, reunida y puesta por escrito por varios autores; la tradición la atribuía a Moisés.",
+   "fecha": "Redacción final hacia los siglos VI-V a. C., con tradiciones mucho más antiguas.",
+   "dest": "El pueblo de Israel, sobre todo después del destierro en Babilonia.",
+   "genero": "Relatos de los orígenes (cap. 1-11), con lenguaje simbólico, e historias de los patriarcas (cap. 12-50).",
+   "contexto": "Israel vuelve del destierro y se pregunta quién es y de dónde viene; estos relatos responden desde la fe en un Dios creador y fiel.",
+   "resumen": "Dios crea todo bueno y hace al ser humano a su imagen. Ante el pecado no se rinde: elige a Abraham y comienza una historia de promesa.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ex",
+   "n": "Éxodo",
+   "abr": [
+    "ex",
+    "éx",
+    "exodo",
+    "éxodo"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Pentateuco",
+   "orden": 2,
+   "cap": 40,
+   "autor": "Tradición de Israel con varias fuentes; atribuido por la tradición a Moisés.",
+   "fecha": "Redacción final hacia los siglos VI-V a. C.",
+   "dest": "El pueblo de Israel, que recuerda su liberación.",
+   "genero": "Relato épico de liberación, con leyes y textos de culto.",
+   "contexto": "Recuerda la salida de Egipto y la Alianza en el Sinaí, el corazón de la fe de Israel.",
+   "resumen": "Dios escucha el clamor de su pueblo esclavo y lo libera por medio de Moisés. En el Sinaí sella con él una Alianza y le da su Ley.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lv",
+   "n": "Levítico",
+   "abr": [
+    "lv",
+    "lev",
+    "levitico",
+    "levítico"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Pentateuco",
+   "orden": 3,
+   "cap": 27,
+   "autor": "Ambientes sacerdotales de Jerusalén.",
+   "fecha": "Redacción final hacia los siglos VI-V a. C.",
+   "dest": "Sacerdotes y el pueblo que celebra el culto.",
+   "genero": "Legislación ritual y de santidad.",
+   "contexto": "Ordena la vida del pueblo en torno al culto y a la pureza, después del destierro.",
+   "resumen": "Enseña cómo vivir como pueblo consagrado a Dios. Su centro es una llamada: «Sean santos, porque yo soy santo».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "nm",
+   "n": "Números",
+   "abr": [
+    "nm",
+    "num",
+    "números",
+    "numeros"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Pentateuco",
+   "orden": 4,
+   "cap": 36,
+   "autor": "Tradiciones de Israel reunidas por redactores sacerdotales.",
+   "fecha": "Redacción final hacia los siglos VI-V a. C.",
+   "dest": "El pueblo de Israel.",
+   "genero": "Relato con censos, leyes y episodios del camino.",
+   "contexto": "Cuenta los cuarenta años del pueblo en el desierto, entre el Sinaí y la tierra prometida.",
+   "resumen": "El pueblo camina por el desierto entre quejas y rebeldías. Dios sigue guiándolo y lo prepara para entrar en la tierra.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "dt",
+   "n": "Deuteronomio",
+   "abr": [
+    "dt",
+    "deut",
+    "deuteronomio"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Pentateuco",
+   "orden": 5,
+   "cap": 34,
+   "autor": "Círculos de escribas y levitas de Judá; presentado como discurso de Moisés.",
+   "fecha": "Núcleo del siglo VII a. C. (reforma del rey Josías), completado en el destierro.",
+   "dest": "Israel, llamado a renovar su fidelidad.",
+   "genero": "Discursos de exhortación con leyes.",
+   "contexto": "Relee la Ley para un pueblo que corría el riesgo de olvidar a su Dios.",
+   "resumen": "Moisés, antes de morir, recuerda al pueblo lo que Dios hizo. Lo invita a elegir la vida: amar a Dios con todo el corazón.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "jos",
+   "n": "Josué",
+   "abr": [
+    "jos",
+    "josue",
+    "josué"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 6,
+   "cap": 24,
+   "autor": "Escuela deuteronomista.",
+   "fecha": "Redacción final durante el destierro (siglo VI a. C.), con tradiciones antiguas.",
+   "dest": "Israel, que relee su historia.",
+   "genero": "Relato histórico-teológico.",
+   "contexto": "Presenta la entrada en la tierra prometida como cumplimiento de la promesa de Dios.",
+   "resumen": "Josué guía al pueblo para entrar en Canaán. La tierra es un don de Dios que se conserva siendo fieles a la Alianza.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "jue",
+   "n": "Jueces",
+   "abr": [
+    "jue",
+    "jc",
+    "jueces"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 7,
+   "cap": 21,
+   "autor": "Escuela deuteronomista.",
+   "fecha": "Redacción final hacia el siglo VI a. C.",
+   "dest": "Israel, que relee su historia.",
+   "genero": "Relatos de héroes con una lectura teológica.",
+   "contexto": "Época anterior a los reyes, cuando las tribus vivían dispersas y amenazadas.",
+   "resumen": "Se repite un ciclo: el pueblo se aleja de Dios, sufre, clama y Dios le envía un libertador. Gedeón, Débora y Sansón son algunos de ellos.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "rt",
+   "n": "Rut",
+   "abr": [
+    "rt",
+    "rut"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 8,
+   "cap": 4,
+   "autor": "Autor desconocido.",
+   "fecha": "Probablemente después del destierro (siglos V-IV a. C.).",
+   "dest": "El pueblo de Israel.",
+   "genero": "Relato breve, en forma de cuento.",
+   "contexto": "Muestra la bondad de una extranjera en tiempos en que se discutía la relación con otros pueblos.",
+   "resumen": "Rut, una moabita, es fiel a su suegra Noemí y a su Dios. Llega a ser bisabuela del rey David.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "1sm",
+   "n": "1 Samuel",
+   "abr": [
+    "1sm",
+    "1 sm",
+    "1sam",
+    "1 sam",
+    "1 samuel",
+    "i samuel"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 9,
+   "cap": 31,
+   "autor": "Escuela deuteronomista, con fuentes antiguas.",
+   "fecha": "Redacción final hacia el siglo VI a. C.",
+   "dest": "Israel, que relee su historia.",
+   "genero": "Relato histórico-teológico.",
+   "contexto": "El paso de los jueces a la monarquía en Israel.",
+   "resumen": "Samuel es el último juez y el profeta que unge a los primeros reyes. Saúl fracasa y Dios elige a David, un joven pastor.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "2sm",
+   "n": "2 Samuel",
+   "abr": [
+    "2sm",
+    "2 sm",
+    "2sam",
+    "2 sam",
+    "2 samuel",
+    "ii samuel"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 10,
+   "cap": 24,
+   "autor": "Escuela deuteronomista, con fuentes antiguas.",
+   "fecha": "Redacción final hacia el siglo VI a. C.",
+   "dest": "Israel, que relee su historia.",
+   "genero": "Relato histórico-teológico.",
+   "contexto": "El reinado de David, alrededor del año 1000 a. C.",
+   "resumen": "David reina en Jerusalén y recibe la promesa de que su dinastía durará para siempre. También se narran su pecado y su arrepentimiento.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "1re",
+   "n": "1 Reyes",
+   "abr": [
+    "1re",
+    "1 re",
+    "1r",
+    "1 reyes",
+    "i reyes",
+    "1 rey"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 11,
+   "cap": 22,
+   "autor": "Escuela deuteronomista.",
+   "fecha": "Redacción final durante el destierro (siglo VI a. C.).",
+   "dest": "Israel en el destierro.",
+   "genero": "Relato histórico-teológico.",
+   "contexto": "Desde Salomón hasta la división del reino y los primeros reyes del norte y del sur.",
+   "resumen": "Salomón construye el Templo, pero el reino se divide tras su muerte. Aparece el profeta Elías, defensor del único Dios.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "2re",
+   "n": "2 Reyes",
+   "abr": [
+    "2re",
+    "2 re",
+    "2r",
+    "2 reyes",
+    "ii reyes",
+    "2 rey"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 12,
+   "cap": 25,
+   "autor": "Escuela deuteronomista.",
+   "fecha": "Redacción final durante el destierro (siglo VI a. C.).",
+   "dest": "Israel en el destierro.",
+   "genero": "Relato histórico-teológico.",
+   "contexto": "Desde Eliseo hasta la caída de Samaría (722 a. C.) y de Jerusalén (587 a. C.).",
+   "resumen": "Los reinos de Israel y Judá caen por su infidelidad. Aun así, el libro termina con una pequeña luz de esperanza.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "1cr",
+   "n": "1 Crónicas",
+   "abr": [
+    "1cr",
+    "1 cr",
+    "1 cro",
+    "1 crónicas",
+    "1 cronicas",
+    "i crónicas"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 13,
+   "cap": 29,
+   "autor": "El Cronista, un autor ligado al Templo.",
+   "fecha": "Hacia el siglo IV a. C.",
+   "dest": "La comunidad de Jerusalén después del destierro.",
+   "genero": "Historia religiosa, con genealogías.",
+   "contexto": "Relee la historia de Israel desde Adán hasta David, poniendo al centro el Templo y el culto.",
+   "resumen": "Presenta a David como el rey que prepara el Templo y el culto. Es una lectura creyente de la historia para alentar a la comunidad.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "2cr",
+   "n": "2 Crónicas",
+   "abr": [
+    "2cr",
+    "2 cr",
+    "2 cro",
+    "2 crónicas",
+    "2 cronicas",
+    "ii crónicas"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 14,
+   "cap": 36,
+   "autor": "El Cronista.",
+   "fecha": "Hacia el siglo IV a. C.",
+   "dest": "La comunidad de Jerusalén después del destierro.",
+   "genero": "Historia religiosa.",
+   "contexto": "Desde Salomón hasta el decreto de Ciro, que permite volver del destierro.",
+   "resumen": "Narra los reyes de Judá según su fidelidad al Templo y a la Ley. Termina con la invitación a volver y reconstruir.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "esd",
+   "n": "Esdras",
+   "abr": [
+    "esd",
+    "esdras"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 15,
+   "cap": 10,
+   "autor": "Probablemente el Cronista o su escuela.",
+   "fecha": "Siglo IV a. C.",
+   "dest": "La comunidad que volvió del destierro.",
+   "genero": "Relato histórico con documentos y memorias.",
+   "contexto": "El regreso de Babilonia y la reconstrucción del Templo, a partir del 538 a. C.",
+   "resumen": "Los desterrados vuelven y reconstruyen el Templo. Esdras, sacerdote y escriba, renueva la vida del pueblo según la Ley.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "neh",
+   "n": "Nehemías",
+   "abr": [
+    "neh",
+    "ne",
+    "nehemías",
+    "nehemias"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 16,
+   "cap": 13,
+   "autor": "Memorias de Nehemías reunidas por el Cronista o su escuela.",
+   "fecha": "Siglo IV a. C.",
+   "dest": "La comunidad de Jerusalén.",
+   "genero": "Memorias y relato histórico.",
+   "contexto": "La reconstrucción de las murallas de Jerusalén en el siglo V a. C.",
+   "resumen": "Nehemías anima al pueblo a reconstruir las murallas de Jerusalén. Esdras lee la Ley y el pueblo renueva la Alianza.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "tb",
+   "n": "Tobías",
+   "abr": [
+    "tb",
+    "tob",
+    "tobías",
+    "tobias"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 17,
+   "cap": 14,
+   "autor": "Autor judío desconocido.",
+   "fecha": "Hacia el siglo II a. C.",
+   "dest": "Judíos que vivían fuera de su tierra.",
+   "genero": "Relato edificante, en forma de novela.",
+   "contexto": "Familias judías que intentan vivir su fe en medio de otros pueblos.",
+   "resumen": "Tobit, un hombre justo, sufre; su hijo Tobías viaja acompañado por el ángel Rafael. Dios cuida a los que confían en Él.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "jdt",
+   "n": "Judit",
+   "abr": [
+    "jdt",
+    "judit"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 18,
+   "cap": 16,
+   "autor": "Autor judío desconocido.",
+   "fecha": "Hacia el siglo II a. C.",
+   "dest": "Judíos en tiempos de persecución.",
+   "genero": "Relato edificante, con personajes simbólicos.",
+   "contexto": "Escrito para dar ánimo cuando la fe del pueblo estaba amenazada.",
+   "resumen": "Judit, una viuda valiente, salva a su pueblo con su fe y su astucia. Dios actúa a través de los pequeños.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "est",
+   "n": "Ester",
+   "abr": [
+    "est",
+    "ester"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 19,
+   "cap": 10,
+   "autor": "Autor judío desconocido; el texto griego agrega partes.",
+   "fecha": "Hacia los siglos IV-II a. C.",
+   "dest": "Judíos en la diáspora.",
+   "genero": "Relato edificante.",
+   "contexto": "Ambientado en la corte persa; explica el origen de la fiesta de Purim.",
+   "resumen": "La reina Ester arriesga su vida para salvar a su pueblo de la destrucción. Dios guía la historia aunque parezca escondido.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "1mac",
+   "n": "1 Macabeos",
+   "abr": [
+    "1mac",
+    "1 mac",
+    "1m",
+    "1 macabeos",
+    "i macabeos"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 20,
+   "cap": 16,
+   "autor": "Autor judío de Palestina.",
+   "fecha": "Hacia el año 100 a. C.",
+   "dest": "El pueblo judío.",
+   "genero": "Historia.",
+   "contexto": "La rebelión de los Macabeos contra el rey Antíoco IV, que quería imponer la cultura y los dioses griegos (siglo II a. C.).",
+   "resumen": "Matatías y sus hijos defienden la fe y la Ley contra la persecución. Recupera el Templo, origen de la fiesta de la Dedicación.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "2mac",
+   "n": "2 Macabeos",
+   "abr": [
+    "2mac",
+    "2 mac",
+    "2m",
+    "2 macabeos",
+    "ii macabeos"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros históricos",
+   "orden": 21,
+   "cap": 15,
+   "autor": "Autor judío que resume una obra mayor de Jasón de Cirene.",
+   "fecha": "Hacia el año 120 a. C.",
+   "dest": "Judíos de Egipto y de otras regiones.",
+   "genero": "Historia con fines de exhortación.",
+   "contexto": "La misma persecución del siglo II a. C., contada para alentar la fidelidad.",
+   "resumen": "Narra mártires como Eleazar y la madre con sus siete hijos. Afirma la fe en la resurrección y la oración por los difuntos.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "jb",
+   "n": "Job",
+   "abr": [
+    "jb",
+    "job"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros sapienciales",
+   "orden": 22,
+   "cap": 42,
+   "autor": "Sabio israelita desconocido.",
+   "fecha": "Hacia los siglos V-IV a. C.",
+   "dest": "Creyentes que se preguntan por el sufrimiento.",
+   "genero": "Poema dramático, con prólogo y epílogo en prosa.",
+   "contexto": "Discute la idea de que el sufrimiento es siempre castigo por el pecado.",
+   "resumen": "Job, un hombre justo, lo pierde todo y discute con sus amigos y con Dios. Al final se encuentra con Dios y descubre su misterio.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "sal",
+   "n": "Salmos",
+   "abr": [
+    "sal",
+    "salmo",
+    "salmos",
+    "sl",
+    "ps"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros sapienciales",
+   "orden": 23,
+   "cap": 150,
+   "autor": "Muchos autores; la tradición atribuye gran parte a David.",
+   "fecha": "Compuestos a lo largo de varios siglos, hasta el siglo III a. C.",
+   "dest": "El pueblo que reza, en el Templo y en la vida diaria.",
+   "genero": "Poesía y oración: alabanza, súplica, acción de gracias y lamento.",
+   "contexto": "Fue el libro de oración de Israel y de Jesús, y hoy lo es de la Iglesia.",
+   "resumen": "Ciento cincuenta oraciones que ponen en palabras toda la vida: la alegría, el miedo, la culpa y la confianza.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "prov",
+   "n": "Proverbios",
+   "abr": [
+    "prov",
+    "pr",
+    "proverbios"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros sapienciales",
+   "orden": 24,
+   "cap": 31,
+   "autor": "Colecciones de sabios; la tradición las atribuye a Salomón.",
+   "fecha": "Colecciones de varios siglos; edición final hacia el siglo V a. C.",
+   "dest": "Jóvenes y todo el que quiere vivir bien.",
+   "genero": "Dichos y enseñanzas sapienciales.",
+   "contexto": "Recoge la sabiduría práctica de Israel y de otros pueblos.",
+   "resumen": "Consejos breves para la vida diaria: el trabajo, las palabras, la familia y la amistad. El principio de la sabiduría es respetar a Dios.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ecl",
+   "n": "Eclesiastés (Qohélet)",
+   "abr": [
+    "ecl",
+    "qo",
+    "qoh",
+    "eclesiastés",
+    "eclesiastes",
+    "qohélet",
+    "qohelet"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros sapienciales",
+   "orden": 25,
+   "cap": 12,
+   "autor": "Un sabio llamado Qohélet («el que habla en la asamblea»).",
+   "fecha": "Hacia el siglo III a. C.",
+   "dest": "Lectores reflexivos.",
+   "genero": "Reflexión sapiencial.",
+   "contexto": "Se pregunta por el sentido de la vida en una época de crisis de las respuestas tradicionales.",
+   "resumen": "«Vanidad de vanidades»: todo pasa. Invita a disfrutar con sencillez lo que Dios da y a respetarlo.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "cant",
+   "n": "Cantar de los Cantares",
+   "abr": [
+    "cant",
+    "ct",
+    "cantar",
+    "cantares",
+    "cantar de los cantares"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros sapienciales",
+   "orden": 26,
+   "cap": 8,
+   "autor": "Autor desconocido; atribuido a Salomón.",
+   "fecha": "Redacción final hacia el siglo IV a. C.",
+   "dest": "El pueblo de Israel.",
+   "genero": "Poesía amorosa.",
+   "contexto": "Poemas sobre el amor entre un hombre y una mujer.",
+   "resumen": "Celebra la belleza del amor humano. La tradición judía y cristiana lo lee también como imagen del amor de Dios por su pueblo.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "sab",
+   "n": "Sabiduría",
+   "abr": [
+    "sab",
+    "sb",
+    "sabiduría",
+    "sabiduria"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros sapienciales",
+   "orden": 27,
+   "cap": 19,
+   "autor": "Judío de Alejandría; presentado como Salomón.",
+   "fecha": "Hacia el siglo I a. C.",
+   "dest": "Judíos que vivían en medio de la cultura griega.",
+   "genero": "Exhortación sapiencial.",
+   "contexto": "Busca mostrar que la fe de Israel es la verdadera sabiduría.",
+   "resumen": "Invita a buscar la sabiduría, que viene de Dios. Afirma que las almas de los justos están en las manos de Dios.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "eclo",
+   "n": "Eclesiástico (Sirácida)",
+   "abr": [
+    "eclo",
+    "si",
+    "sir",
+    "eclesiástico",
+    "eclesiastico",
+    "sirácida",
+    "siracida",
+    "ben sira"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros sapienciales",
+   "orden": 28,
+   "cap": 51,
+   "autor": "Jesús Ben Sirá, sabio de Jerusalén; traducido al griego por su nieto.",
+   "fecha": "Hacia el año 180 a. C.",
+   "dest": "Jóvenes y familias judías.",
+   "genero": "Enseñanza sapiencial.",
+   "contexto": "Defiende la fe de Israel frente a la influencia de la cultura griega.",
+   "resumen": "Consejos sobre la vida familiar, la amistad y el trabajo. Termina con un elogio de los antepasados que fueron fieles.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "is",
+   "n": "Isaías",
+   "abr": [
+    "is",
+    "isa",
+    "isaías",
+    "isaias"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 29,
+   "cap": 66,
+   "autor": "El profeta Isaías (siglo VIII a. C.) y discípulos posteriores.",
+   "fecha": "Desde el siglo VIII hasta después del destierro (siglos VI-V a. C.).",
+   "dest": "Judá y Jerusalén; después, los desterrados y los que regresan.",
+   "genero": "Oráculos proféticos y poesía.",
+   "contexto": "Abarca tres épocas: las amenazas de Asiria, el destierro en Babilonia y el regreso.",
+   "resumen": "Anuncia la santidad de Dios y llama a la conversión. Promete un Mesías y consuela al pueblo: «Consuelen a mi pueblo».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "jer",
+   "n": "Jeremías",
+   "abr": [
+    "jer",
+    "jr",
+    "jeremías",
+    "jeremias"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 30,
+   "cap": 52,
+   "autor": "El profeta Jeremías y su secretario Baruc.",
+   "fecha": "Fines del siglo VII y comienzos del VI a. C.",
+   "dest": "Judá y Jerusalén.",
+   "genero": "Oráculos, relatos y confesiones personales.",
+   "contexto": "Profetizó antes y durante la caída de Jerusalén en el 587 a. C.",
+   "resumen": "Jeremías sufre por anunciar la verdad. Promete una Alianza nueva, escrita en el corazón.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lam",
+   "n": "Lamentaciones",
+   "abr": [
+    "lam",
+    "lm",
+    "lamentaciones"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 31,
+   "cap": 5,
+   "autor": "Autor desconocido; atribuido a Jeremías.",
+   "fecha": "Poco después del 587 a. C.",
+   "dest": "El pueblo que llora la destrucción.",
+   "genero": "Poesía de lamento.",
+   "contexto": "Llora la destrucción de Jerusalén y del Templo.",
+   "resumen": "Cinco poemas de dolor por la ciudad destruida. En medio del llanto aparece la confianza: el amor del Señor no se acaba.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "bar",
+   "n": "Baruc",
+   "abr": [
+    "bar",
+    "ba",
+    "baruc"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 32,
+   "cap": 6,
+   "autor": "Atribuido a Baruc, secretario de Jeremías; probablemente varios autores posteriores.",
+   "fecha": "Entre los siglos III y II a. C.",
+   "dest": "Judíos dispersos.",
+   "genero": "Oración, poema sapiencial y exhortación.",
+   "contexto": "Escrito para comunidades judías fuera de su tierra. El capítulo 6 es la Carta de Jeremías.",
+   "resumen": "Confiesa los pecados del pueblo, alaba la sabiduría y anuncia que Jerusalén volverá a alegrarse.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ez",
+   "n": "Ezequiel",
+   "abr": [
+    "ez",
+    "ezequiel"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 33,
+   "cap": 48,
+   "autor": "El profeta Ezequiel, sacerdote, y sus discípulos.",
+   "fecha": "Siglo VI a. C.",
+   "dest": "Los desterrados en Babilonia.",
+   "genero": "Oráculos y visiones simbólicas.",
+   "contexto": "Profetizó entre los desterrados, antes y después de la caída de Jerusalén.",
+   "resumen": "Con visiones fuertes, anuncia el juicio y luego la esperanza. Dios dará un corazón nuevo y hará revivir los huesos secos.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "dn",
+   "n": "Daniel",
+   "abr": [
+    "dn",
+    "dan",
+    "daniel"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 34,
+   "cap": 14,
+   "autor": "Autor judío desconocido; las partes griegas, de otros autores.",
+   "fecha": "Hacia el año 165 a. C.",
+   "dest": "Judíos perseguidos por Antíoco IV.",
+   "genero": "Relatos edificantes y escritos apocalípticos.",
+   "contexto": "Ambientado en Babilonia, pero escrito para alentar en la persecución del siglo II a. C.",
+   "resumen": "Daniel y sus amigos se mantienen fieles en tierra extraña. Sus visiones anuncian que Dios vencerá y dará el Reino a un «Hijo de hombre».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "os",
+   "n": "Oseas",
+   "abr": [
+    "os",
+    "oseas"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 35,
+   "cap": 14,
+   "autor": "El profeta Oseas y su escuela.",
+   "fecha": "Siglo VIII a. C.",
+   "dest": "El reino del norte (Israel).",
+   "genero": "Oráculos proféticos.",
+   "contexto": "Profetizó antes de la caída de Samaría, en el 722 a. C.",
+   "resumen": "Usa la imagen del matrimonio: el pueblo es infiel, pero Dios lo sigue amando. «Quiero amor y no sacrificios».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "jl",
+   "n": "Joel",
+   "abr": [
+    "jl",
+    "joel"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 36,
+   "cap": 4,
+   "autor": "El profeta Joel.",
+   "fecha": "Probablemente siglos V-IV a. C.",
+   "dest": "Judá y Jerusalén.",
+   "genero": "Oráculos proféticos.",
+   "contexto": "Una plaga de langostas se vuelve signo del día del Señor.",
+   "resumen": "Llama a la conversión: «Desgarren su corazón y no sus vestidos». Promete derramar el Espíritu sobre todos.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "am",
+   "n": "Amós",
+   "abr": [
+    "am",
+    "amos",
+    "amós"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 37,
+   "cap": 9,
+   "autor": "El profeta Amós, pastor de Técoa, y su escuela.",
+   "fecha": "Siglo VIII a. C.",
+   "dest": "El reino del norte (Israel).",
+   "genero": "Oráculos proféticos.",
+   "contexto": "Época de riqueza para unos pocos e injusticia para los pobres.",
+   "resumen": "Denuncia con fuerza la injusticia y el culto vacío. «Que corra el derecho como el agua».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "abd",
+   "n": "Abdías",
+   "abr": [
+    "abd",
+    "ab",
+    "abdías",
+    "abdias"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 38,
+   "cap": 1,
+   "autor": "El profeta Abdías.",
+   "fecha": "Siglo VI a. C.",
+   "dest": "Judá.",
+   "genero": "Oráculo profético.",
+   "contexto": "Edom se aprovechó de la caída de Jerusalén.",
+   "resumen": "Es el libro más breve del Antiguo Testamento. Anuncia el juicio sobre Edom y la restauración del pueblo.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "jon",
+   "n": "Jonás",
+   "abr": [
+    "jon",
+    "jonás",
+    "jonas"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 39,
+   "cap": 4,
+   "autor": "Autor desconocido.",
+   "fecha": "Después del destierro (siglos V-IV a. C.).",
+   "dest": "El pueblo de Israel.",
+   "genero": "Relato didáctico, con ironía.",
+   "contexto": "Cuestiona a quienes creían que Dios solo ama a Israel.",
+   "resumen": "Jonás huye de la misión, pero Dios lo lleva a Nínive, que se convierte. Dios es compasivo con todos los pueblos.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "miq",
+   "n": "Miqueas",
+   "abr": [
+    "miq",
+    "mi",
+    "miqueas"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 40,
+   "cap": 7,
+   "autor": "El profeta Miqueas y sus continuadores.",
+   "fecha": "Siglo VIII a. C., con añadidos posteriores.",
+   "dest": "Judá y Jerusalén.",
+   "genero": "Oráculos proféticos.",
+   "contexto": "Contemporáneo de Isaías; defiende a los campesinos pobres.",
+   "resumen": "Anuncia que de Belén saldrá el que gobernará a Israel. Resume lo que Dios pide: practicar la justicia, amar la bondad y caminar humildemente.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "nah",
+   "n": "Nahúm",
+   "abr": [
+    "nah",
+    "na",
+    "nahum",
+    "nahúm"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 41,
+   "cap": 3,
+   "autor": "El profeta Nahúm.",
+   "fecha": "Fines del siglo VII a. C.",
+   "dest": "Judá.",
+   "genero": "Poesía profética.",
+   "contexto": "Celebra la caída de Nínive, capital del imperio asirio, en el 612 a. C.",
+   "resumen": "Anuncia que el opresor caerá. Dios es refugio para los que confían en Él.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "hab",
+   "n": "Habacuc",
+   "abr": [
+    "hab",
+    "ha",
+    "habacuc"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 42,
+   "cap": 3,
+   "autor": "El profeta Habacuc.",
+   "fecha": "Fines del siglo VII a. C.",
+   "dest": "Judá.",
+   "genero": "Diálogo con Dios y salmo.",
+   "contexto": "La amenaza de los babilonios.",
+   "resumen": "El profeta pregunta a Dios por qué permite la violencia. Dios responde: «El justo vivirá por su fe».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "sof",
+   "n": "Sofonías",
+   "abr": [
+    "sof",
+    "so",
+    "sofonías",
+    "sofonias"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 43,
+   "cap": 3,
+   "autor": "El profeta Sofonías.",
+   "fecha": "Siglo VII a. C.",
+   "dest": "Judá y Jerusalén.",
+   "genero": "Oráculos proféticos.",
+   "contexto": "Antes de la reforma del rey Josías.",
+   "resumen": "Anuncia el día del Señor y un pueblo humilde y pobre que confía en Dios. «Alégrate, hija de Sión».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ag",
+   "n": "Ageo",
+   "abr": [
+    "ag",
+    "ageo"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 44,
+   "cap": 2,
+   "autor": "El profeta Ageo.",
+   "fecha": "Año 520 a. C.",
+   "dest": "Los que volvieron del destierro.",
+   "genero": "Oráculos proféticos.",
+   "contexto": "La reconstrucción del Templo estaba detenida.",
+   "resumen": "Anima al pueblo a dejar de postergar y reconstruir la casa de Dios. Promete que su gloria será mayor.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "zac",
+   "n": "Zacarías",
+   "abr": [
+    "zac",
+    "za",
+    "zacarías",
+    "zacarias"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 45,
+   "cap": 14,
+   "autor": "El profeta Zacarías (cap. 1-8) y otros autores (cap. 9-14).",
+   "fecha": "Desde el 520 a. C. hasta el siglo IV a. C.",
+   "dest": "La comunidad de Jerusalén.",
+   "genero": "Visiones y oráculos.",
+   "contexto": "La reconstrucción del Templo y la espera del Mesías.",
+   "resumen": "Anuncia un rey humilde que llega montado en un asno. Los Evangelios lo leen cumplido en Jesús.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "mal",
+   "n": "Malaquías",
+   "abr": [
+    "mal",
+    "ml",
+    "malaquías",
+    "malaquias"
+   ],
+   "t": "Antiguo Testamento",
+   "g": "Libros proféticos",
+   "orden": 46,
+   "cap": 3,
+   "autor": "Autor desconocido («Malaquías» significa «mi mensajero»).",
+   "fecha": "Siglo V a. C.",
+   "dest": "La comunidad de Jerusalén.",
+   "genero": "Diálogos proféticos.",
+   "contexto": "Culto descuidado y desánimo después del regreso.",
+   "resumen": "Llama a un culto sincero. Anuncia que Dios enviará a su mensajero y al profeta Elías antes de su día.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "mt",
+   "n": "Mateo",
+   "abr": [
+    "mt",
+    "mat",
+    "mateo",
+    "san mateo"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Evangelios",
+   "orden": 47,
+   "cap": 28,
+   "autor": "La tradición lo atribuye al apóstol Mateo; escrito por un maestro de una comunidad judeocristiana.",
+   "fecha": "Hacia los años 80-90 d. C.",
+   "dest": "Comunidades cristianas de origen judío.",
+   "genero": "Evangelio: relato de la vida, enseñanza, muerte y resurrección de Jesús.",
+   "contexto": "Escrito cuando los cristianos y la sinagoga se estaban separando.",
+   "resumen": "Presenta a Jesús como el Mesías que cumple las Escrituras y como nuevo Moisés. Sus cinco grandes discursos empiezan con el Sermón de la montaña.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "mc",
+   "n": "Marcos",
+   "abr": [
+    "mc",
+    "mr",
+    "mar",
+    "marcos",
+    "san marcos"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Evangelios",
+   "orden": 48,
+   "cap": 16,
+   "autor": "La tradición lo atribuye a Juan Marcos, discípulo de Pedro.",
+   "fecha": "Hacia el año 70 d. C.",
+   "dest": "Probablemente la comunidad de Roma.",
+   "genero": "Evangelio: relato de la vida, enseñanza, muerte y resurrección de Jesús.",
+   "contexto": "Escrito en tiempos de persecución, cerca de la destrucción del Templo de Jerusalén.",
+   "resumen": "Es el Evangelio más breve y el más antiguo. Lleva a descubrir que Jesús, el Hijo de Dios, se revela sobre todo en la cruz.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lc",
+   "n": "Lucas",
+   "abr": [
+    "lc",
+    "luc",
+    "lucas",
+    "san lucas"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Evangelios",
+   "orden": 49,
+   "cap": 24,
+   "autor": "La tradición lo atribuye a Lucas, médico y compañero de Pablo; escribió también los Hechos.",
+   "fecha": "Hacia los años 80-90 d. C.",
+   "dest": "Teófilo y comunidades cristianas de origen pagano.",
+   "genero": "Evangelio, escrito con cuidado de historiador.",
+   "contexto": "Muestra que la salvación es para todos los pueblos.",
+   "resumen": "Presenta a Jesús como el Salvador misericordioso de los pobres y los pecadores. Destaca la oración, el Espíritu Santo y la alegría.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "jn",
+   "n": "Juan",
+   "abr": [
+    "jn",
+    "jua",
+    "juan",
+    "san juan"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Evangelios",
+   "orden": 50,
+   "cap": 21,
+   "autor": "La tradición lo atribuye al apóstol Juan, el «discípulo amado»; con la participación de su comunidad.",
+   "fecha": "Hacia los años 90-100 d. C.",
+   "dest": "Comunidades cristianas de Asia Menor.",
+   "genero": "Evangelio, con signos y largos discursos.",
+   "contexto": "Escrito para que los lectores crean que Jesús es el Mesías, el Hijo de Dios, y tengan vida.",
+   "resumen": "Comienza con Jesús como Palabra eterna hecha carne. Siete signos y largos discursos revelan al Hijo enviado por el Padre.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "hch",
+   "n": "Hechos de los Apóstoles",
+   "abr": [
+    "hch",
+    "hech",
+    "hechos",
+    "hechos de los apóstoles",
+    "hechos de los apostoles"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Hechos de los Apóstoles",
+   "orden": 51,
+   "cap": 28,
+   "autor": "Lucas, el mismo autor del tercer Evangelio.",
+   "fecha": "Hacia los años 80-90 d. C.",
+   "dest": "Teófilo y las comunidades cristianas.",
+   "genero": "Relato histórico-teológico.",
+   "contexto": "La expansión de la Iglesia desde Jerusalén hasta Roma.",
+   "resumen": "El Espíritu Santo impulsa a la Iglesia desde Pentecostés. Pedro y Pablo llevan el Evangelio «hasta los confines de la tierra».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "rom",
+   "n": "Romanos",
+   "abr": [
+    "rom",
+    "ro",
+    "rm",
+    "romanos"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 52,
+   "cap": 16,
+   "autor": "San Pablo.",
+   "fecha": "Hacia el año 57-58 d. C.",
+   "dest": "La comunidad cristiana de Roma.",
+   "genero": "Carta.",
+   "contexto": "Pablo se presenta antes de visitar Roma y expone su anuncio del Evangelio.",
+   "resumen": "Todos necesitamos la salvación y Dios la da por la fe en Cristo. Nada podrá separarnos del amor de Dios.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "1cor",
+   "n": "1 Corintios",
+   "abr": [
+    "1cor",
+    "1 cor",
+    "1co",
+    "1 co",
+    "1 corintios",
+    "i corintios"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 53,
+   "cap": 16,
+   "autor": "San Pablo.",
+   "fecha": "Hacia el año 54-55 d. C.",
+   "dest": "La comunidad de Corinto.",
+   "genero": "Carta.",
+   "contexto": "Una comunidad viva pero dividida, en una ciudad portuaria y diversa.",
+   "resumen": "Responde a divisiones y preguntas concretas. Contiene el himno al amor y el anuncio más antiguo de la resurrección.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "2cor",
+   "n": "2 Corintios",
+   "abr": [
+    "2cor",
+    "2 cor",
+    "2co",
+    "2 co",
+    "2 corintios",
+    "ii corintios"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 54,
+   "cap": 13,
+   "autor": "San Pablo.",
+   "fecha": "Hacia el año 55-57 d. C.",
+   "dest": "La comunidad de Corinto.",
+   "genero": "Carta.",
+   "contexto": "Tensiones entre Pablo y algunos miembros de la comunidad.",
+   "resumen": "Pablo defiende su ministerio y habla desde su fragilidad. «Mi poder se manifiesta en la debilidad».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "gal",
+   "n": "Gálatas",
+   "abr": [
+    "gal",
+    "ga",
+    "gálatas",
+    "galatas"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 55,
+   "cap": 6,
+   "autor": "San Pablo.",
+   "fecha": "Hacia el año 54-55 d. C.",
+   "dest": "Las comunidades de Galacia.",
+   "genero": "Carta.",
+   "contexto": "Algunos pedían a los cristianos de origen pagano cumplir la ley judía para salvarse.",
+   "resumen": "Defiende la libertad cristiana: somos salvados por la fe en Cristo. «Ya no soy yo el que vive, es Cristo quien vive en mí».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ef",
+   "n": "Efesios",
+   "abr": [
+    "ef",
+    "efesios"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 56,
+   "cap": 6,
+   "autor": "San Pablo o un discípulo suyo que escribe en su nombre.",
+   "fecha": "Hacia los años 60-90 d. C.",
+   "dest": "Comunidades de Asia Menor.",
+   "genero": "Carta.",
+   "contexto": "Reflexiona sobre la Iglesia como unión de judíos y paganos en Cristo.",
+   "resumen": "Alaba el plan de Dios de reunir todo en Cristo. La Iglesia es su Cuerpo; llama a vivir en unidad y amor.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "flp",
+   "n": "Filipenses",
+   "abr": [
+    "flp",
+    "fil",
+    "fp",
+    "filipenses"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 57,
+   "cap": 4,
+   "autor": "San Pablo.",
+   "fecha": "Hacia los años 54-62 d. C.",
+   "dest": "La comunidad de Filipos.",
+   "genero": "Carta de amistad.",
+   "contexto": "Pablo escribe desde la cárcel a una comunidad muy querida.",
+   "resumen": "Es la carta de la alegría. Contiene el himno de Cristo que se abajó hasta la cruz y fue exaltado.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "col",
+   "n": "Colosenses",
+   "abr": [
+    "col",
+    "colosenses"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 58,
+   "cap": 4,
+   "autor": "San Pablo o un discípulo suyo.",
+   "fecha": "Hacia los años 60-80 d. C.",
+   "dest": "La comunidad de Colosas.",
+   "genero": "Carta.",
+   "contexto": "Enseñanzas confusas mezclaban la fe con otras prácticas.",
+   "resumen": "Cristo es la cabeza de toda la creación y de la Iglesia. En Él basta para vivir como personas nuevas.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "1tes",
+   "n": "1 Tesalonicenses",
+   "abr": [
+    "1tes",
+    "1 tes",
+    "1ts",
+    "1 ts",
+    "1 tesalonicenses",
+    "i tesalonicenses"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 59,
+   "cap": 5,
+   "autor": "San Pablo, con Silvano y Timoteo.",
+   "fecha": "Hacia el año 50-51 d. C.",
+   "dest": "La comunidad de Tesalónica.",
+   "genero": "Carta.",
+   "contexto": "Es probablemente el escrito más antiguo del Nuevo Testamento.",
+   "resumen": "Pablo agradece la fe de una comunidad joven y responde sobre la venida del Señor. «Estén siempre alegres, oren sin cesar».",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "2tes",
+   "n": "2 Tesalonicenses",
+   "abr": [
+    "2tes",
+    "2 tes",
+    "2ts",
+    "2 ts",
+    "2 tesalonicenses",
+    "ii tesalonicenses"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 60,
+   "cap": 3,
+   "autor": "San Pablo o un discípulo suyo.",
+   "fecha": "Hacia los años 51-90 d. C.",
+   "dest": "La comunidad de Tesalónica.",
+   "genero": "Carta.",
+   "contexto": "Algunos creían que el fin estaba encima y dejaban de trabajar.",
+   "resumen": "Aclara que no hay que alarmarse por el día del Señor. Invita a perseverar y a trabajar con serenidad.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "1tim",
+   "n": "1 Timoteo",
+   "abr": [
+    "1tim",
+    "1 tim",
+    "1tm",
+    "1 tm",
+    "1 timoteo",
+    "i timoteo"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 61,
+   "cap": 6,
+   "autor": "Atribuida a san Pablo; muchos estudiosos piensan en un discípulo suyo.",
+   "fecha": "Hacia los años 64-100 d. C.",
+   "dest": "Timoteo, pastor de la comunidad de Éfeso.",
+   "genero": "Carta pastoral.",
+   "contexto": "Organiza la vida de las comunidades y las cuida de falsas enseñanzas.",
+   "resumen": "Da orientaciones para los responsables de la comunidad y para la oración. Dios quiere que todos se salven.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "2tim",
+   "n": "2 Timoteo",
+   "abr": [
+    "2tim",
+    "2 tim",
+    "2tm",
+    "2 tm",
+    "2 timoteo",
+    "ii timoteo"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 62,
+   "cap": 4,
+   "autor": "Atribuida a san Pablo; muchos estudiosos piensan en un discípulo suyo.",
+   "fecha": "Hacia los años 64-100 d. C.",
+   "dest": "Timoteo.",
+   "genero": "Carta pastoral, a modo de testamento.",
+   "contexto": "Pablo, preso, se despide de su discípulo.",
+   "resumen": "Anima a Timoteo a reavivar el don recibido y a no avergonzarse del Evangelio. Toda la Escritura está inspirada por Dios.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "tit",
+   "n": "Tito",
+   "abr": [
+    "tit",
+    "tt",
+    "tito"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 63,
+   "cap": 3,
+   "autor": "Atribuida a san Pablo; muchos estudiosos piensan en un discípulo suyo.",
+   "fecha": "Hacia los años 64-100 d. C.",
+   "dest": "Tito, responsable de la Iglesia en Creta.",
+   "genero": "Carta pastoral.",
+   "contexto": "Orienta la organización de las comunidades en Creta.",
+   "resumen": "Indica cómo elegir buenos responsables y cómo vivir. Se ha manifestado la bondad de Dios, que salva a todos.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "flm",
+   "n": "Filemón",
+   "abr": [
+    "flm",
+    "fm",
+    "filemón",
+    "filemon"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas de san Pablo",
+   "orden": 64,
+   "cap": 1,
+   "autor": "San Pablo.",
+   "fecha": "Hacia los años 54-62 d. C.",
+   "dest": "Filemón, un cristiano, y la comunidad que se reúne en su casa.",
+   "genero": "Carta personal.",
+   "contexto": "Onésimo, un esclavo de Filemón, se hizo cristiano junto a Pablo en la cárcel.",
+   "resumen": "Pablo le pide a Filemón que reciba a Onésimo «como a un hermano querido». Una carta breve sobre la dignidad en Cristo.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "heb",
+   "n": "Hebreos",
+   "abr": [
+    "heb",
+    "hb",
+    "hebreos"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Carta a los Hebreos",
+   "orden": 65,
+   "cap": 13,
+   "autor": "Autor desconocido, cercano al pensamiento de Pablo.",
+   "fecha": "Hacia los años 60-90 d. C.",
+   "dest": "Cristianos, probablemente de origen judío, cansados en su fe.",
+   "genero": "Homilía en forma de carta.",
+   "contexto": "Busca animar a comunidades desanimadas o perseguidas.",
+   "resumen": "Presenta a Jesús como el gran Sacerdote que ofreció su vida una vez para siempre. Invita a mantener la mirada fija en Él.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "sant",
+   "n": "Santiago",
+   "abr": [
+    "sant",
+    "st",
+    "stgo",
+    "sgo",
+    "santiago"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas católicas",
+   "orden": 66,
+   "cap": 5,
+   "autor": "Atribuida a Santiago, «hermano del Señor».",
+   "fecha": "Hacia los años 60-90 d. C.",
+   "dest": "Las «doce tribus de la dispersión»: comunidades cristianas en general.",
+   "genero": "Exhortación sapiencial.",
+   "contexto": "Comunidades donde había diferencias entre ricos y pobres.",
+   "resumen": "La fe se demuestra con obras. Pide cuidar la lengua, no hacer diferencias con los pobres y orar en la enfermedad.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "1pe",
+   "n": "1 Pedro",
+   "abr": [
+    "1pe",
+    "1 pe",
+    "1p",
+    "1 p",
+    "1 pedro",
+    "i pedro",
+    "1pd"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas católicas",
+   "orden": 67,
+   "cap": 5,
+   "autor": "Atribuida al apóstol Pedro, con la ayuda de Silvano.",
+   "fecha": "Hacia los años 64-90 d. C.",
+   "dest": "Cristianos dispersos en Asia Menor.",
+   "genero": "Carta de exhortación.",
+   "contexto": "Cristianos que sufrían hostilidad por su fe.",
+   "resumen": "Anima a vivir la esperanza en medio de las pruebas. Los cristianos son un pueblo elegido, llamado a dar razón de su esperanza.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "2pe",
+   "n": "2 Pedro",
+   "abr": [
+    "2pe",
+    "2 pe",
+    "2p",
+    "2 p",
+    "2 pedro",
+    "ii pedro",
+    "2pd"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas católicas",
+   "orden": 68,
+   "cap": 3,
+   "autor": "Atribuida al apóstol Pedro; probablemente un discípulo posterior.",
+   "fecha": "Hacia fines del siglo I o comienzos del II.",
+   "dest": "Cristianos en general.",
+   "genero": "Carta a modo de testamento.",
+   "contexto": "Algunos se burlaban porque el Señor no volvía.",
+   "resumen": "Recuerda que para Dios un día es como mil años. Su paciencia es tiempo para la conversión.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "1jn",
+   "n": "1 Juan",
+   "abr": [
+    "1jn",
+    "1 jn",
+    "1 juan",
+    "i juan"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas católicas",
+   "orden": 69,
+   "cap": 5,
+   "autor": "Atribuida al apóstol Juan; de su misma escuela.",
+   "fecha": "Hacia los años 90-100 d. C.",
+   "dest": "Comunidades joánicas.",
+   "genero": "Exhortación.",
+   "contexto": "Una división en la comunidad sobre quién es Jesús.",
+   "resumen": "«Dios es amor». Quien ama a Dios ama también a su hermano; el amor se muestra en obras y de verdad.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "2jn",
+   "n": "2 Juan",
+   "abr": [
+    "2jn",
+    "2 jn",
+    "2 juan",
+    "ii juan"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas católicas",
+   "orden": 70,
+   "cap": 1,
+   "autor": "«El Presbítero», de la escuela de Juan.",
+   "fecha": "Hacia los años 90-100 d. C.",
+   "dest": "La «Señora elegida», imagen de una comunidad.",
+   "genero": "Carta breve.",
+   "contexto": "Advierte contra quienes negaban que Jesús vino en la carne.",
+   "resumen": "Pide caminar en la verdad y en el amor, y mantenerse en la enseñanza de Cristo.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "3jn",
+   "n": "3 Juan",
+   "abr": [
+    "3jn",
+    "3 jn",
+    "3 juan",
+    "iii juan"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas católicas",
+   "orden": 71,
+   "cap": 1,
+   "autor": "«El Presbítero», de la escuela de Juan.",
+   "fecha": "Hacia los años 90-100 d. C.",
+   "dest": "Gayo, un cristiano querido.",
+   "genero": "Carta personal breve.",
+   "contexto": "Problemas de acogida a los misioneros en una comunidad.",
+   "resumen": "Agradece a Gayo por recibir a los hermanos misioneros. Invita a imitar el bien.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "jds",
+   "n": "Judas",
+   "abr": [
+    "jds",
+    "jud",
+    "judas"
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Cartas católicas",
+   "orden": 72,
+   "cap": 1,
+   "autor": "Atribuida a Judas, «hermano de Santiago».",
+   "fecha": "Hacia fines del siglo I.",
+   "dest": "Cristianos en general.",
+   "genero": "Carta de exhortación.",
+   "contexto": "Falsos maestros ponían en riesgo a la comunidad.",
+   "resumen": "Pide luchar por la fe recibida. Termina con una hermosa alabanza a Dios, que puede preservarnos de caer.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "ap",
+   "n": "Apocalipsis",
+   "abr": [
+    "ap",
+    "apoc",
+    "apocalipsis",
+    "ap."
+   ],
+   "t": "Nuevo Testamento",
+   "g": "Apocalipsis",
+   "orden": 73,
+   "cap": 22,
+   "autor": "Juan, desterrado en la isla de Patmos; la tradición lo identifica con el apóstol.",
+   "fecha": "Hacia el año 95 d. C.",
+   "dest": "Siete Iglesias de Asia Menor.",
+   "genero": "Escrito apocalíptico y profético, con lenguaje simbólico.",
+   "contexto": "Comunidades perseguidas bajo el Imperio romano.",
+   "resumen": "No es un mapa del fin del mundo, sino un libro de esperanza: Cristo, el Cordero, vence. Dios hará nuevas todas las cosas.",
+   "enlace": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+   "fuentes": [
+    "Introducciones de La Biblia de Jerusalén y de El Libro del Pueblo de Dios",
+    "Concilio Vaticano II, Dei Verbum 11-12",
+    "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993)"
+   ],
+   "estado": "borrador"
+  }
+ ]
+}

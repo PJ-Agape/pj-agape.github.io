@@ -1,0 +1,152 @@
+{
+ "id": "jn-1-6-8-19-28",
+ "ref": "Jn 1,6-8.19-28",
+ "libro": "jn",
+ "cap": 1,
+ "vv": [
+  [
+   6,
+   8
+  ],
+  [
+   19,
+   28
+  ]
+ ],
+ "titulo": "Testigo de la luz",
+ "frase": {
+  "txt": "Yo soy una voz que grita en el desierto: Allanen el camino del Señor.",
+  "ref": "Jn 1,23"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PW7.HTM",
+ "liturgia": [
+  "Domingo III de Adviento (Gaudete), ciclo B"
+ ],
+ "temas": [
+  "testimonio",
+  "identidad",
+  "humildad",
+  "alegría",
+  "adviento",
+  "luz"
+ ],
+ "resena": "El Evangelio de Juan presenta al Bautista sobre todo como testigo. Unos enviados de Jerusalén le preguntan quién es, y él responde primero lo que no es: no es el Mesías, ni Elías, ni el Profeta. Solo es una voz que prepara el camino. Y anuncia que en medio de ellos ya hay alguien a quien no conocen.",
+ "personas": [
+  {
+   "id": "juan-bautista",
+   "n": "Juan el Bautista",
+   "nota": "Aquí no se lo llama «bautista», sino testigo: su misión es señalar a Jesús."
+  },
+  {
+   "id": "sacerdotes-levitas",
+   "n": "Sacerdotes y levitas",
+   "nota": "Responsables del culto del Templo, enviados para averiguar quién es Juan."
+  },
+  {
+   "id": "fariseos",
+   "n": "Los fariseos",
+   "nota": "Grupo judío muy cuidadoso de la Ley; quieren saber con qué autoridad bautiza."
+  },
+  {
+   "id": "elias",
+   "n": "Elías",
+   "nota": "Profeta que, según Malaquías, volvería antes del día del Señor."
+  },
+  {
+   "id": "isaias",
+   "n": "Isaías",
+   "nota": "Juan se identifica con la voz de Isaías 40,3."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "jerusalen",
+   "n": "Jerusalén",
+   "nota": "De allí parten los enviados que interrogan a Juan."
+  },
+  {
+   "id": "betania-jordan",
+   "n": "Betania, al otro lado del Jordán",
+   "nota": "Lugar donde Juan bautizaba; distinto de la Betania de Lázaro, cerca de Jerusalén."
+  },
+  {
+   "id": "desierto",
+   "n": "El desierto",
+   "nota": "Juan es la voz que grita en el desierto."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Testimonio (martyría)",
+    "nota": "Palabra clave del cuarto Evangelio. De ella viene «mártir»: el que da testimonio con su vida."
+   },
+   {
+    "p": "Luz",
+    "nota": "En Juan, la luz es Jesús mismo. Juan no es la luz, sino quien la señala."
+   },
+   {
+    "p": "«Yo no soy»",
+    "nota": "Juan se define por lo que no es. Contrasta con los «Yo soy» de Jesús en este Evangelio."
+   },
+   {
+    "p": "Desatar la correa de la sandalia",
+    "nota": "Era tarea de un esclavo. Juan dice que ni siquiera es digno de eso."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "6-8",
+    "t": "Del prólogo: Juan, enviado por Dios como testigo de la luz."
+   },
+   {
+    "vv": "19-23",
+    "t": "Primer interrogatorio: quién no es y quién es."
+   },
+   {
+    "vv": "24-27",
+    "t": "Segundo interrogatorio: por qué bautiza y quién viene detrás."
+   },
+   {
+    "vv": "28",
+    "t": "El lugar: Betania, al otro lado del Jordán."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que en Juan el Espíritu Santo concluye el hablar por los profetas: él es la voz del Consolador que llega y da testimonio de la luz. Todo cristiano está llamado a dar testimonio de la verdad con palabras y obras. Este domingo de Adviento, llamado Gaudete («Alégrense»), recuerda que el Señor está cerca.",
+  "ccc": [
+   {
+    "n": "523",
+    "t": "Juan el Bautista, precursor del Señor."
+   },
+   {
+    "n": "719",
+    "t": "Juan es «más que un profeta»: la voz que da testimonio de la luz."
+   },
+   {
+    "n": "2472",
+    "t": "El deber de los cristianos de dar testimonio del Evangelio."
+   }
+  ]
+ },
+ "espiritual": "San Agustín explicó que Juan era la voz y Cristo la Palabra: la voz pasa, la Palabra permanece. La tradición invita a cada creyente a ser como Juan: saber quién no es, no ponerse al centro y señalar con alegría a Jesús, que ya está en medio de nosotros aunque no siempre lo reconozcamos.",
+ "orar": {
+  "leer": "Lean el diálogo entre los enviados y Juan como si fuera una entrevista. Fíjense en sus respuestas cortas.",
+  "meditar": "Si me preguntaran «¿quién eres tú?», ¿qué respondería? ¿Mi vida señala a Jesús o a mí mismo?",
+  "orar": "Jesús, que mi vida sea una voz que habla de ti. Quítame las ganas de ser el centro.",
+  "contemplar": "Quédense con la frase «en medio de ustedes hay uno al que no conocen». Él está aquí, ahora.",
+  "actuar": "Hagan esta semana un bien sin que nadie se entere, solo para que se note la luz de Jesús."
+ },
+ "pregunta": "¿Cómo podemos dar testimonio de Jesús en el colegio, la universidad o el trabajo sin sentirnos superiores a nadie?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 523, 719, 2472",
+  "San Agustín, Sermón 293",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "revisar": [],
+ "estado": "borrador",
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)"
+}

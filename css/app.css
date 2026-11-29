@@ -5486,3 +5486,91 @@ dialog.cv-dlg::backdrop { background: rgba(15, 12, 28, .18); backdrop-filter: no
 .tal-row i { display: block; height: 8px; border-radius: 4px; background: var(--cb); }
 .tal-row p { margin: 4px 0 8px; color: var(--ink-2); }
 .tal-bio { margin: 6px 0; }
+
+/* ---------------------------------------------------------------------------
+   Lámpara: estudio bíblico de bolsillo (js/lampara.js)
+   --------------------------------------------------------------------------- */
+.lam-head h1 em { font-style: italic; color: var(--accent-text); }
+.lam-lema { font-family: var(--font-display); font-style: italic; color: var(--ink-2); }
+.lam-lema span { font-family: var(--font-body); font-style: normal; font-size: .8rem; color: var(--ink-3); margin-left: 4px; }
+.lam-search { position: relative; margin: 14px 0 8px; }
+.lam-search > span { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--ink-3); display: flex; }
+.lam-search .input { padding-left: 42px; width: 100%; border-radius: 999px; }
+.lam-hoy { margin: 14px 0; padding: 16px; border-radius: var(--r-lg); background: var(--cn); color: #fff; display: grid; gap: 10px; }
+.lam-hand { font-family: var(--font-hand, "Caveat", cursive); font-size: 1.35rem; color: var(--cy); line-height: 1; }
+.lam-hoy-ficha { display: grid; gap: 4px; color: inherit; text-decoration: none; }
+.lam-hoy-ficha strong { font-family: var(--font-display); font-size: 1.3rem; }
+.lam-hoy .lam-card-ref { color: var(--cs); }
+.lam-hoy .lam-card-f { color: rgba(255,255,255,.88); }
+.lam-hoy .btn-ghost { color: #fff; border-color: rgba(255,255,255,.4); }
+.lam-hoy-sin { margin: 10px 0; }
+.lam-rev { margin: 12px 0; }
+.lam-rev summary { cursor: pointer; display: flex; align-items: center; gap: 8px; }
+.lam-tabs { margin-top: 6px; }
+.lam-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin: 8px 0 16px; }
+.lam-card { display: grid; gap: 6px; align-content: start; text-decoration: none; color: inherit; border-top: 5px solid var(--cy); }
+.lam-card strong { font-family: var(--font-display); font-size: 1.15rem; line-height: 1.2; }
+.lam-card-ref { font-size: .78rem; font-weight: 800; letter-spacing: .04em; color: var(--accent-text); display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.lam-card-f { color: var(--ink-2); font-size: .92rem; line-height: 1.45; }
+.lam-test { font-family: var(--font-display); font-size: 1.3rem; margin: 18px 0 2px; }
+.lam-grupo { font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); margin: 12px 0 6px; }
+.lam-libros, .lam-nombres { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.lam-libro, .lam-nombre { display: grid; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); color: inherit; text-decoration: none; }
+.lam-libro .chip { justify-self: start; margin-top: 4px; }
+.lam-res-h { font-size: 1rem; margin: 18px 0 6px; }
+.lam-cita { display: grid; gap: 8px; justify-items: start; margin: 10px 0; }
+.lam-cita strong { font-family: var(--font-display); font-size: 1.4rem; }
+
+.lam-one { margin-top: 8px; }
+.lam-f-head h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.7rem, 4.5vw, 2.4rem); line-height: 1.1; margin: 6px 0 10px; letter-spacing: -0.02em; }
+.lam-ref { display: block; font-family: var(--font-body); font-size: .95rem; font-weight: 800; letter-spacing: .04em; color: var(--accent-text); margin-bottom: 4px; }
+.lam-chips { gap: 6px; }
+.lam-frase { margin: 18px 0 12px; padding: 18px 20px; border-left: 5px solid var(--cy); background: var(--cy-s); border-radius: 0 var(--r) var(--r) 0; }
+.lam-frase p { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.35; font-style: italic; }
+.lam-frase cite { display: block; margin-top: 8px; font-style: normal; font-size: .82rem; font-weight: 700; color: var(--ink-2); }
+.lam-acc { gap: 8px; margin: 8px 0 4px; }
+.lam-biblia { margin-bottom: 14px; }
+.lam-resumen { font-size: 1.08rem; line-height: 1.55; margin: 10px 0; }
+.lam-sec { margin: 14px 0; padding: 16px 18px; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--lt, var(--cb)); }
+.lam-sec h2 { font-family: var(--font-display); font-size: 1.25rem; margin: 2px 0 8px; }
+.lam-sec h3 { font-size: .9rem; margin: 12px 0 6px; }
+.lam-sec p { line-height: 1.6; margin: 6px 0; }
+.lam-tipo { display: inline-block; font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--lt, var(--cb)); }
+.lam-t-texto { --lt: var(--cb); }
+.lam-t-iglesia { --lt: #b07a00; }
+.lam-t-invita { --lt: var(--co); }
+.lam-ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; line-height: 1.5; }
+.lam-dl dt { font-weight: 800; margin-top: 8px; }
+.lam-dl dd { margin: 2px 0 0; color: var(--ink-2); line-height: 1.5; }
+.lam-est { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 6px; }
+.lam-vv { display: inline-block; min-width: 58px; font-size: .78rem; font-weight: 800; color: var(--accent-text); }
+.lam-ccc { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 6px; line-height: 1.45; }
+.lam-ccc b { color: #8a5f00; margin-right: 4px; }
+.lam-lectio { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 10px; }
+.lam-lectio p { margin: 2px 0 0; }
+.lam-preg { font-family: var(--font-display); font-size: 1.15rem; font-style: italic; }
+.lam-fuentes { margin: 18px 0; }
+.lam-fuentes h2 { font-size: 1rem; }
+.lam-fuentes ul { padding-left: 18px; font-size: .9rem; color: var(--ink-2); line-height: 1.5; }
+.lam-datos { display: grid; gap: 8px; margin: 0; }
+.lam-dato dt { font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.lam-dato dd { margin: 2px 0 0; line-height: 1.5; }
+.lam-aprobar { margin: 16px 0; display: grid; gap: 8px; justify-items: start; }
+.lam-cap { display: inline-flex; }
+.lam-ico { flex: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-mode="light"]) .lam-frase { background: rgba(255, 201, 60, .12); }
+  :root:not([data-mode="light"]) .lam-t-iglesia { --lt: #e8b84a; }
+  :root:not([data-mode="light"]) .lam-ccc b { color: #e8b84a; }
+}
+/* PDF de una ficha: se imprime solo la ficha */
+@media print {
+  body.lam-print > *:not(main), body.lam-print #view .no-print, body.lam-print #view .ent-backs { display: none !important; }
+  body.lam-print #view, body.lam-print .lam-one { margin: 0; padding: 0; }
+  body.lam-print .lam-ficha { color: #000; }
+  body.lam-print .lam-ficha .no-print { display: none !important; }
+  body.lam-print .lam-sec { break-before: auto; break-inside: auto; border-color: #ccc; background: #fff; }
+  body.lam-print .lam-sec h2 { break-after: avoid; }
+  body.lam-print .lam-frase { background: #fff7dc; }
+  body.lam-print .lam-ficha::after { content: "Lámpara · agAPPe, Pastoral Juvenil Ágape · pj-agape.github.io"; display: block; margin-top: 12mm; font-size: 9pt; color: #555; }
+}

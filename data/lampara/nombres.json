@@ -1,0 +1,29 @@
+{
+ "nota": "Notas generales de personas y lugares para los índices de Lámpara. Si falta una, se usa la nota de la primera ficha donde aparece.",
+ "personas": {
+  "jesus": "El Hijo de Dios hecho hombre, nacido de María. Es el centro de toda la Escritura.",
+  "juan-bautista": "Hijo de Zacarías e Isabel. Profeta que preparó la llegada de Jesús, lo bautizó en el Jordán y dio testimonio de Él.",
+  "maria": "La madre de Jesús, de Nazaret. Dijo sí al plan de Dios y acompañó a su Hijo hasta la cruz.",
+  "jose": "Esposo de María, descendiente de David. Cuidó a Jesús como padre en Nazaret.",
+  "isaias": "Gran profeta de Jerusalén del siglo VIII a. C. Su libro anuncia al Mesías y consuela al pueblo.",
+  "elias": "Profeta del siglo IX a. C., defensor del único Dios. Se esperaba su regreso antes del día del Señor.",
+  "moises": "El que guió a Israel en la salida de Egipto y recibió la Ley en el Sinaí.",
+  "david": "Pastor de Belén que llegó a ser el gran rey de Israel. Dios le prometió un reino sin fin.",
+  "gabriel": "Ángel enviado por Dios. Su nombre significa «fuerza de Dios».",
+  "isabel": "Pariente de María y madre de Juan el Bautista.",
+  "augusto": "Primer emperador romano (27 a. C. - 14 d. C.).",
+  "quirino": "Gobernador romano de Siria."
+ },
+ "lugares": {
+  "jerusalen": "La ciudad santa, con el Templo. Allí Jesús murió y resucitó.",
+  "belen": "Pequeño pueblo de Judea, ciudad de David, donde nació Jesús. Su nombre significa «casa del pan».",
+  "nazaret": "Aldea de Galilea donde vivieron María y José, y donde creció Jesús.",
+  "galilea": "Región del norte de Israel, donde Jesús vivió y comenzó a predicar.",
+  "judea": "Región del sur de Israel, con Jerusalén como capital.",
+  "jordan": "El principal río de Israel. Allí bautizaba Juan y fue bautizado Jesús.",
+  "desierto": "En la Biblia, lugar de prueba, de silencio y de encuentro con Dios.",
+  "betania-jordan": "Lugar al otro lado del Jordán donde bautizaba Juan.",
+  "monte-olivos": "Colina frente al Templo de Jerusalén, al este de la ciudad.",
+  "siria": "Provincia romana al norte de Israel."
+ }
+}

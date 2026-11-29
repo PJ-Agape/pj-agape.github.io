@@ -8,6 +8,7 @@ import { ORACIONES } from "./devocionario.js";
 import * as wall from "./muro.js";
 import * as mano from "./mano.js";
 import * as noticias from "./noticias.js";
+import * as lampara from "./lampara.js";
 import * as sobremi from "./sobremi.js";
 import * as chat from "./chat.js";
 import * as avisos from "./avisos.js";
@@ -107,6 +108,10 @@ const routes = [
   [/^\/(?:itinerario|unidad|encuentro|vivir|cuaderno|constancia|verificar|imprimir\/curso)(?:\/.*)?(?:\?.*)?$/, () => { location.replace("#/recursos"); return null; }, "formacion"],
   [/^\/materiales(?:\?f=([a-z]+))?$/, (f) => { location.replace(`#/recursos${f ? "?f=" + f : ""}`); return null; }, "formacion"],
   [/^\/oracion$/, () => capilla.view(), "oracion"],
+  [/^\/lampara(?:\?q=(.*))?$/, (q) => lampara.view(q || ""), "oracion"],
+  [/^\/lampara\/libro\/([a-z0-9]+)$/, (id) => lampara.viewLibro(id), "oracion"],
+  [/^\/lampara\/(persona|lugar)\/([a-z0-9-]+)$/, (t, id) => lampara.viewNombre(t, id), "oracion"],
+  [/^\/lampara\/([a-z0-9-]+)$/, (id) => lampara.viewPasaje(id), "oracion"],
   [/^\/rosario\/sala(?:\?(.*))?$/, (q) => rosarioSala.view(q || ""), "oracion"],
   [/^\/evangelio$/, () => capilla.view({ focus: "gospel" }), "oracion"],
   [/^\/oracion\/([a-z]+)$/, (k) => capilla.view({ focus: k }), "oracion"],
@@ -216,7 +221,7 @@ async function renderNow() {
 // Lo más visto (Gestión → Estadísticas): a qué sección corresponde cada pantalla.
 const VISTA_RUTAS = [
   [/^\/$/, "inicio"], [/^\/evangelio/, "evangelio"], [/^\/oracion\/velas/, "intenciones"], [/^\/oracion\/(rosario|maria)/, "rosario"],
-  [/^\/oracion\/silencio/, "rato"], [/^\/oracion\/radio/, "radio"], [/^\/oracion/, "capilla"], [/^\/oremus/, "oremus"], [/^\/salmos/, "salmos"],
+  [/^\/oracion\/silencio/, "rato"], [/^\/oracion\/radio/, "radio"], [/^\/oracion/, "capilla"], [/^\/oremus/, "oremus"], [/^\/lampara/, "lampara"], [/^\/salmos/, "salmos"],
   [/^\/cancionero/, "cancionero"], [/^\/red$/, "comunidad"], [/^\/muro/, "muro"], [/^\/chat/, "chat"], [/^\/momentos/, "momentos"],
   [/^\/juegos/, "juegos"], [/^\/podcast/, "podcast"], [/^\/agenda/, "agenda"], [/^\/recursos/, "formacion"],
   [/^\/(materiales|imprimir|credenciales)/, "materiales"],
@@ -991,6 +996,7 @@ actions.install = async () => {
 wall.setup({ actions, render: () => render(), onAfterRender, onLeave, cloud, fotos: (id) => momentos.homeStrip(id) });
 mano.setup({ actions, render: () => render(), onAfterRender, onLeave, cloud });
 noticias.setup({ actions, render: () => render(), onAfterRender, cloud });
+lampara.setup({ actions, render: () => render(), onAfterRender, cloud });
 sobremi.setup({ actions, render: () => render(), onAfterRender, cloud });
 window.addEventListener("agape:logro", () => toast("¡Felicitaciones! Compartimos tu logro en el muro de la comunidad", "ok", 6000));
 chat.setup({ actions, render: () => render(), onAfterRender, onLeave, cloud });

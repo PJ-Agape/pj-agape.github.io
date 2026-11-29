@@ -1,0 +1,138 @@
+{
+ "id": "jn-1-1-18",
+ "ref": "Jn 1,1-18",
+ "libro": "jn",
+ "cap": 1,
+ "vv": [
+  [
+   1,
+   18
+  ]
+ ],
+ "titulo": "La Palabra se hizo carne",
+ "frase": {
+  "txt": "Y la Palabra se hizo carne y habitó entre nosotros.",
+  "ref": "Jn 1,14"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PW7.HTM",
+ "liturgia": [
+  "Natividad del Señor, Misa del día (todos los ciclos)",
+  "Domingo II después de Navidad"
+ ],
+ "temas": [
+  "navidad",
+  "encarnación",
+  "palabra de dios",
+  "luz",
+  "hijos de dios",
+  "creación",
+  "gracia"
+ ],
+ "resena": "Es el prólogo del Evangelio de Juan, un himno solemne. No empieza en Belén, sino «al principio», antes de la creación: la Palabra existía junto a Dios y era Dios. Esa Palabra es luz y vida, vino al mundo y no todos la recibieron. A quienes la recibieron les dio el poder de ser hijos de Dios, porque se hizo carne y habitó entre nosotros.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús, la Palabra",
+   "nota": "En griego, «Logos»: la Palabra eterna del Padre, que se hizo hombre."
+  },
+  {
+   "id": "juan-bautista",
+   "n": "Juan el Bautista",
+   "nota": "Aparece en medio del himno como testigo de la luz (vv. 6-8 y 15)."
+  },
+  {
+   "id": "moises",
+   "n": "Moisés",
+   "nota": "Por medio de él vino la Ley; por Jesucristo, la gracia y la verdad (v. 17)."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Al principio",
+    "nota": "Son las mismas palabras con que comienza el Génesis: Juan cuenta una nueva creación."
+   },
+   {
+    "p": "Palabra (Lógos)",
+    "nota": "Para los judíos evocaba la Palabra creadora y la Sabiduría de Dios; para los griegos, el sentido de todo."
+   },
+   {
+    "p": "Habitó (eskénosen)",
+    "nota": "Literalmente «puso su tienda»: como Dios habitaba en la Tienda del encuentro en medio de su pueblo."
+   },
+   {
+    "p": "Gracia y verdad",
+    "nota": "Corresponde a una expresión del Antiguo Testamento sobre Dios: amor fiel y lealtad (Ex 34,6)."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "1-5",
+    "t": "La Palabra junto a Dios, creadora, luz y vida."
+   },
+   {
+    "vv": "6-8",
+    "t": "Juan, testigo de la luz."
+   },
+   {
+    "vv": "9-13",
+    "t": "La luz viene al mundo: rechazo y acogida; los que creen llegan a ser hijos de Dios."
+   },
+   {
+    "vv": "14",
+    "t": "La Palabra se hizo carne."
+   },
+   {
+    "vv": "15-18",
+    "t": "Testimonio de Juan y plenitud de la gracia: el Hijo nos dio a conocer al Padre."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia confiesa que el Hijo eterno de Dios, sin dejar de ser Dios, asumió una naturaleza humana: es la Encarnación. Todo fue creado por medio de Él, y en Él Dios lo dijo todo: Cristo es la Palabra única y definitiva del Padre. El Verbo se hizo carne para salvarnos, para que conociéramos el amor de Dios y para hacernos partícipes de la naturaleza divina.",
+  "ccc": [
+   {
+    "n": "65",
+    "t": "Cristo es la Palabra única, perfecta y definitiva del Padre."
+   },
+   {
+    "n": "241",
+    "t": "Jesús es el Verbo que al principio estaba junto a Dios y era Dios."
+   },
+   {
+    "n": "291",
+    "t": "Todo fue creado por medio del Verbo."
+   },
+   {
+    "n": "456-460",
+    "t": "Por qué el Verbo se hizo carne."
+   },
+   {
+    "n": "461",
+    "t": "La Encarnación."
+   }
+  ]
+ },
+ "espiritual": "Los Padres de la Iglesia resumieron este pasaje así: Dios se hizo hombre para que el hombre pudiera llegar a ser hijo de Dios. La luz que brilla en las tinieblas sigue iluminando hoy: ninguna oscuridad de nuestra vida o del mundo puede apagarla.",
+ "orar": {
+  "leer": "Lean el himno en voz alta, despacio. Si están en grupo, pueden turnarse un versículo cada uno.",
+  "meditar": "¿Qué oscuridades hay hoy en mi vida o en mi entorno? ¿Creo que la luz de Jesús puede más?",
+  "orar": "Palabra de Dios hecha carne, pon tu tienda en mi vida. Gracias por hacerme hijo de Dios.",
+  "contemplar": "Repitan en silencio, al ritmo de la respiración: «La Palabra se hizo carne y habitó entre nosotros».",
+  "actuar": "Lleven luz a alguien esta semana: una palabra de ánimo, un perdón o una ayuda concreta."
+ },
+ "pregunta": "Si Dios quiso «poner su tienda» entre nosotros, ¿qué significa eso para cómo miramos nuestro barrio y nuestra comunidad?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 65, 241, 291, 456-461",
+  "San Agustín, Tratados sobre el Evangelio de Juan, 1-2",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "revisar": [
+  "La frase de los Padres («Dios se hizo hombre para que el hombre...») es de san Ireneo y san Atanasio; el Catecismo la recoge en el n. 460."
+ ],
+ "estado": "borrador",
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)"
+}

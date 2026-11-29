@@ -1,0 +1,163 @@
+{
+ "id": "lc-1-26-38",
+ "ref": "Lc 1,26-38",
+ "libro": "lc",
+ "cap": 1,
+ "vv": [
+  [
+   26,
+   38
+  ]
+ ],
+ "titulo": "El sí de María",
+ "frase": {
+  "txt": "Yo soy la servidora del Señor, que se cumpla en mí lo que has dicho.",
+  "ref": "Lc 1,38"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PVJ.HTM",
+ "liturgia": [
+  "Domingo IV de Adviento, ciclo B",
+  "Inmaculada Concepción de la Virgen María (8 de diciembre)",
+  "Anunciación del Señor (25 de marzo)"
+ ],
+ "temas": [
+  "vocación",
+  "fe",
+  "maría",
+  "encarnación",
+  "espíritu santo",
+  "confianza",
+  "anunciación"
+ ],
+ "resena": "El ángel Gabriel es enviado a Nazaret, un pueblo pequeño y sin fama, a una joven llamada María. Le anuncia que será la madre del Hijo del Altísimo, el heredero del trono de David. María pregunta cómo será posible, escucha que el Espíritu Santo vendrá sobre ella y responde con un sí lleno de confianza.",
+ "personas": [
+  {
+   "id": "maria",
+   "n": "María",
+   "nota": "Joven de Nazaret, comprometida con José. Dios la elige y ella acepta libremente."
+  },
+  {
+   "id": "gabriel",
+   "n": "El ángel Gabriel",
+   "nota": "Su nombre significa «fuerza de Dios». Antes había anunciado el nacimiento de Juan a Zacarías."
+  },
+  {
+   "id": "jose",
+   "n": "José",
+   "nota": "Descendiente de David, comprometido con María."
+  },
+  {
+   "id": "david",
+   "n": "David",
+   "nota": "El gran rey de Israel. Dios le había prometido un descendiente cuyo reino no tendría fin (2 Sm 7)."
+  },
+  {
+   "id": "isabel",
+   "n": "Isabel",
+   "nota": "Pariente de María, anciana y estéril, que espera a Juan el Bautista."
+  },
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Su nombre significa «Dios salva»."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "nazaret",
+   "n": "Nazaret",
+   "nota": "Aldea de Galilea sin importancia; nunca aparece en el Antiguo Testamento."
+  },
+  {
+   "id": "galilea",
+   "n": "Galilea",
+   "nota": "Región del norte, mirada con cierta desconfianza desde Jerusalén."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Alégrate (jáire)",
+    "nota": "Es un saludo, pero recuerda la invitación de los profetas a la hija de Sión: «Alégrate» (Sof 3,14)."
+   },
+   {
+    "p": "Llena de gracia (kejaritoméne)",
+    "nota": "Forma verbal que indica algo que Dios ya hizo y que permanece: María ha sido colmada del favor de Dios."
+   },
+   {
+    "p": "Te cubrirá con su sombra",
+    "nota": "Recuerda la nube de la presencia de Dios que cubría la Tienda del encuentro (Ex 40,35)."
+   },
+   {
+    "p": "Servidora (dúle)",
+    "nota": "Literalmente «esclava»: alguien que pone su vida a disposición de Dios."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "26-27",
+    "t": "El escenario: Nazaret, María y José."
+   },
+   {
+    "vv": "28-30",
+    "t": "El saludo y el desconcierto de María."
+   },
+   {
+    "vv": "31-33",
+    "t": "El anuncio: un hijo, Jesús, heredero de David."
+   },
+   {
+    "vv": "34-37",
+    "t": "La pregunta de María y la respuesta del ángel: nada es imposible para Dios."
+   },
+   {
+    "vv": "38",
+    "t": "El sí de María."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que en la Anunciación el Hijo de Dios se hizo hombre en el seno de la Virgen María por obra del Espíritu Santo. «Llena de gracia» expresa que María fue preparada por Dios desde su concepción: es el fundamento del dogma de la Inmaculada Concepción. Su sí es modelo de la fe y de la oración cristiana.",
+  "ccc": [
+   {
+    "n": "484",
+    "t": "La Anunciación inaugura la plenitud de los tiempos."
+   },
+   {
+    "n": "490-491",
+    "t": "«Llena de gracia»: María fue redimida desde su concepción."
+   },
+   {
+    "n": "494",
+    "t": "El «hágase» de María: se entrega por entero a la obra de su Hijo."
+   },
+   {
+    "n": "496-497",
+    "t": "La concepción virginal de Jesús por obra del Espíritu Santo."
+   },
+   {
+    "n": "2617",
+    "t": "La oración de María: su «fiat» es modelo de oración."
+   }
+  ]
+ },
+ "espiritual": "La tradición ve en María a la nueva Eva, que con su obediencia abre la puerta a la salvación, y a la imagen de la Iglesia que acoge la Palabra. Para cada creyente, la Anunciación es una escuela de vocación: Dios llama en lo cotidiano, permite preguntar y espera una respuesta libre.",
+ "orar": {
+  "leer": "Lean el diálogo despacio. Distingan lo que dice el ángel, lo que pregunta María y lo que responde al final.",
+  "meditar": "¿Qué me está pidiendo Dios hoy? ¿Qué preguntas tengo, como María, antes de decir que sí?",
+  "orar": "María, enséñame a confiar como tú. Señor, que se cumpla en mí lo que tú quieras.",
+  "contemplar": "Imaginen la casa sencilla de Nazaret y el silencio después de que el ángel se va. María guarda todo en su corazón.",
+  "actuar": "Recen esta semana el Ángelus a mediodía, uniéndose al sí de María."
+ },
+ "pregunta": "¿Qué nos cuesta más cuando sentimos que Dios nos pide algo: entender, confiar o decidirnos?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 484, 490-494, 496-497, 2617",
+  "Benedicto XVI, La infancia de Jesús (2012), cap. 2",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "revisar": [],
+ "estado": "borrador",
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)"
+}

@@ -1,0 +1,154 @@
+{
+ "id": "mc-1-1-8",
+ "ref": "Mc 1,1-8",
+ "libro": "mc",
+ "cap": 1,
+ "vv": [
+  [
+   1,
+   8
+  ]
+ ],
+ "titulo": "Preparen el camino",
+ "frase": {
+  "txt": "Preparen el camino del Señor, allanen sus senderos.",
+  "ref": "Mc 1,3"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PV3.HTM",
+ "liturgia": [
+  "Domingo II de Adviento, ciclo B"
+ ],
+ "temas": [
+  "conversión",
+  "adviento",
+  "bautismo",
+  "espíritu santo",
+  "desierto",
+  "buena noticia"
+ ],
+ "resena": "Así empieza el Evangelio más antiguo: sin pesebre ni ángeles, directo a Juan el Bautista en el desierto. Juan llama a la conversión, bautiza en el Jordán y anuncia a alguien más fuerte que él, que bautizará con el Espíritu Santo. Marcos presenta todo lo que sigue como una «Buena Noticia».",
+ "personas": [
+  {
+   "id": "juan-bautista",
+   "n": "Juan el Bautista",
+   "nota": "Vive en el desierto, viste como el profeta Elías y prepara la llegada de Jesús."
+  },
+  {
+   "id": "isaias",
+   "n": "Isaías",
+   "nota": "Marcos cita una profecía bajo su nombre; en realidad une textos de Malaquías 3,1 y de Isaías 40,3."
+  },
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Es el Mesías, el Hijo de Dios, anunciado como «el que es más poderoso»."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "desierto",
+   "n": "El desierto",
+   "nota": "Lugar del éxodo y de la Alianza: allí Dios volvía a hablarle al corazón de su pueblo."
+  },
+  {
+   "id": "jordan",
+   "n": "Río Jordán",
+   "nota": "El río que Israel cruzó para entrar en la tierra prometida. Allí bautiza Juan."
+  },
+  {
+   "id": "judea",
+   "n": "Judea",
+   "nota": "Región del sur, con Jerusalén como capital."
+  },
+  {
+   "id": "jerusalen",
+   "n": "Jerusalén",
+   "nota": "La ciudad santa. Mucha gente sale de ella para escuchar a Juan."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Buena Noticia (euanguélion)",
+    "nota": "Se usaba para anunciar victorias o el nacimiento de un emperador. Marcos la usa para Jesús."
+   },
+   {
+    "p": "Conversión (metánoia)",
+    "nota": "Cambio de mentalidad y de rumbo: volver la vida hacia Dios."
+   },
+   {
+    "p": "Vestido de piel de camello y un cinturón de cuero",
+    "nota": "Recuerda al profeta Elías (2 Re 1,8); se esperaba que Elías volviera antes del Mesías (Mal 3,23)."
+   },
+   {
+    "p": "Bautizar",
+    "nota": "Significa «sumergir». Juan sumerge en el agua; Jesús sumergirá en el Espíritu."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "1",
+    "t": "El título: comienza la Buena Noticia de Jesús."
+   },
+   {
+    "vv": "2-3",
+    "t": "La profecía: un mensajero prepara el camino."
+   },
+   {
+    "vv": "4-6",
+    "t": "Juan en el desierto: predica, bautiza y vive con austeridad."
+   },
+   {
+    "vv": "7-8",
+    "t": "El anuncio: viene uno más fuerte, que bautizará con el Espíritu Santo."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia ve en Juan el Bautista al precursor: el último de los profetas, que prepara inmediatamente la venida de Cristo. Su bautismo de conversión anticipa el Bautismo cristiano, que da el Espíritu Santo. La conversión no es solo un esfuerzo moral: es responder a la gracia de Dios que viene a nuestro encuentro.",
+  "ccc": [
+   {
+    "n": "422",
+    "t": "«Comienzo de la Buena Noticia de Jesucristo, Hijo de Dios»."
+   },
+   {
+    "n": "523",
+    "t": "Juan el Bautista es el precursor inmediato del Señor."
+   },
+   {
+    "n": "717-720",
+    "t": "Juan, precursor, profeta y bautista, lleno del Espíritu Santo."
+   },
+   {
+    "n": "1427",
+    "t": "Jesús llama a la conversión: es parte esencial del anuncio del Reino."
+   },
+   {
+    "n": "1430",
+    "t": "La conversión interior: cambio del corazón hacia Dios."
+   }
+  ]
+ },
+ "espiritual": "La tradición ha leído el desierto como el lugar del silencio donde se escucha a Dios, y el camino que hay que allanar como el propio corazón. Preparar el camino del Señor es quitar lo que estorba para que Él pueda llegar: el orgullo, la indiferencia o un rencor guardado.",
+ "orar": {
+  "leer": "Lean el pasaje en voz alta. Noten cómo Juan habla poco de sí mismo y mucho del que viene.",
+  "meditar": "¿Qué «montaña» o qué «pozo» hay en mi camino que le dificulta al Señor llegar a mí?",
+  "orar": "Señor, quiero prepararte el camino. Dame la valentía de cambiar lo que tengo que cambiar.",
+  "contemplar": "Imaginen el desierto en silencio y a mucha gente caminando hacia el Jordán. Ustedes van entre ellos.",
+  "actuar": "Busquen esta semana un momento para la Reconciliación, o den un paso concreto para arreglar una relación."
+ },
+ "pregunta": "¿Quién ha sido para nosotros un «Juan Bautista», alguien que nos acercó a Jesús sin ponerse al centro?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 422, 523, 717-720, 1427, 1430",
+  "Benedicto XVI, Jesús de Nazaret I, cap. 1",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "revisar": [
+  "La frase destacada (Mc 1,3) se tomó de memoria de El Libro del Pueblo de Dios: confirmarla en vatican.va.",
+  "El enlace a Mc 1 en vatican.va se calculó a partir de los capítulos vecinos: confirmar que abra Marcos 1."
+ ],
+ "estado": "borrador",
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)"
+}

@@ -1,0 +1,176 @@
+{
+ "id": "lc-2-1-14",
+ "ref": "Lc 2,1-14",
+ "libro": "lc",
+ "cap": 2,
+ "vv": [
+  [
+   1,
+   14
+  ]
+ ],
+ "titulo": "Les ha nacido un Salvador",
+ "frase": {
+  "txt": "Hoy, en la ciudad de David, les ha nacido un Salvador, que es el Mesías, el Señor.",
+  "ref": "Lc 2,11"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PVK.HTM",
+ "liturgia": [
+  "Natividad del Señor, Misa de la noche (todos los ciclos)"
+ ],
+ "temas": [
+  "navidad",
+  "nacimiento de jesús",
+  "pobreza",
+  "alegría",
+  "paz",
+  "ángeles",
+  "pastores"
+ ],
+ "resena": "Lucas ubica el nacimiento de Jesús en la gran historia: el emperador Augusto ordena un censo. José y María viajan desde Nazaret a Belén, la ciudad de David. Allí nace Jesús y es acostado en un pesebre porque no había lugar para ellos. Los primeros en recibir la noticia son unos pastores, gente sencilla y poco considerada.",
+ "personas": [
+  {
+   "id": "augusto",
+   "n": "César Augusto",
+   "nota": "Primer emperador romano (27 a. C. - 14 d. C.). Lo llamaban «salvador» y traía la «paz romana»."
+  },
+  {
+   "id": "quirino",
+   "n": "Quirino",
+   "nota": "Gobernador romano de Siria. La fecha exacta de su censo es discutida por los historiadores."
+  },
+  {
+   "id": "jose",
+   "n": "José",
+   "nota": "Descendiente de David; por eso viaja a Belén."
+  },
+  {
+   "id": "maria",
+   "n": "María",
+   "nota": "Da a luz a su hijo primogénito y lo acuesta en un pesebre."
+  },
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "El recién nacido es anunciado como Salvador, Mesías y Señor."
+  },
+  {
+   "id": "pastores",
+   "n": "Los pastores",
+   "nota": "Trabajadores pobres, que vivían al margen. Son los primeros testigos."
+  },
+  {
+   "id": "angel-senor",
+   "n": "El Ángel del Señor y la multitud del ejército celestial",
+   "nota": "Anuncian la alegría y cantan la gloria de Dios."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "nazaret",
+   "n": "Nazaret",
+   "nota": "De donde parten José y María."
+  },
+  {
+   "id": "galilea",
+   "n": "Galilea",
+   "nota": "Región del norte, donde está Nazaret."
+  },
+  {
+   "id": "judea",
+   "n": "Judea",
+   "nota": "Región del sur, donde está Belén."
+  },
+  {
+   "id": "belen",
+   "n": "Belén",
+   "nota": "Pueblo pequeño de Judea, «la ciudad de David»; su nombre significa «casa del pan»."
+  },
+  {
+   "id": "siria",
+   "n": "Siria",
+   "nota": "Provincia romana gobernada por Quirino."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Pesebre",
+    "nota": "El comedero de los animales. Es la «señal» que reciben los pastores."
+   },
+   {
+    "p": "Albergue (katályma)",
+    "nota": "Puede ser una posada o la sala de huéspedes de una casa: no había lugar para ellos allí."
+   },
+   {
+    "p": "Salvador, Mesías, Señor",
+    "nota": "Tres títulos juntos. «Salvador» se le daba al emperador: Lucas lo afirma de un niño pobre."
+   },
+   {
+    "p": "Hombres amados por él",
+    "nota": "La paz es un regalo para quienes Dios ama gratuitamente, no un premio a los méritos."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "1-5",
+    "t": "El marco histórico: el censo y el viaje a Belén."
+   },
+   {
+    "vv": "6-7",
+    "t": "El nacimiento: pañales, pesebre y falta de lugar."
+   },
+   {
+    "vv": "8-12",
+    "t": "El anuncio a los pastores y la señal."
+   },
+   {
+    "vv": "13-14",
+    "t": "El canto de los ángeles: gloria a Dios y paz en la tierra."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia contempla en la Navidad el misterio de un admirable intercambio: Dios se hace pequeño para que nosotros podamos participar de su vida. Jesús nace pobre, y los primeros en recibir el anuncio son los pobres. El título de «Señor» que el ángel le da al niño es el mismo que la fe de Israel daba a Dios.",
+  "ccc": [
+   {
+    "n": "333",
+    "t": "Los ángeles acompañan la vida de Cristo y cantan en su nacimiento."
+   },
+   {
+    "n": "437",
+    "t": "El ángel anuncia a un Salvador, que es el Mesías, el Señor."
+   },
+   {
+    "n": "525",
+    "t": "Jesús nació en la humildad de un establo; los pastores son los primeros testigos."
+   },
+   {
+    "n": "526",
+    "t": "Hacerse niño respecto de Dios es la condición para entrar en el Reino."
+   }
+  ]
+ },
+ "espiritual": "San León Magno invitaba en Navidad: «Reconoce, cristiano, tu dignidad». La tradición ha visto en el pesebre de Belén, la «casa del pan», un anuncio de la Eucaristía: Jesús se hace alimento. Para cada uno, la señal sigue siendo la misma: a Dios se lo encuentra en lo pequeño y en lo pobre.",
+ "orar": {
+  "leer": "Lean el pasaje como si fuera la primera vez. Fíjense en el contraste entre el emperador y el niño en el pesebre.",
+  "meditar": "¿Hay lugar para Jesús en mi vida, o está todo ocupado? ¿Dónde están hoy los «pastores» que nadie mira?",
+  "orar": "Jesús, gracias por hacerte pequeño por mí. Haz lugar en mi corazón y enséñame a buscarte en los pobres.",
+  "contemplar": "Miren el pesebre de su casa o de la parroquia en silencio, un buen rato, sin decir nada.",
+  "actuar": "Hagan una visita o un gesto concreto de Navidad con alguien que esté solo."
+ },
+ "pregunta": "¿Qué tendría que cambiar en nuestra forma de celebrar la Navidad para que se parezca más a Belén?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 333, 437, 525-526",
+  "Benedicto XVI, La infancia de Jesús (2012), cap. 3",
+  "San León Magno, Sermón 1 sobre la Navidad",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "revisar": [
+  "Revisar la nota sobre el censo de Quirino: se optó por decir que la fecha es discutida, sin entrar en detalles."
+ ],
+ "estado": "borrador",
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)"
+}

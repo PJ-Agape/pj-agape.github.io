@@ -1,0 +1,488 @@
+{
+ "version": 1,
+ "generado": "2026-11-29",
+ "pasajes": [
+  {
+   "id": "mc-1-1-8",
+   "ref": "Mc 1,1-8",
+   "libro": "mc",
+   "cap": 1,
+   "vv": [
+    [
+     1,
+     8
+    ]
+   ],
+   "titulo": "Preparen el camino",
+   "frase": {
+    "txt": "Preparen el camino del Señor, allanen sus senderos.",
+    "ref": "Mc 1,3"
+   },
+   "temas": [
+    "conversión",
+    "adviento",
+    "bautismo",
+    "espíritu santo",
+    "desierto",
+    "buena noticia"
+   ],
+   "liturgia": [
+    "Domingo II de Adviento, ciclo B"
+   ],
+   "personas": [
+    "juan-bautista",
+    "isaias",
+    "jesus"
+   ],
+   "lugares": [
+    "desierto",
+    "jordan",
+    "judea",
+    "jerusalen"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "mc-13-33-37",
+   "ref": "Mc 13,33-37",
+   "libro": "mc",
+   "cap": 13,
+   "vv": [
+    [
+     33,
+     37
+    ]
+   ],
+   "titulo": "Estén despiertos",
+   "frase": {
+    "txt": "Tengan cuidado y estén prevenidos porque no saben cuándo llegará el momento.",
+    "ref": "Mc 13,33"
+   },
+   "temas": [
+    "vigilancia",
+    "espera",
+    "adviento",
+    "venida del Señor",
+    "responsabilidad",
+    "servicio"
+   ],
+   "liturgia": [
+    "Domingo I de Adviento, ciclo B"
+   ],
+   "personas": [
+    "jesus",
+    "discipulos"
+   ],
+   "lugares": [
+    "monte-olivos"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lc-1-26-38",
+   "ref": "Lc 1,26-38",
+   "libro": "lc",
+   "cap": 1,
+   "vv": [
+    [
+     26,
+     38
+    ]
+   ],
+   "titulo": "El sí de María",
+   "frase": {
+    "txt": "Yo soy la servidora del Señor, que se cumpla en mí lo que has dicho.",
+    "ref": "Lc 1,38"
+   },
+   "temas": [
+    "vocación",
+    "fe",
+    "maría",
+    "encarnación",
+    "espíritu santo",
+    "confianza",
+    "anunciación"
+   ],
+   "liturgia": [
+    "Domingo IV de Adviento, ciclo B",
+    "Inmaculada Concepción de la Virgen María (8 de diciembre)",
+    "Anunciación del Señor (25 de marzo)"
+   ],
+   "personas": [
+    "maria",
+    "gabriel",
+    "jose",
+    "david",
+    "isabel",
+    "jesus"
+   ],
+   "lugares": [
+    "nazaret",
+    "galilea"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "lc-2-1-14",
+   "ref": "Lc 2,1-14",
+   "libro": "lc",
+   "cap": 2,
+   "vv": [
+    [
+     1,
+     14
+    ]
+   ],
+   "titulo": "Les ha nacido un Salvador",
+   "frase": {
+    "txt": "Hoy, en la ciudad de David, les ha nacido un Salvador, que es el Mesías, el Señor.",
+    "ref": "Lc 2,11"
+   },
+   "temas": [
+    "navidad",
+    "nacimiento de jesús",
+    "pobreza",
+    "alegría",
+    "paz",
+    "ángeles",
+    "pastores"
+   ],
+   "liturgia": [
+    "Natividad del Señor, Misa de la noche (todos los ciclos)"
+   ],
+   "personas": [
+    "augusto",
+    "quirino",
+    "jose",
+    "maria",
+    "jesus",
+    "pastores",
+    "angel-senor"
+   ],
+   "lugares": [
+    "nazaret",
+    "galilea",
+    "judea",
+    "belen",
+    "siria"
+   ],
+   "estado": "borrador"
+  },
+  {
+   "id": "jn-1-1-18",
+   "ref": "Jn 1,1-18",
+   "libro": "jn",
+   "cap": 1,
+   "vv": [
+    [
+     1,
+     18
+    ]
+   ],
+   "titulo": "La Palabra se hizo carne",
+   "frase": {
+    "txt": "Y la Palabra se hizo carne y habitó entre nosotros.",
+    "ref": "Jn 1,14"
+   },
+   "temas": [
+    "navidad",
+    "encarnación",
+    "palabra de dios",
+    "luz",
+    "hijos de dios",
+    "creación",
+    "gracia"
+   ],
+   "liturgia": [
+    "Natividad del Señor, Misa del día (todos los ciclos)",
+    "Domingo II después de Navidad"
+   ],
+   "personas": [
+    "jesus",
+    "juan-bautista",
+    "moises"
+   ],
+   "lugares": [],
+   "estado": "borrador"
+  },
+  {
+   "id": "jn-1-6-8-19-28",
+   "ref": "Jn 1,6-8.19-28",
+   "libro": "jn",
+   "cap": 1,
+   "vv": [
+    [
+     6,
+     8
+    ],
+    [
+     19,
+     28
+    ]
+   ],
+   "titulo": "Testigo de la luz",
+   "frase": {
+    "txt": "Yo soy una voz que grita en el desierto: Allanen el camino del Señor.",
+    "ref": "Jn 1,23"
+   },
+   "temas": [
+    "testimonio",
+    "identidad",
+    "humildad",
+    "alegría",
+    "adviento",
+    "luz"
+   ],
+   "liturgia": [
+    "Domingo III de Adviento (Gaudete), ciclo B"
+   ],
+   "personas": [
+    "juan-bautista",
+    "sacerdotes-levitas",
+    "fariseos",
+    "elias",
+    "isaias"
+   ],
+   "lugares": [
+    "jerusalen",
+    "betania-jordan",
+    "desierto"
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "personas": [
+  {
+   "id": "augusto",
+   "n": "César Augusto",
+   "nota": "Primer emperador romano (27 a. C. - 14 d. C.).",
+   "pasajes": [
+    "lc-2-1-14"
+   ]
+  },
+  {
+   "id": "david",
+   "n": "David",
+   "nota": "Pastor de Belén que llegó a ser el gran rey de Israel. Dios le prometió un reino sin fin.",
+   "pasajes": [
+    "lc-1-26-38"
+   ]
+  },
+  {
+   "id": "angel-senor",
+   "n": "El Ángel del Señor y la multitud del ejército celestial",
+   "nota": "Anuncian la alegría y cantan la gloria de Dios.",
+   "pasajes": [
+    "lc-2-1-14"
+   ]
+  },
+  {
+   "id": "gabriel",
+   "n": "El ángel Gabriel",
+   "nota": "Ángel enviado por Dios. Su nombre significa «fuerza de Dios».",
+   "pasajes": [
+    "lc-1-26-38"
+   ]
+  },
+  {
+   "id": "elias",
+   "n": "Elías",
+   "nota": "Profeta del siglo IX a. C., defensor del único Dios. Se esperaba su regreso antes del día del Señor.",
+   "pasajes": [
+    "jn-1-6-8-19-28"
+   ]
+  },
+  {
+   "id": "isabel",
+   "n": "Isabel",
+   "nota": "Pariente de María y madre de Juan el Bautista.",
+   "pasajes": [
+    "lc-1-26-38"
+   ]
+  },
+  {
+   "id": "isaias",
+   "n": "Isaías",
+   "nota": "Gran profeta de Jerusalén del siglo VIII a. C. Su libro anuncia al Mesías y consuela al pueblo.",
+   "pasajes": [
+    "jn-1-6-8-19-28",
+    "mc-1-1-8"
+   ]
+  },
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "El Hijo de Dios hecho hombre, nacido de María. Es el centro de toda la Escritura.",
+   "pasajes": [
+    "jn-1-1-18",
+    "lc-1-26-38",
+    "lc-2-1-14",
+    "mc-1-1-8",
+    "mc-13-33-37"
+   ]
+  },
+  {
+   "id": "jose",
+   "n": "José",
+   "nota": "Esposo de María, descendiente de David. Cuidó a Jesús como padre en Nazaret.",
+   "pasajes": [
+    "lc-1-26-38",
+    "lc-2-1-14"
+   ]
+  },
+  {
+   "id": "juan-bautista",
+   "n": "Juan el Bautista",
+   "nota": "Hijo de Zacarías e Isabel. Profeta que preparó la llegada de Jesús, lo bautizó en el Jordán y dio testimonio de Él.",
+   "pasajes": [
+    "jn-1-1-18",
+    "jn-1-6-8-19-28",
+    "mc-1-1-8"
+   ]
+  },
+  {
+   "id": "discipulos",
+   "n": "Los discípulos",
+   "nota": "Pedro, Santiago, Juan y Andrés le habían preguntado cuándo sucedería todo (13,3-4).",
+   "pasajes": [
+    "mc-13-33-37"
+   ]
+  },
+  {
+   "id": "fariseos",
+   "n": "Los fariseos",
+   "nota": "Grupo judío muy cuidadoso de la Ley; quieren saber con qué autoridad bautiza.",
+   "pasajes": [
+    "jn-1-6-8-19-28"
+   ]
+  },
+  {
+   "id": "pastores",
+   "n": "Los pastores",
+   "nota": "Trabajadores pobres, que vivían al margen. Son los primeros testigos.",
+   "pasajes": [
+    "lc-2-1-14"
+   ]
+  },
+  {
+   "id": "maria",
+   "n": "María",
+   "nota": "La madre de Jesús, de Nazaret. Dijo sí al plan de Dios y acompañó a su Hijo hasta la cruz.",
+   "pasajes": [
+    "lc-1-26-38",
+    "lc-2-1-14"
+   ]
+  },
+  {
+   "id": "moises",
+   "n": "Moisés",
+   "nota": "El que guió a Israel en la salida de Egipto y recibió la Ley en el Sinaí.",
+   "pasajes": [
+    "jn-1-1-18"
+   ]
+  },
+  {
+   "id": "quirino",
+   "n": "Quirino",
+   "nota": "Gobernador romano de Siria.",
+   "pasajes": [
+    "lc-2-1-14"
+   ]
+  },
+  {
+   "id": "sacerdotes-levitas",
+   "n": "Sacerdotes y levitas",
+   "nota": "Responsables del culto del Templo, enviados para averiguar quién es Juan.",
+   "pasajes": [
+    "jn-1-6-8-19-28"
+   ]
+  }
+ ],
+ "lugares": [
+  {
+   "id": "belen",
+   "n": "Belén",
+   "nota": "Pequeño pueblo de Judea, ciudad de David, donde nació Jesús. Su nombre significa «casa del pan».",
+   "pasajes": [
+    "lc-2-1-14"
+   ]
+  },
+  {
+   "id": "betania-jordan",
+   "n": "Betania, al otro lado del Jordán",
+   "nota": "Lugar al otro lado del Jordán donde bautizaba Juan.",
+   "pasajes": [
+    "jn-1-6-8-19-28"
+   ]
+  },
+  {
+   "id": "desierto",
+   "n": "El desierto",
+   "nota": "En la Biblia, lugar de prueba, de silencio y de encuentro con Dios.",
+   "pasajes": [
+    "jn-1-6-8-19-28",
+    "mc-1-1-8"
+   ]
+  },
+  {
+   "id": "galilea",
+   "n": "Galilea",
+   "nota": "Región del norte de Israel, donde Jesús vivió y comenzó a predicar.",
+   "pasajes": [
+    "lc-1-26-38",
+    "lc-2-1-14"
+   ]
+  },
+  {
+   "id": "jerusalen",
+   "n": "Jerusalén",
+   "nota": "La ciudad santa, con el Templo. Allí Jesús murió y resucitó.",
+   "pasajes": [
+    "jn-1-6-8-19-28",
+    "mc-1-1-8"
+   ]
+  },
+  {
+   "id": "judea",
+   "n": "Judea",
+   "nota": "Región del sur de Israel, con Jerusalén como capital.",
+   "pasajes": [
+    "lc-2-1-14",
+    "mc-1-1-8"
+   ]
+  },
+  {
+   "id": "monte-olivos",
+   "n": "Monte de los Olivos",
+   "nota": "Colina frente al Templo de Jerusalén, al este de la ciudad.",
+   "pasajes": [
+    "mc-13-33-37"
+   ]
+  },
+  {
+   "id": "nazaret",
+   "n": "Nazaret",
+   "nota": "Aldea de Galilea donde vivieron María y José, y donde creció Jesús.",
+   "pasajes": [
+    "lc-1-26-38",
+    "lc-2-1-14"
+   ]
+  },
+  {
+   "id": "jordan",
+   "n": "Río Jordán",
+   "nota": "El principal río de Israel. Allí bautizaba Juan y fue bautizado Jesús.",
+   "pasajes": [
+    "mc-1-1-8"
+   ]
+  },
+  {
+   "id": "siria",
+   "n": "Siria",
+   "nota": "Provincia romana al norte de Israel.",
+   "pasajes": [
+    "lc-2-1-14"
+   ]
+  }
+ ]
+}

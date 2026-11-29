@@ -477,6 +477,9 @@ async function countWeek(yaVino) {
 }
 export const getPanelCfg = () => getContent("panel");
 export const savePanelCfg = (d) => setContent("panel", d);
+// Lámpara: fichas aprobadas por el administrador desde la app ({ revisados: { "pasaje:id": fecha } })
+export const getLamparaCfg = () => getContent("lampara");
+export const saveLamparaCfg = (d) => setContent("lampara", d);
 export async function weekStats(keys) {
   if (!enabled || !db) return [];
   let denied = false;

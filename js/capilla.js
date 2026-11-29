@@ -351,6 +351,7 @@ const WICO = {
   cancionero: WI('<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>'),
   intenciones: WI('<path d="M12 3c2 2.5 3 4.2 3 5.8a3 3 0 0 1-6 0C9 7.2 10 5.5 12 3z"/><rect x="9" y="12" width="6" height="9" rx="1"/>'),
   misa: WI('<path d="M7 3h10l-1.5 7a3.5 3.5 0 0 1-7 0z"/><path d="M12 13.5V19M8 21h8"/>'),
+  lampara: WI('<path d="M3 14.5c0-1.6 4-2.5 9-2.5s9 .9 9 2.5-3.2 4.5-9 4.5-9-2.9-9-4.5z"/><path d="M21 14.5 23 13"/><path d="M12 12V9.5"/><path d="M12 3.5c1.3 1.5 2 2.7 2 3.7a2 2 0 0 1-4 0c0-1 .7-2.2 2-3.7z"/>'),
   radio: WI('<rect x="3" y="8" width="18" height="12" rx="2.5"/><path d="M7 8 17 3.5"/><circle cx="15.5" cy="14" r="2.6"/><path d="M6.5 12.5h4M6.5 15.5h4"/>'),
 };
 let wheelItems = [];
@@ -362,6 +363,7 @@ function wheelHTML(mk, my, now) {
     { k: "rato", t: "Con Jesús", go: [["En casa o donde estés", () => ctx.actions.capGuide({ dataset: { k: "casa" } })], ["Ante el Santísimo", () => ctx.actions.capGuide({ dataset: { k: "adoracion" } })]] },
     { k: "salmos", t: "Salmos", go: [["Entrar", "#/salmos"]] },
     { k: "oremus", t: "Recemos", go: [["Entrar", "#/oremus"]] },
+    { k: "lampara", t: "Lámpara", go: [["Entender y orar un pasaje", "#/lampara"]] },
     { k: "cancionero", t: "Cancionero", go: [["Entrar", "#/cancionero"]] },
     { k: "intenciones", t: "Intenciones", go: [["Entrar", () => { if (!altarOpen) setAltar(true); setTimeout(scrollTo("cap-velas"), 60); }]] },
   ];
@@ -450,6 +452,7 @@ export function view(opt = {}) {
     <div class="cap-vbox" id="capEvVid" ${vidSel === "ev" ? "" : "hidden"}>${evVideoHTML()}</div>
     <div class="cap-a-ev" id="capGospel">${gospelHead(s)}</div>
     <a class="cap-hoy-link" id="capEvLink" href="${esc(evUrl())}" target="_blank" rel="noopener">Leer el Evangelio completo en Vatican News ${icon("arrowR")}</a>
+    <div id="capLampara"></div>
     <div id="capSaludo"></div>
     ${TP.despuesHTML()}
     ${ctx.cloud.enabled && st().isAdmin ? `<button class="btn btn-sm btn-ghost cap-mv-edit" data-action="capMisaVivo">${icon("edit")} Cambiar el enlace de la Misa en vivo</button>` : ""}
@@ -579,6 +582,9 @@ function paintGospel() {
   const vb = document.getElementById("capEvVid"); if (vb) vb.innerHTML = evVideoHTML();
   const ln = document.getElementById("capEvLink"); if (ln) ln.href = evUrl();
   const g = pick();
+  // Lámpara: si el Evangelio de hoy tiene ficha, un enlace para estudiarlo
+  if (g && g.cita && document.getElementById("capLampara")) import("./lampara.js").then((m) => m.capillaLink(g.cita))
+    .then((h) => { const b = document.getElementById("capLampara"); if (b) b.innerHTML = h || ""; }).catch(() => {});
 }
 
 // ---------------------------------------------------------------------------

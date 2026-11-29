@@ -1,0 +1,132 @@
+{
+ "id": "mc-13-33-37",
+ "ref": "Mc 13,33-37",
+ "libro": "mc",
+ "cap": 13,
+ "vv": [
+  [
+   33,
+   37
+  ]
+ ],
+ "titulo": "Estén despiertos",
+ "frase": {
+  "txt": "Tengan cuidado y estén prevenidos porque no saben cuándo llegará el momento.",
+  "ref": "Mc 13,33"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PVF.HTM",
+ "liturgia": [
+  "Domingo I de Adviento, ciclo B"
+ ],
+ "temas": [
+  "vigilancia",
+  "espera",
+  "adviento",
+  "venida del Señor",
+  "responsabilidad",
+  "servicio"
+ ],
+ "resena": "Es el final del gran discurso de Jesús sobre el fin de los tiempos, pronunciado frente al Templo pocos días antes de su Pasión. En vez de dar fechas, Jesús cuenta una parábola breve: un hombre se va de viaje y deja a cada servidor su tarea, y al portero le encarga vigilar. La palabra que se repite es una sola: velar.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Habla a sus discípulos, y a través de ellos a todos: «Lo que les digo a ustedes, lo digo a todos» (v. 37)."
+  },
+  {
+   "id": "discipulos",
+   "n": "Los discípulos",
+   "nota": "Pedro, Santiago, Juan y Andrés le habían preguntado cuándo sucedería todo (13,3-4)."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "monte-olivos",
+   "n": "Monte de los Olivos",
+   "nota": "Jesús pronuncia este discurso sentado frente al Templo (13,3)."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Tengan cuidado (en griego, blépete)",
+    "nota": "Literalmente «miren»: abrir los ojos para no dejarse engañar."
+   },
+   {
+    "p": "Velen (gregoréite)",
+    "nota": "Estar despierto, no dormirse. Se repite tres veces en estos pocos versículos."
+   },
+   {
+    "p": "El momento (kairós)",
+    "nota": "No es una hora del reloj, sino el tiempo oportuno que Dios decide."
+   },
+   {
+    "p": "Al atardecer, a medianoche, al canto del gallo o por la mañana",
+    "nota": "Son las cuatro guardias de la noche según el modo romano de contarla. Marcos usará los mismos momentos al narrar la Pasión: la Cena al atardecer, Getsemaní de noche, la negación de Pedro al canto del gallo y la entrega a Pilato por la mañana."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "33",
+    "t": "La llamada: estén atentos, porque no saben cuándo."
+   },
+   {
+    "vv": "34",
+    "t": "La parábola: el dueño se va y confía a cada uno su tarea."
+   },
+   {
+    "vv": "35-36",
+    "t": "La aplicación: velen, para que no los encuentre dormidos."
+   },
+   {
+    "vv": "37",
+    "t": "La conclusión: la llamada es para todos."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que vivimos el tiempo entre la primera venida de Cristo y su venida gloriosa: es un tiempo de espera y de vigilancia, no de miedo. Nadie conoce el día ni la hora, y por eso cada momento es importante. En Adviento la Iglesia actualiza la espera del Mesías y renueva el deseo de su segunda venida.",
+  "ccc": [
+   {
+    "n": "524",
+    "t": "En Adviento la Iglesia actualiza la espera del Mesías."
+   },
+   {
+    "n": "672",
+    "t": "El tiempo presente es un tiempo de espera y de vigilancia."
+   },
+   {
+    "n": "673",
+    "t": "La venida gloriosa de Cristo es inminente, pero no nos toca conocer el tiempo."
+   },
+   {
+    "n": "2612",
+    "t": "La oración es también vigilancia del corazón."
+   },
+   {
+    "n": "2849",
+    "t": "Velar en oración para no caer en la tentación."
+   }
+  ]
+ },
+ "espiritual": "Los Padres de la Iglesia vieron en el portero a quienes cuidan la casa de Dios, y en la noche, la vida presente. Velar no es vivir con ansiedad, sino con el corazón despierto: hacer bien la tarea que a cada uno le fue confiada y reconocer al Señor que ya llega en lo cotidiano. La Pasión muestra lo difícil que es: los discípulos se durmieron en Getsemaní.",
+ "orar": {
+  "leer": "Lean el pasaje dos veces, despacio. Fíjense en cuántas veces aparece la palabra «velar».",
+  "meditar": "¿Qué tarea concreta me confió el Señor en mi casa, en mis estudios, en el grupo? ¿En qué cosas estoy «dormido»?",
+  "orar": "Señor, despiértame. No quiero que me encuentres distraído. Enséñame a esperarte haciendo bien lo que me pediste.",
+  "contemplar": "Quédense en silencio un minuto, imaginando la casa a oscuras y al portero atento a la puerta. El Señor viene.",
+  "actuar": "Elijan una cosa que vienen postergando y háganla esta semana, como quien prepara la casa para una visita."
+ },
+ "pregunta": "¿Qué nos adormece hoy como jóvenes, y qué nos ayuda a mantenernos despiertos en la fe?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 524, 672-673, 2612, 2849",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "revisar": [
+  "Confirmar que la lectura de las cuatro guardias en relación con la Pasión sea adecuada para el público."
+ ],
+ "estado": "borrador",
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)"
+}
