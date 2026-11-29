@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T12:31:28.055Z",
+ "actualizado": "2026-11-29T20:52:12.151Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,96 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Noche de los Templos: donde la belleza mostró el Templo vivo en una comunidad en Argentina",
+   "u": "https://www.ewtnnews.com/es/mundo/america/noche-templos-templo-vivo-argentina",
+   "d": "2026-11-29T20:30:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Foto_1_kegu0o.jpg",
+   "r": "Los dominicos propusieron a los jóvenes un encuentro con Cristo a través de la belleza durante la décima Noche de los Templos en Argentina."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV: \"En una comunidad que reza, el Señor cambia los corazones\"",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-comunidad-reza-corazones",
+   "d": "2026-11-29T19:02:08.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/WhatsApp_Image_2026-11-29_at_5.32.26_PM_w26qtc.jpg",
+   "r": "El Pontífice exhortó a los católicos a rezar y permanecer atentos durante el Adviento, cuidar de los necesitados y hacer de sus parroquias hogares acogedores…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Una universidad pública de Chiclayo, donde León XIV fue obispo, podría llevar el nombre del Papa",
+   "u": "https://www.ewtnnews.com/es/mundo/america/universidad-publica-chiclayo-leon-xiv",
+   "d": "2026-11-29T17:36:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/LeonUSAT_131126_rua6mq.jpg",
+   "r": "Una comisión del Congreso de Perú aprobó una propuesta para que la Universidad Nacional Autónoma de Chiclayo lleve el nombre de León XIV, quien fue obispo de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV a los jóvenes: ayuden a la Iglesia a reconocer las nuevas soledades",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-a-los-jovenes-ayuden-a-la-iglesia.html",
+   "d": "2026-11-29T17:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/29/2026-11-29-visita-pastorale-alla-parrocchia-di-san-carlo-de-sezz/1795973258025.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En la Misa celebrada esta tarde, primer domingo de Adviento, en la parroquia de San Carlo da Sezze, en el sector sur de la diócesis de Roma, que nació junto…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La Santa Sede pide un acceso más equitativo a los recursos satelitales en encuentro en Doha",
+   "u": "https://www.ewtnnews.com/es/vaticano/santa-sede-telecomunicaciones-dignidad-humana",
+   "d": "2026-11-29T16:20:34.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Disen%CC%83o_sin_ti%CC%81tulo_22_xhvuip.jpg",
+   "r": "La Santa Sede participó en la Conferencia de Plenipotenciarios de la Unión Internacional de Telecomunicaciones (UIT PP-26), celebrada en Doha (Catar) del 9 al…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Líbano: en marcha Baladna, el plan europeo para la recuperación del sur",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-11/libano-en-marcha-baladna-el-plan-europeo-para-la-recuperacion.html",
+   "d": "2026-11-29T15:40:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/03/14/09/1773476211185.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Nace un proyecto que prevé, hasta 2030, prestar apoyo a las comunidades del país de Oriente Medio, con el fin de reconstruir oportunidades y ofrecer un…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Fuerza Aérea del Perú niega que capitán muerto en accidente fuera piloto del helicóptero de León XIV",
+   "u": "https://www.ewtnnews.com/es/mundo/america/peru-niega-capitan-pilotara-helicoptero-papa-leon-xiv",
+   "d": "2026-11-29T15:19:37.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/001327250W_a88z3h.jpg",
+   "r": "La FAP aclaró que el capitán Bruno Rivas Zegarra, fallecido en un accidente que dejó ocho militares muertos, apoyó la visita de León XIV, pero no fue el…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "En la parroquia de San Carlo da Sezze los jóvenes son el motor de la comunidad",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/en-la-parroquia-de-san-carlo-da-sezze-los-jovenes-son-el-motor.html",
+   "d": "2026-11-29T14:51:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/27/screenshot-2026-11-27-alle-13-21-02aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La visita pastoral del Papa a Acilia, en el primer domingo de Adviento, es sentida como una bendición por los habitantes de la zona, que hace treinta años…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Papa León: Vigilar en calma para escuchar la voz de Dios",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-11/papa-leon-vigilar-en-calma-para-escuchar-la-voz-de-dios.html",
+   "d": "2026-11-29T12:02:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/29/2026-11-29-angelus/1795951058084.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Este primer domingo de Adviento, el Papa León XIV recordó a los más de 20 mil fieles congregados en la Plaza de San Pedro que es el momento de permanecer…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -47,7 +137,7 @@
    "sec": "iglesia",
    "t": "San Saturnino, obispo y mártir, asesinado por invocar el nombre del Dios verdadero",
    "u": "https://www.ewtnnews.com/es/mundo/cada-29-de-noviembre-se-celebra-a-san-saturnino-obispo-de-tolosa",
-   "d": "2026-11-29T03:00:35.000Z",
+   "d": "2026-11-29T06:11:04.000Z",
    "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/SanSaturnino_yhgsv3.jpg",
    "r": "Cada 29 de noviembre la Iglesia Católica celebra a San Saturnino, obispo de Tolosa (Toulouse), Galia (actual Francia) en el siglo III, fallecido alrededor del…"
   },
@@ -122,26 +212,6 @@
    "r": "En una cárcel de Santiago, el Cardenal Fernando Chomali bendijo los lápices de 120 presos que se preparan para la prueba de acceso a la universidad y les…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Las Fuerzas Armadas deben servir con respeto a la dignidad humana, dice el Papa",
-   "u": "https://www.ewtnnews.com/es/vaticano/fuerzas-armadas-dignidad-humana-leon",
-   "d": "2026-11-28T15:35:03.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Papa-Comisariado-Maritimo_z7v65q.jpg",
-   "r": "El Pontífice recibió en audiencia a los miembros del Cuerpo de Comisariado Militar Marítimo y sus familias, que este año llegó a su 150° aniversario."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León habla del diálogo interreligioso: La Verdad no es una idea, sino la Persona misma de Cristo",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-dialogo-interreligioso-verdad-cristo",
-   "d": "2026-11-28T14:14:35.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/_MAR3169_rav1o1.jpg",
-   "r": "El Papa León indicó que la búsqueda de la Verdad y la profesión de fe “nunca son motivo de odio, sino más bien caminos que se recorren juntos, con honestidad…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -192,66 +262,6 @@
    "r": "Una delegación encabezada por la hermana Raffaella Petrini, presidenta de la Gobernación del Estado de la Ciudad del Vaticano, y por la prefecta del…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El A, E, I, O, U del Adviento: 5 consejo pácticos para vivirlo en familia",
-   "u": "https://www.ewtnnews.com/es/mundo/estos-5-consejos-te-ayudaran-a-vivir-un-adviento-especial",
-   "d": "2026-11-27T23:51:37.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/shutterstock_2850613629_riuzvk.png",
-   "r": "Guía sencilla para recordar qué hacer durante estas semanas basada en las vocales."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Iglesia en Argentina saluda aprobación unánime de la ley para prevenir la ludopatía",
-   "u": "https://www.ewtnnews.com/es/mundo/america/iglesia-argentina-aprobacion-ley-ludopatia",
-   "d": "2026-11-27T22:45:12.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Ruleta_Shutterstock_pfwsvg.jpg",
-   "r": "La Comisión Episcopal de Pastoral Social saludó la aprobación, por unanimidad, de la ley para prevenir la ludopatía en Argentina."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "“La sociedad venezolana no cree en nadie”: Cardenal Porras habla sobre la renovación del TSJ",
-   "u": "https://www.ewtnnews.com/es/mundo/america/cardenal-porras-renovacion-tsj",
-   "d": "2026-11-27T21:29:16.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/1000018519.webp",
-   "r": "El Cardenal Baltazar Porras exigió transparencia en el proceso de renovación del Tribunal Supremo de Justicia (TSJ)."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa saluda a los feligreses de Sant’Andrea delle Fratte: “Caminen siempre unidos”",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-11/el-papa-saluda-a-los-feligreses-de-sant-andrea-delle-fratte.html",
-   "d": "2026-11-27T19:33:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/27/2026-11-27-visita-pastorale-alla-parrocchia-di-sant-andrea-delle/1795803774233.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Durante su visita a la basílica, situada en el centro de Roma, León XIV se reunió en dos ocasiones distintas con los grupos presentes en la parroquia y con el…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "México: Expertos de 14 países buscan caminos de reparación ante los abusos",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/mexico-expertos-caminos-reparacion-abusos-ceprome.html",
-   "d": "2026-11-27T17:24:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/27/ceprome-expert-meeting-2026-6.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Durante cuatro días, más de veinte especialistas dialogaron acerca de las mejores prácticas para avanzar en los procesos de acompañamiento y sanación de las…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Papa León: Llegar a Dios a través de la obediencia de María",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-11/papa-leon-llegar-a-dios-a-traves-de-la-obediencia-de-maria.html",
-   "d": "2026-11-27T16:50:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/27/2026-11-27-visita-pastorale-alla-parrocchia-di-sant-andrea-delle/1795803754076.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Hoy se conmemora a la Virgen María de la Medalla Milagrosa, una advocación que llevó al Papa León XIV a trasladarse a la Iglesia de San Andrés de las Fratte,…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -260,16 +270,6 @@
    "d": "2026-11-27T15:22:48.000Z",
    "img": "",
    "r": "La jornada se realizará el lunes 14 de diciembre en el Colegio Seminario Padre Alberto Hurtado de Chillán y convoca a docentes de Religión Católica de las 21…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Mary’s Meals alcanza la cifra de cuatro mil millones de comidas servidas",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-11/mary-s-meals-alcanza-la-cifra-de-cuatro-mil-millones-de-comidas.html",
-   "d": "2026-11-27T14:57:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/agosto/27/IMG_5663.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Al alcanzar Mary’s Meals el hito de los cuatro mil millones de comidas servidas en las escuelas, su fundador, Magnus MacFarlane-Barrow, recuerda al niño de…"
   },
   {
    "src": "diocesis",
