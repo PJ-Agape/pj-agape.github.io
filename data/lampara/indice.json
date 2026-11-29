@@ -40,7 +40,7 @@
     "judea",
     "jerusalen"
    ],
-   "estado": "borrador"
+   "estado": "revisado"
   },
   {
    "id": "mc-13-33-37",
@@ -76,7 +76,7 @@
    "lugares": [
     "monte-olivos"
    ],
-   "estado": "borrador"
+   "estado": "revisado"
   },
   {
    "id": "lc-1-26-38",
@@ -120,7 +120,7 @@
     "nazaret",
     "galilea"
    ],
-   "estado": "borrador"
+   "estado": "revisado"
   },
   {
    "id": "lc-2-1-14",
@@ -166,7 +166,7 @@
     "belen",
     "siria"
    ],
-   "estado": "borrador"
+   "estado": "revisado"
   },
   {
    "id": "jn-1-1-18",
@@ -203,7 +203,7 @@
     "moises"
    ],
    "lugares": [],
-   "estado": "borrador"
+   "estado": "revisado"
   },
   {
    "id": "jn-1-6-8-19-28",
@@ -248,7 +248,7 @@
     "betania-jordan",
     "desierto"
    ],
-   "estado": "borrador"
+   "estado": "revisado"
   }
  ],
  "personas": [

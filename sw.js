@@ -1,6 +1,6 @@
 // Service worker: permite usar la app sin conexión.
 // Sube este número cuando cambies archivos de la app (html, css, js) para renovar la caché.
-const VERSION = "agape-v477";
+const VERSION = "agape-v478";
 // Lámpara: las fichas que alguien abrió se guardan aparte, para que sigan disponibles sin conexión aunque cambie la versión.
 const LAMPARA = "agape-lampara";
 const SHELL = [
