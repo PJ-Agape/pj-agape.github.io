@@ -1063,7 +1063,7 @@ export function watchIntencionesRed(cb, onErr) {
 export const prayIntencionRed = (id, on) => fb.updateDoc(fb.doc(db, "intenciones_red", id), { [`prays.${user.uid}`]: on ? prayMark() : fb.deleteField() });
 
 // ---------------------------------------------------------------------------
-// Cancionero: canciones y repertorios (los ven quienes tienen cuenta; los edita el equipo).
+// Cancionero: canciones y repertorios (los ve cualquiera; los edita el equipo).
 // ---------------------------------------------------------------------------
 const watchCol = (name) => (cb, onErr) => {
   if (!enabled || !db) { onErr && onErr(new Error("offline")); return () => {}; }

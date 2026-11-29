@@ -128,21 +128,14 @@ const all = () => [...ORIGINALES, ...(songs || [])].sort((a, b) => a.title.local
 export const songList = () => all(); // para el buscador de Inicio
 const byId = (id) => all().find((s) => s.id === id);
 function watchAll() {
-  if (!st().ready) return;
+  if (!st().enabled) return; // el cancionero completo es libre: se carga también sin cuenta
   const a = ctx.cloud.watchCanciones((r) => { songs = r; repaint(); }, () => { songs = songs || []; repaint(); });
   const b = ctx.cloud.watchRepertorios((r) => { misas = r; repaint(); }, () => { misas = misas || []; repaint(); });
   ctx.onLeave(() => { a(); b(); });
 }
 let repaint = () => {};
 
-const gate = () => {
-  const s = st();
-  if (s.ready) return "";
-  return `<div class="card wall-join"><span class="tile-ico tile-brand" style="margin:0">${icon("book")}</span>
-    <div style="flex:1"><strong>Las canciones de la comunidad son para quienes tienen cuenta</strong>
-    <p class="muted small">Aquí ves las canciones originales de Ágape. Ingresa para ver todo el cancionero y los repertorios de cada misa.</p></div>
-    ${s.enabled ? `<button class="btn btn-primary btn-sm" data-action="signIn">Ingresar</button>` : ""}</div>`;
-};
+const gate = () => ""; // el cancionero está abierto para todos
 
 // ---------------------------------------------------------------------------
 // Lista  (#/cancionero)
@@ -197,7 +190,7 @@ function paintList() {
   if ($("#canLibro")) buildBook();
   const mb = $("#canMisas");
   if (mb) {
-    if (!st().ready) { mb.innerHTML = ""; return; }
+    if (!st().enabled) { mb.innerHTML = ""; return; }
     const list = (misas || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
     mb.innerHTML = list.length ? list.map((r) => `<a class="card link can-misa" href="#/cancionero/misa/${encodeURIComponent(r.id)}">
         <span class="can-date">${r.date ? `<b>${esc(r.date.slice(8, 10))}</b><small>${esc(new Date(r.date + "T12:00").toLocaleDateString("es-CL", { month: "short" }))}</small>` : "♪"}</span>
@@ -298,11 +291,11 @@ function buildBook(force) {
   const ixN = ixParts.length, off = 1 + ixN;
   const pages = [];
   const total = list.length;
-  const nTxt = songs === null && st().ready ? "Cargando canciones…" : `${total} ${total === 1 ? "canción" : "canciones"}${filtering() ? " con este filtro" : ""}`;
+  const nTxt = songs === null && st().enabled ? "Cargando canciones…" : `${total} ${total === 1 ? "canción" : "canciones"}${filtering() ? " con este filtro" : ""}`;
   pages.push({ k: "cover", html: coverHtml({ n: nTxt, go: total > 0 }) });
   ixParts.forEach(([a, b], i) => {
     const body = total ? list.slice(a, b).map((s) => ixItem(s, off + first.get(s.id))).join("")
-      : `<div class="cl-empty"><p class="muted">${songs === null && st().ready ? "Cargando canciones…" : "No hay canciones con ese filtro."}</p>
+      : `<div class="cl-empty"><p class="muted">${songs === null && st().enabled ? "Cargando canciones…" : "No hay canciones con ese filtro."}</p>
          ${canEdit() ? `<button class="btn btn-primary btn-sm" data-action="canNew">${icon("plus")} Agregar una canción</button>` : ""}</div>`;
     pages.push({ k: "ix" + i, html: pageHtml({ cls: "cl-index", head: ixHead(i > 0), body, foot: footHtml("", 1 + i) }) });
   });
@@ -481,8 +474,8 @@ function paintSong(id) {
   const box = $("#canSong"); if (!box) return;
   const s = byId(id);
   if (!s) {
-    box.innerHTML = songs === null && st().ready ? `<p class="muted" style="padding:30px;text-align:center">Cargando…</p>`
-      : `<div class="card" style="text-align:center;padding:30px"><h2 class="display">No encontramos esta canción</h2>${st().ready ? "" : `<p class="muted">Puede que necesites ingresar con tu cuenta.</p>`}<a class="btn btn-primary" style="margin-top:12px" href="#/cancionero">Volver al cancionero</a></div>`;
+    box.innerHTML = songs === null && st().enabled ? `<p class="muted" style="padding:30px;text-align:center">Cargando…</p>`
+      : `<div class="card" style="text-align:center;padding:30px"><h2 class="display">No encontramos esta canción</h2><a class="btn btn-primary" style="margin-top:12px" href="#/cancionero">Volver al cancionero</a></div>`;
     return;
   }
   cur = s;
@@ -530,7 +523,7 @@ export function viewMisa(id) {
 }
 function paintMisa(id) {
   const box = $("#canMisa"); if (!box) return;
-  if (!st().ready) { box.innerHTML = ""; return; }
+  if (!st().enabled) { box.innerHTML = ""; return; }
   const r = (misas || []).find((x) => x.id === id);
   if (!r) { box.innerHTML = misas === null ? `<p class="muted" style="padding:30px;text-align:center">Cargando…</p>` : `<div class="card" style="text-align:center;padding:30px"><h2 class="display">No encontramos este repertorio</h2><a class="btn btn-primary" style="margin-top:12px" href="#/cancionero">Volver</a></div>`; return; }
   const slots = (r.slots || []).filter((x) => x.id);
@@ -621,7 +614,7 @@ function songEditor(s) {
         <textarea class="textarea can-ta" name="body" rows="14" maxlength="20000" placeholder="Coro:\n[G]Amor que trans[D]forma,\n[Em]amor que se [C]da…">${esc(v.body || "")}</textarea>
         <span class="xs muted">Escribe cada acorde entre corchetes justo antes de la sílaba donde cambia: <code>[G]Amor que trans[D]forma</code>. Sirve <code>[Am]</code> o <code>[Lam]</code>. Una línea que termina en dos puntos (<code>Coro:</code>) es un título. Deja una línea en blanco entre estrofas.</span></div>
       <div class="field"><label>Enlace para escucharla (opcional)</label><input class="input" name="link" maxlength="400" value="${esc(v.link || "")}" placeholder="https://youtube.com/…"></div>
-      <p class="xs muted">Carga solo canciones que la comunidad canta, para uso interno. Las letras se ven solo con cuenta.</p>
+      <p class="xs muted">Carga solo canciones que la comunidad canta, para uso interno. Las letras las puede ver cualquier persona que abra la app.</p>
     </div>
     <div class="sheet-foot"><span class="spacer"></span><button type="button" class="btn btn-ghost" data-action="canClose">Cancelar</button><button class="btn btn-primary" type="submit">Guardar</button></div>
   </form>`;
@@ -894,7 +887,7 @@ function hojaLoad() {
 }
 function paintHoja() {
   const box = $("#canHoja"); if (!box || !hoja) return;
-  if (st().ready && (songs === null || !hojaLoad())) return;
+  if (st().enabled && (songs === null || !hojaLoad())) return;
   if (!hoja.loaded) hojaLoad();
   const list = all();
   const opts = (slot) => {
