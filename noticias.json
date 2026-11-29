@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T20:31:03.078Z",
+ "actualizado": "2026-11-29T02:36:30.274Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -22,6 +22,26 @@
  },
  "items": [
   {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispos de Colombia llaman en Adviento a construir una “nación reconciliada” ante la violencia",
+   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-colombia-adviento-nacion-reconciliada",
+   "d": "2026-11-28T21:48:06.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Bandera-Colombia_Shutterstock_170125_tz4tkp.jpg",
+   "r": "En su mensaje de Adviento, el Episcopado colombiano advierte sobre la violencia, la corrupción y la polarización, y llama a construir una “nación reconciliada…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Estos son los nuevos beatos mártires españoles: 9 seminaristas, un sacerdote y un laico",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/nuevos-beatos-martires-espanoles-seminaristas",
+   "d": "2026-11-28T20:39:10.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Alaezycomp_Madrid_fmkjpg.jpg",
+   "r": "La Catedral de la Almudena de Madrid acogió este sábado la beatificación de nueve seminaristas, un sacerdote y un laico asesinados por odio a la fe durante la…"
+  },
+  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -40,6 +60,16 @@
    "d": "2026-11-28T17:47:00.000Z",
    "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/_RBK2788_uzmwir.jpg",
    "r": "El mensaje para Cuaresma 2027 se basa en 2 Corintios 12,9 y en Magnifica humanitas."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "“Velen y estén preparados”",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/velen-y-esten-preparados-adviento-primer-domingo.html",
+   "d": "2026-11-28T17:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2018/11/29/AdobeStock_73491647.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El primer domingo de Adviento nos alerta sobre la venida del Salvador y cómo nos estamos preparando con el Evangelio para ese encuentro. Leer todo"
   },
   {
    "src": "aci",
@@ -212,16 +242,6 @@
    "r": "La asociación pontificia laical había sido impedida previamente de ordenar nuevos sacerdotes durante los últimos 7 años."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV pide a los obispos de Bolivia “generar encuentros” para superar la polarización",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-obispos-bolivia-polarizacion",
-   "d": "2026-11-27T16:29:34.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/_MAR2798_tce8qu.jpg",
-   "r": "León XIV alentó este viernes a los obispos de Bolivia a ser instrumentos de comunión y diálogo frente a la grave polarización que atraviesa el país"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -230,16 +250,6 @@
    "d": "2026-11-27T15:22:48.000Z",
    "img": "",
    "r": "La jornada se realizará el lunes 14 de diciembre en el Colegio Seminario Padre Alberto Hurtado de Chillán y convoca a docentes de Religión Católica de las 21…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Tras superar una adicción, un londinense pedalea 4.800 km hasta Jerusalén y descubre su vocación",
-   "u": "https://www.ewtnnews.com/es/mundo/adiccion-londinense-pedalea-jerusalen-vocacion",
-   "d": "2026-11-27T15:21:11.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/Foote9_qb2liw.jpg",
-   "r": "Después de años de adicción y desesperación, Andrew Foote logró la sobriedad, descubrió su fe, y pedaló hacia Tierra Santa tras una experiencia transformadora…"
   },
   {
    "src": "vatican",
@@ -260,16 +270,6 @@
    "d": "2026-11-27T14:15:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/23/i-giovani-di-zhytomyr-al-lavoro-sul-presepe-2026.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La iniciativa de un grupo de jóvenes de Zhytomyr, que producen y venden figuras de la Natividad para autofinanciarse el viaje a la JMJ de Seúl: no son solo…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Bambino Gesù: Onesti, confirmado como presidente del Consejo de Administración",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/bambino-gesu-onesti-confirmado-como-presidente-del-consejo.html",
-   "d": "2026-11-27T13:45:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2019/10/30/000197_13032019.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El nuevo mandato trienal se prolongará hasta la aprobación de las cuentas del ejercicio 2028. «Agradecido por la confianza, un compromiso que debe renovarse…"
   },
   {
    "src": "diocesis",
