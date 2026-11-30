@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-11-28": {
-   "titulo": "Sábado de la 34.ª semana del Tiempo Ordinario",
-   "cita": "Lc 21,34-36",
-   "frase": "Estén prevenidos y oren incesantemente.",
-   "reflexion": "_viuTtsgnyg",
-   "video": "02wY7mzjI8g"
-  },
   "2026-11-29": {
    "titulo": "1er domingo de Adviento",
    "cita": "Mc 13,33-37",
@@ -60,6 +53,11 @@
    "titulo": "La Inmaculada Concepción de la Virgen María",
    "cita": "Lc 1,26-38",
    "frase": "Alégrate, llena de gracia, el Señor está contigo."
+  },
+  "2026-12-09": {
+   "titulo": "Miércoles de la 2.ª semana de Adviento",
+   "cita": "Mt 11,28-30",
+   "frase": "Vengan a mí todos los que están afligidos y agobiados, y yo los aliviaré."
   }
  }
 }
