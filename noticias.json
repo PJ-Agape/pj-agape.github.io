@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T20:52:12.151Z",
+ "actualizado": "2026-11-30T02:55:34.819Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,36 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispos de México piden “un Congreso que represente a todos los mexicanos” en elecciones de 2027",
+   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-mexico-congreso-elecciones-2027",
+   "d": "2026-11-29T23:52:57.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Elecciones-Mexico_isxzar.jpg",
+   "r": "La Conferencia del Episcopado Mexicano pidió reglas que eviten una representación excesiva de los partidos en la Cámara de Diputados y respeten la voluntad de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Sor Alba Cediel Castillo: La vida consagrada debe ser un laboratorio de fraternidad",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/sor-alba-castillo-la-vida-consagrada-laboratorio-de-fraternidad.html",
+   "d": "2026-11-29T21:24:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/26/2026-11-26-partecipanti-all-assemblea-congiunta-dell-unione-supe/1795687393816.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "A lo largo de tres días, las superioras y superiores generales se congregaron en Sacrofano, en la provincia de Roma, para hallar un camino factible hacia la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV anima a los jóvenes a ser misioneros de la amistad",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-san-carlo-sezze-ninos-adolescentes-consejo-pastoral.html",
+   "d": "2026-11-29T20:56:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/29/2026-11-29-visita-pastorale-alla-parrocchia-di-san-carlo-de-sezz/1795966060590.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Durante su encuentro con los jóvenes de la parroquia de San Carlo da Sezze, en el suroeste de Roma, el Papa recordó cómo, en algunos casos, han sido los…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -202,16 +232,6 @@
    "r": "El primer domingo de Adviento nos alerta sobre la venida del Salvador y cómo nos estamos preparando con el Evangelio para ese encuentro. Leer todo"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Cardenal bendice lápices de 120 presos que rendirán examen de acceso a la universidad en Chile",
-   "u": "https://www.ewtnnews.com/es/mundo/america/cardenal-bendice-lapices-presos-chile",
-   "d": "2026-11-28T16:52:25.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Bendicion-lapices-Chomali-1_kkejpb.png",
-   "r": "En una cárcel de Santiago, el Cardenal Fernando Chomali bendijo los lápices de 120 presos que se preparan para la prueba de acceso a la universidad y les…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -240,26 +260,6 @@
    "d": "2026-11-28T10:50:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/28/2026-11-28-partecipanti-alla-conferenza-internazionale-su-sant-a/1795864060944.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En medio de la complejidad de nuestro tiempo, el Santo Padre puntualiza que la espiritualidad de san Agustín puede ayudar a la Iglesia a acercarse a las…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "«Libere Bolle», sueños que florecen tras las rejas",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/libere-bolle-podcast-rebibbia-presentacion-sala-pio-x.html",
-   "d": "2026-11-28T09:29:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/27/whatsapp-image-2026-11-27-at-17-24-10-2.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
-   "r": "En la sala San Pío X del Dicasterio para la Comunicación de la Santa Sede se presentó «Libere Bolle. Desde un escenario entre rejas, voces que liberan los…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La Santa Sede en la ITU PP-26: telecomunicaciones, equidad y dignidad humana",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/santa-sede-conferencia-union-telecomunicaciones-doha.html",
-   "d": "2026-11-28T09:13:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/28/55673705222-98a9b33666-k.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Una delegación encabezada por la hermana Raffaella Petrini, presidenta de la Gobernación del Estado de la Ciudad del Vaticano, y por la prefecta del…"
   },
   {
    "src": "diocesis",
