@@ -1,0 +1,18 @@
+{
+ "titulo": "Los Mandamientos, un regalo para la vida",
+ "intro": "Antes de pedir nada, Dios se presenta: «Yo soy el Señor, tu Dios, que te hice salir de Egipto, de un lugar de esclavitud» (Ex 20,2). Por eso los mandamientos no son una lista de prohibiciones: son el camino de libertad que un Padre le regala a sus hijos para que vivan bien.",
+ "lista": [
+  { "n": 1, "m": "Amarás a Dios sobre todas las cosas", "regalo": "Un centro que no se derrumba", "texto": "Cuando Dios está primero, nada más puede esclavizarnos: ni el celular, ni el éxito, ni los likes. Todo lo demás encuentra su lugar.", "pregunta": "¿Qué ocupa hoy el centro de mi vida?" },
+  { "n": 2, "m": "No tomarás el nombre de Dios en vano", "regalo": "Palabras que cuidan lo santo", "texto": "El nombre de alguien a quien amamos no se usa para burlarse ni para jurar en falso. Hablar de Dios con cariño también es una forma de rezar.", "pregunta": "¿Cómo hablo de Dios y de lo que es sagrado para otros?" },
+  { "n": 3, "m": "Santificarás las fiestas", "regalo": "Un día para respirar", "texto": "No somos máquinas. El domingo es para descansar, encontrarnos con Jesús en la misa y compartir con quienes amamos.", "pregunta": "¿Qué hago con mis domingos?" },
+  { "n": 4, "m": "Honrarás a tu padre y a tu madre", "regalo": "Raíces que sostienen", "texto": "La familia es el primer lugar donde aprendemos a amar. Honrar es agradecer, respetar y cuidar, también cuando no pensamos igual.", "pregunta": "¿Cuándo fue la última vez que le di las gracias a mi familia?" },
+  { "n": 5, "m": "No matarás", "regalo": "Toda vida vale", "texto": "Toda vida es un regalo, desde su comienzo hasta su final. También se hiere con palabras, burlas y abandono, y la propia vida merece cuidado.", "pregunta": "¿Mis palabras construyen o destruyen?" },
+  { "n": 6, "m": "No cometerás actos impuros", "regalo": "Un amor de verdad", "texto": "El cuerpo no es un objeto. Amar de verdad es cuidar, esperar y buscar el bien del otro, nunca usarlo.", "pregunta": "¿Qué significa para mí amar de verdad?" },
+  { "n": 7, "m": "No robarás", "regalo": "Lo justo y lo compartido", "texto": "Lo del otro importa. La honestidad en lo pequeño, en una prueba o en el trabajo, es lo que hace posible la confianza.", "pregunta": "¿Soy alguien en quien se puede confiar?" },
+  { "n": 8, "m": "No darás falso testimonio ni mentirás", "regalo": "La verdad nos hace libres", "texto": "La mentira encierra; la verdad libera. También en las redes: no al chisme ni a la funa, sí a cuidar la fama de los demás.", "pregunta": "¿Hablo de los demás como quisiera que hablaran de mí?" },
+  { "n": 9, "m": "No consentirás pensamientos ni deseos impuros", "regalo": "Una mirada limpia", "texto": "Mirar a las personas como personas, nunca como cosas. La pureza empieza en el corazón y en lo que elegimos mirar.", "pregunta": "¿Qué alimenta mi mirada?" },
+  { "n": 10, "m": "No codiciarás los bienes ajenos", "regalo": "La alegría de lo propio", "texto": "Compararse roba la alegría. Agradecer lo que tenemos nos libera de vivir mirando lo que tienen los demás.", "pregunta": "¿Qué tengo hoy para agradecer?" }
+ ],
+ "cierre": "Jesús no vino a abolir los mandamientos, sino a llevarlos a su plenitud (Mt 5,17). Los resumió en dos: amar a Dios con todo el corazón y al prójimo como a uno mismo (Mt 22,37-40). Vividos así, no pesan: liberan.",
+ "fuentes": ["Éxodo 20,1-17 y Deuteronomio 5,6-21", "Catecismo de la Iglesia Católica, 2052-2557 (la ley de Dios y el Decálogo)"]
+}

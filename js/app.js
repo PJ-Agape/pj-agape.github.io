@@ -10,6 +10,7 @@ import * as mano from "./mano.js";
 import * as noticias from "./noticias.js";
 import * as lampara from "./lampara.js";
 import * as rincon from "./rincon.js";
+import * as mandamientos from "./mandamientos.js";
 import * as sobremi from "./sobremi.js";
 import * as chat from "./chat.js";
 import * as avisos from "./avisos.js";
@@ -110,6 +111,7 @@ const routes = [
   [/^\/materiales(?:\?f=([a-z]+))?$/, (f) => { location.replace(`#/recursos${f ? "?f=" + f : ""}`); return null; }, "formacion"],
   [/^\/oracion$/, () => capilla.view(), "oracion"],
   [/^\/rincon$/, () => rincon.view(), "oracion"],
+  [/^\/mandamientos$/, () => mandamientos.view(), "formacion"],
   [/^\/lampara(?:\?q=(.*))?$/, (q) => lampara.view(q || ""), "oracion"],
   [/^\/lampara\/libro\/([a-z0-9]+)$/, (id) => lampara.viewLibro(id), "oracion"],
   [/^\/lampara\/vida\/([a-z0-9-]+)$/, (id) => lampara.viewVida(id), "oracion"],
@@ -225,7 +227,7 @@ async function renderNow() {
 // Lo más visto (Gestión → Estadísticas): a qué sección corresponde cada pantalla.
 const VISTA_RUTAS = [
   [/^\/$/, "inicio"], [/^\/evangelio/, "evangelio"], [/^\/oracion\/velas/, "intenciones"], [/^\/oracion\/(rosario|maria)/, "rosario"],
-  [/^\/oracion\/silencio/, "rato"], [/^\/oracion\/radio/, "radio"], [/^\/oracion/, "capilla"], [/^\/oremus/, "oremus"], [/^\/lampara/, "lampara"], [/^\/salmos/, "salmos"],
+  [/^\/oracion\/silencio/, "rato"], [/^\/oracion\/radio/, "radio"], [/^\/oracion/, "capilla"], [/^\/oremus/, "oremus"], [/^\/lampara/, "lampara"], [/^\/mandamientos/, "mandamientos"], [/^\/salmos/, "salmos"],
   [/^\/cancionero/, "cancionero"], [/^\/red$/, "comunidad"], [/^\/muro/, "muro"], [/^\/chat/, "chat"], [/^\/momentos/, "momentos"],
   [/^\/juegos/, "juegos"], [/^\/podcast/, "podcast"], [/^\/agenda/, "agenda"], [/^\/recursos/, "formacion"],
   [/^\/(materiales|imprimir|credenciales)/, "materiales"],
@@ -610,6 +612,7 @@ function viewMaterials(abrir) {
     ["oracion", "Oración", "#3d6bf0", "Para rezar solos o en el encuentro.", [
       row("#/oremus", "book", "Recemos juntos", "Nuestras oraciones y las de siempre, en un solo lugar"),
       row("#/salmos", "book", "Oremos con los salmos", "Un salmo para cada momento y cómo rezarlo paso a paso"),
+      row("#/mandamientos", "sparkle", "Los Diez Mandamientos, un regalo para la vida", "No prohibiciones, sino un camino de libertad. Con infografía para compartir"),
     ]],
     ["guias", "Guías para el encuentro", "#9fd8ff", "Pautas breves para preparar y acompañar cada reunión.", [
       row("#/dinamicas", "sparkle", "Banco de dinámicas", "Rompehielos, juegos, oración y reflexión, por para qué sirven"), ...guides.map(guide)]],
@@ -1002,6 +1005,7 @@ mano.setup({ actions, render: () => render(), onAfterRender, onLeave, cloud });
 noticias.setup({ actions, render: () => render(), onAfterRender, cloud });
 lampara.setup({ actions, render: () => render(), onAfterRender, cloud });
 rincon.setup({ actions, onAfterRender, cloud });
+mandamientos.setup({ actions, onAfterRender });
 sobremi.setup({ actions, render: () => render(), onAfterRender, cloud });
 window.addEventListener("agape:logro", () => toast("¡Felicitaciones! Compartimos tu logro en el muro de la comunidad", "ok", 6000));
 chat.setup({ actions, render: () => render(), onAfterRender, onLeave, cloud });
