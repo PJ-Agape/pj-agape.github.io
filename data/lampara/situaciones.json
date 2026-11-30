@@ -2,99 +2,253 @@
  "version": 1,
  "nota": "«Para tu vida»: situaciones con pasajes de Lámpara. Cada pasaje es una ficha en data/lampara/pasajes/.",
  "grupos": [
-  { "id": "siento", "t": "Cómo me siento" },
-  { "id": "vivo", "t": "Lo que estoy viviendo" },
-  { "id": "busco", "t": "Lo que estoy buscando" }
+  {
+   "id": "siento",
+   "t": "Cómo me siento"
+  },
+  {
+   "id": "vivo",
+   "t": "Lo que estoy viviendo"
+  },
+  {
+   "id": "busco",
+   "t": "Lo que estoy buscando"
+  }
  ],
  "situaciones": [
   {
-   "id": "ansiedad", "grupo": "siento", "t": "Ansiedad", "gancho": "Cuando la cabeza no para y el futuro asusta",
+   "id": "ansiedad",
+   "grupo": "siento",
+   "t": "Ansiedad",
+   "gancho": "Cuando la cabeza no para y el futuro asusta",
    "intro": "A veces la preocupación no deja dormir, el pecho se aprieta y todo parece urgente. Jesús conocía esa inquietud en la gente que lo escuchaba, y no la despreció. Les habló de pájaros y flores, de un Padre que sabe lo que necesitamos y de vivir un día a la vez.",
-   "pasajes": ["mt-6-25-34", "flp-4-4-7", "mt-11-28-30"],
+   "pasajes": [
+    "mt-6-25-34",
+    "flp-4-4-7",
+    "mt-11-28-30"
+   ],
    "oracion": "Señor, mi cabeza no para. Te entrego lo que me preocupa, lo que puedo cambiar y lo que no. Dame paz para hoy, solo para hoy.",
    "paso": "Escriban en un papel lo que les preocupa. Marquen lo que depende de ustedes y hagan hoy una sola cosa al respecto. El resto, déjenlo en manos de Dios.",
    "pregunta": "¿Qué cosas nos generan más ansiedad como jóvenes, y cómo podemos acompañarnos?",
    "ayuda": true,
-   "palabras": ["ansioso", "ansiedad", "angustia", "preocupado", "estrés", "nervios", "miedo al futuro", "no puedo dormir", "pánico"]
+   "palabras": [
+    "ansioso",
+    "ansiedad",
+    "angustia",
+    "preocupado",
+    "estrés",
+    "nervios",
+    "miedo al futuro",
+    "no puedo dormir",
+    "pánico"
+   ]
   },
   {
-   "id": "tristeza", "grupo": "siento", "t": "Tristeza", "gancho": "Cuando todo pesa y no saben bien por qué",
+   "id": "tristeza",
+   "grupo": "siento",
+   "t": "Tristeza",
+   "gancho": "Cuando todo pesa y no saben bien por qué",
    "intro": "La Biblia no le pide a nadie que finja estar bien. Hay salmos enteros de llanto, y discípulos que caminaban desanimados. Dios no se aleja de la tristeza: camina dentro de ella, a veces sin que lo reconozcamos al principio.",
-   "pasajes": ["sal-42", "lc-24-13-35"],
+   "pasajes": [
+    "sal-42",
+    "lc-24-13-35"
+   ],
    "oracion": "Dios mío, hoy estoy triste. No tengo muchas palabras, pero te traigo lo que siento. Camina conmigo, aunque no te vea.",
    "paso": "No se guarden la tristeza. Cuéntenle hoy a alguien de confianza cómo están de verdad.",
    "pregunta": "¿Cómo podemos darnos cuenta cuando alguien del grupo está triste, y acompañarlo sin forzarlo?",
    "ayuda": true,
-   "palabras": ["triste", "tristeza", "depresión", "deprimido", "llorar", "desánimo", "desilusión", "vacío", "sin ganas"]
+   "palabras": [
+    "triste",
+    "tristeza",
+    "depresión",
+    "deprimido",
+    "llorar",
+    "desánimo",
+    "desilusión",
+    "vacío",
+    "sin ganas"
+   ]
   },
   {
-   "id": "soledad", "grupo": "siento", "t": "Soledad", "gancho": "Cuando sienten que nadie los ve",
+   "id": "soledad",
+   "grupo": "siento",
+   "t": "Soledad",
+   "gancho": "Cuando sienten que nadie los ve",
    "intro": "Se puede estar rodeado de gente y sentirse solo. La Palabra de Dios repite una y otra vez lo mismo: no temas, yo estoy contigo, te conozco por tu nombre. No es una frase bonita: es una promesa para todos los días.",
-   "pasajes": ["is-43-1-5", "sal-139-1-18", "mt-28-16-20"],
+   "pasajes": [
+    "is-43-1-5",
+    "sal-139-1-18",
+    "mt-28-16-20"
+   ],
    "oracion": "Jesús, a veces me siento solo. Gracias porque tú me conoces por mi nombre y te quedas conmigo todos los días.",
    "paso": "Escríbanle hoy a alguien con quien hace tiempo no hablan. Muchas veces el otro también se siente solo.",
    "pregunta": "¿Qué podemos hacer para que nadie se sienta solo en nuestra comunidad?",
    "ayuda": true,
-   "palabras": ["solo", "sola", "soledad", "nadie me entiende", "aislado", "sin amigos", "invisible"]
+   "palabras": [
+    "solo",
+    "sola",
+    "soledad",
+    "nadie me entiende",
+    "aislado",
+    "sin amigos",
+    "invisible"
+   ]
   },
   {
-   "id": "familia", "grupo": "vivo", "t": "Problemas en la familia", "gancho": "Cuando en casa cuesta entenderse",
-   "intro": "Ninguna familia es perfecta, ni siquiera la de Nazaret: también hubo angustia y preguntas sin respuesta. La Biblia está llena de familias con heridas, y de un Dios que espera, abraza y enseña a convivir.",
-   "pasajes": ["lc-15-11-32", "lc-2-41-52", "col-3-12-17"],
+   "id": "familia",
+   "grupo": "vivo",
+   "t": "Problemas en la familia",
+   "gancho": "Cuando en casa cuesta entenderse",
+   "intro": "Toda familia pasa por momentos difíciles, y eso no la hace menos familia. La Sagrada Familia de Nazaret, modelo para todos los creyentes, vivió también la angustia y las preguntas, y las atravesó con fe, diálogo y confianza en Dios. La Biblia muestra a un Dios que espera, abraza y enseña a convivir.",
+   "pasajes": [
+    "lc-15-11-32",
+    "lc-2-41-52",
+    "col-3-12-17"
+   ],
    "oracion": "Señor, bendice a mi familia, con lo bueno y lo difícil. Dame paciencia, humildad y un corazón capaz de dar el primer paso.",
    "paso": "Elijan un gesto concreto para hoy en casa: ayudar sin que se lo pidan, pedir perdón o simplemente preguntar «¿cómo estás?».",
    "pregunta": "¿Qué nos ayuda a mantener la paz en casa cuando hay conflictos?",
    "ayuda": true,
-   "palabras": ["familia", "padres", "papá", "mamá", "hermanos", "peleas", "conflictos", "casa"]
+   "palabras": [
+    "familia",
+    "padres",
+    "papá",
+    "mamá",
+    "hermanos",
+    "peleas",
+    "conflictos",
+    "casa"
+   ]
   },
   {
-   "id": "vocacion", "grupo": "busco", "t": "Qué hacer con mi vida", "gancho": "Cuando no saben qué estudiar, qué decidir o para qué están",
+   "id": "vocacion",
+   "grupo": "busco",
+   "t": "Qué hacer con mi vida",
+   "gancho": "Cuando no saben qué estudiar, qué decidir o para qué están",
    "intro": "Elegir qué estudiar, qué trabajo buscar o cómo vivir puede dar vértigo. En la Biblia, Dios llama a jóvenes que también tenían dudas y miedo. No les da un mapa completo: les dice «yo estoy contigo» y les enseña a escuchar.",
-   "pasajes": ["jer-1-4-10", "1sm-3-1-10", "jn-1-35-39", "mt-4-18-22"],
+   "pasajes": [
+    "jer-1-4-10",
+    "1sm-3-1-10",
+    "jn-1-35-39",
+    "mt-4-18-22"
+   ],
    "oracion": "Señor, no sé bien qué camino tomar. Habla, que tu servidor escucha. Muéstrame tu voluntad y dame valor para seguirla.",
    "paso": "Conversen esta semana con alguien que los conozca bien y tenga fe sobre lo que sienten que Dios les pide.",
    "pregunta": "¿Cómo podemos ayudarnos a discernir nuestras decisiones importantes?",
    "ayuda": false,
-   "palabras": ["vocación", "futuro", "qué estudiar", "carrera", "decisión", "llamado", "propósito", "sentido de la vida"]
+   "palabras": [
+    "vocación",
+    "futuro",
+    "qué estudiar",
+    "carrera",
+    "decisión",
+    "llamado",
+    "propósito",
+    "sentido de la vida"
+   ]
   },
   {
-   "id": "autoestima", "grupo": "busco", "t": "Quién soy", "gancho": "Cuando se comparan y sienten que no valen",
+   "id": "autoestima",
+   "grupo": "busco",
+   "t": "Quién soy",
+   "gancho": "Cuando se comparan y sienten que no valen",
    "intro": "Las redes, las comparaciones y los comentarios pueden hacer que nos miremos muy mal. Dios mira de otra manera: no se fija en las apariencias, sino en el corazón. Para Él son valiosos, conocidos y amados.",
-   "pasajes": ["is-43-1-5", "1sm-16-1-13", "sal-139-1-18", "lc-19-1-10"],
+   "pasajes": [
+    "is-43-1-5",
+    "1sm-16-1-13",
+    "sal-139-1-18",
+    "lc-19-1-10"
+   ],
    "oracion": "Señor, ayúdame a mirarme como tú me miras. Gracias porque soy valioso para ti, tal como soy.",
    "paso": "Escriban tres cosas buenas que Dios puso en ustedes. Si no se les ocurren, pregúntenle a alguien que los quiera.",
    "pregunta": "¿Cómo influyen las redes y las comparaciones en cómo nos vemos, y qué nos ayuda a vernos con los ojos de Dios?",
    "ayuda": true,
-   "palabras": ["autoestima", "no valgo", "inseguridad", "complejo", "comparación", "apariencia", "cuerpo", "redes sociales", "identidad"]
+   "palabras": [
+    "autoestima",
+    "no valgo",
+    "inseguridad",
+    "complejo",
+    "comparación",
+    "apariencia",
+    "cuerpo",
+    "redes sociales",
+    "identidad"
+   ]
   },
   {
-   "id": "perdonar", "grupo": "vivo", "t": "Perdonar a alguien", "gancho": "Cuando algo les dolió y no pueden soltarlo",
+   "id": "perdonar",
+   "grupo": "vivo",
+   "t": "Perdonar a alguien",
+   "gancho": "Cuando algo les dolió y no pueden soltarlo",
    "intro": "Perdonar no es olvidar, ni decir que lo que pasó estuvo bien, ni aguantarlo todo. Es no dejar que el rencor gobierne el corazón. A veces es un camino largo, y se puede empezar pidiéndole a Dios las ganas de perdonar.",
-   "pasajes": ["mt-18-21-35", "gn-45-1-15", "col-3-12-17"],
+   "pasajes": [
+    "mt-18-21-35",
+    "gn-45-1-15",
+    "col-3-12-17"
+   ],
    "oracion": "Señor, me duele lo que pasó con… No tengo fuerzas para perdonar. Pon tu corazón en el mío y empieza tú.",
    "paso": "Hagan hoy algo pequeño: recen por esa persona o dejen de hablar mal de ella. Si les hicieron daño grave, busquen ayuda: perdonar no significa ponerse en peligro.",
    "pregunta": "¿Qué diferencia hay entre perdonar, olvidar y aguantar cualquier cosa?",
    "ayuda": false,
-   "palabras": ["perdonar", "perdón", "rencor", "resentimiento", "traición", "me hicieron daño", "enojo", "rabia"]
+   "palabras": [
+    "perdonar",
+    "perdón",
+    "rencor",
+    "resentimiento",
+    "traición",
+    "me hicieron daño",
+    "enojo",
+    "rabia"
+   ]
   },
   {
-   "id": "empezar", "grupo": "vivo", "t": "Empezar de nuevo", "gancho": "Cuando fallaron y creen que no hay vuelta atrás",
+   "id": "empezar",
+   "grupo": "vivo",
+   "t": "Empezar de nuevo",
+   "gancho": "Cuando fallaron y creen que no hay vuelta atrás",
    "intro": "Pedro negó a Jesús tres veces, Zaqueo engañaba a todos y una mujer iba a ser apedreada. En los tres casos, Jesús no los deja atrapados en su error: les ofrece una mirada nueva y una segunda oportunidad.",
-   "pasajes": ["jn-21-15-19", "lc-19-1-10", "jn-8-1-11", "lc-5-17-26"],
+   "pasajes": [
+    "jn-21-15-19",
+    "lc-19-1-10",
+    "jn-8-1-11",
+    "lc-5-17-26"
+   ],
    "oracion": "Jesús, te fallé y me pesa. Tú lo sabes todo; sabes que te quiero. Ayúdame a levantarme y empezar otra vez.",
    "paso": "Si pueden, busquen la Reconciliación esta semana. Y reparen algo concreto del daño que hicieron.",
    "pregunta": "¿Cómo podemos dar y recibir segundas oportunidades en el grupo?",
    "ayuda": false,
-   "palabras": ["culpa", "fracaso", "error", "fallé", "pecado", "vergüenza", "segunda oportunidad", "volver a empezar", "confesión"]
+   "palabras": [
+    "culpa",
+    "fracaso",
+    "error",
+    "fallé",
+    "pecado",
+    "vergüenza",
+    "segunda oportunidad",
+    "volver a empezar",
+    "confesión"
+   ]
   }
  ],
  "ayuda": {
   "titulo": "Si esto los sobrepasa, no lo carguen solos",
   "texto": "La Palabra acompaña, pero no reemplaza la ayuda de personas. Hablen con alguien de confianza: su familia, alguien del equipo de Ágape o el sacerdote.",
   "lineas": [
-   { "n": "Línea de prevención del suicidio", "tel": "*4141", "nota": "sin costo y confidencial, 24 horas, desde celulares" },
-   { "n": "Salud Responde", "tel": "600 360 7777", "nota": "orientación en salud, 24 horas" },
-   { "n": "Emergencias (SAMU)", "tel": "131", "nota": "si hay riesgo inmediato" }
+   {
+    "n": "Línea de prevención del suicidio",
+    "tel": "*4141",
+    "nota": "sin costo y confidencial, 24 horas, desde celulares"
+   },
+   {
+    "n": "Salud Responde",
+    "tel": "600 360 7777",
+    "nota": "orientación en salud, 24 horas"
+   },
+   {
+    "n": "Emergencias (SAMU)",
+    "tel": "131",
+    "nota": "si hay riesgo inmediato"
+   }
   ]
  }
 }
