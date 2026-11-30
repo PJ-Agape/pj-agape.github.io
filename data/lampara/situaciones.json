@@ -92,7 +92,7 @@
   "titulo": "Si esto los sobrepasa, no lo carguen solos",
   "texto": "La Palabra acompaña, pero no reemplaza la ayuda de personas. Hablen con alguien de confianza: su familia, alguien del equipo de Ágape o el sacerdote.",
   "lineas": [
-   { "n": "Línea de prevención del suicidio", "tel": "*4141", "nota": "gratis y confidencial, 24 horas, desde celulares" },
+   { "n": "Línea de prevención del suicidio", "tel": "*4141", "nota": "sin costo y confidencial, 24 horas, desde celulares" },
    { "n": "Salud Responde", "tel": "600 360 7777", "nota": "orientación en salud, 24 horas" },
    { "n": "Emergencias (SAMU)", "tel": "131", "nota": "si hay riesgo inmediato" }
   ]
