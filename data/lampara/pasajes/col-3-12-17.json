@@ -1,0 +1,109 @@
+{
+ "id": "col-3-12-17",
+ "ref": "Col 3,12-17",
+ "libro": "col",
+ "cap": 3,
+ "vv": [
+  [
+   12,
+   17
+  ]
+ ],
+ "titulo": "Revístanse de amor",
+ "frase": {
+  "txt": "Perdónense mutuamente; como el Señor los perdonó, perdonen ustedes también.",
+  "ref": "Col 3,13",
+  "aprox": true
+ },
+ "liturgia": [
+  "Sagrada Familia (todos los ciclos)"
+ ],
+ "temas": [
+  "familia",
+  "convivencia",
+  "perdón",
+  "amor",
+  "gratitud",
+  "paz"
+ ],
+ "resena": "Pablo describe cómo convivir como personas nuevas: vestirse de compasión, bondad, humildad, mansedumbre y paciencia, soportarse y perdonarse. Por encima de todo, el amor. Y que la paz de Cristo decida en el corazón.",
+ "personas": [
+  {
+   "id": "pablo",
+   "n": "San Pablo",
+   "nota": "Escribe a una comunidad que necesita aprender a convivir."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "colosas",
+   "n": "Colosas",
+   "nota": "Ciudad de Asia Menor (hoy Turquía)."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Revístanse",
+    "nota": "Como quien se pone ropa nueva cada mañana: las virtudes se eligen cada día."
+   },
+   {
+    "p": "Sopórtense",
+    "nota": "Una palabra realista: convivir también es tener paciencia con los defectos de los otros."
+   },
+   {
+    "p": "El amor, vínculo de la perfección",
+    "nota": "El amor es el cinturón que mantiene todo unido."
+   },
+   {
+    "p": "Sean agradecidos",
+    "nota": "La gratitud cambia el clima de una casa."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "12-14",
+    "t": "Vestirse de virtudes y de amor."
+   },
+   {
+    "vv": "15",
+    "t": "La paz de Cristo en el corazón."
+   },
+   {
+    "vv": "16-17",
+    "t": "La Palabra y la gratitud."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que la familia cristiana es una comunión de personas, imagen de la comunión de Dios. El perdón que recibimos de Dios nos hace capaces de perdonar.",
+  "ccc": [
+   {
+    "n": "2205",
+    "t": "La familia cristiana, comunión de personas."
+   },
+   {
+    "n": "2842",
+    "t": "Perdonar como Dios nos perdona."
+   }
+  ]
+ },
+ "espiritual": "La tradición llama a la familia «Iglesia doméstica». Este texto es como un manual sencillo para hacerla posible: virtudes que se eligen, perdón que se da y gratitud que se dice.",
+ "orar": {
+  "leer": "Lean el texto y hagan una lista de las virtudes que nombra.",
+  "meditar": "¿Cuál de estas virtudes falta más en mi casa? ¿Cuál me falta más a mí?",
+  "orar": "Señor, vísteme de paciencia y de humildad. Que tu paz gobierne en mi familia.",
+  "contemplar": "Piensen en cada persona de su casa y bendíganla en silencio.",
+  "actuar": "Elijan una virtud de la lista y practíquenla en casa hoy, sin anunciarlo."
+ },
+ "pregunta": "¿Qué gesto sencillo podría cambiar el clima de nuestras casas esta semana?",
+ "enlace": "",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 2205, 2842",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

@@ -3,6 +3,255 @@
  "generado": "2026-11-30",
  "pasajes": [
   {
+   "id": "gn-45-1-15",
+   "ref": "Gn 45,1-15",
+   "libro": "gn",
+   "cap": 45,
+   "vv": [
+    [
+     1,
+     15
+    ]
+   ],
+   "titulo": "José perdona a sus hermanos",
+   "frase": {
+    "txt": "No fueron ustedes los que me enviaron aquí, sino Dios.",
+    "ref": "Gn 45,8",
+    "aprox": true
+   },
+   "temas": [
+    "perdonar",
+    "familia",
+    "hermanos",
+    "reconciliación",
+    "heridas",
+    "providencia"
+   ],
+   "liturgia": [
+    "Jueves de la semana XIV del tiempo ordinario, años impares (Gn 44-45)"
+   ],
+   "personas": [
+    "jose-egipto",
+    "hermanos-jose"
+   ],
+   "lugares": [
+    "egipto"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "1sm-3-1-10",
+   "ref": "1 Sm 3,1-10",
+   "libro": "1sm",
+   "cap": 3,
+   "vv": [
+    [
+     1,
+     10
+    ]
+   ],
+   "titulo": "Habla, Señor",
+   "frase": {
+    "txt": "Habla, Señor, porque tu servidor escucha.",
+    "ref": "1 Sm 3,9",
+    "aprox": true
+   },
+   "temas": [
+    "vocación",
+    "escuchar",
+    "oración",
+    "discernimiento",
+    "llamado",
+    "acompañamiento"
+   ],
+   "liturgia": [
+    "Domingo II del tiempo ordinario, ciclo B"
+   ],
+   "personas": [
+    "samuel",
+    "eli"
+   ],
+   "lugares": [
+    "silo"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "1sm-16-1-13",
+   "ref": "1 Sm 16,1-13",
+   "libro": "1sm",
+   "cap": 16,
+   "vv": [
+    [
+     1,
+     13
+    ]
+   ],
+   "titulo": "Dios mira el corazón",
+   "frase": {
+    "txt": "El hombre mira las apariencias, pero el Señor mira el corazón.",
+    "ref": "1 Sm 16,7",
+    "aprox": true
+   },
+   "temas": [
+    "autoestima",
+    "apariencias",
+    "elección",
+    "vocación",
+    "corazón",
+    "valor"
+   ],
+   "liturgia": [
+    "Domingo IV de Cuaresma, ciclo A (1 Sm 16,1b.6-7.10-13a)"
+   ],
+   "personas": [
+    "samuel",
+    "jese",
+    "david"
+   ],
+   "lugares": [
+    "belen"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "sal-42",
+   "ref": "Sal 42",
+   "libro": "sal",
+   "cap": 42,
+   "vv": [
+    [
+     1,
+     12
+    ]
+   ],
+   "titulo": "Mi alma tiene sed de Dios",
+   "frase": {
+    "txt": "¿Por qué te deprimes, alma mía? Espera en Dios.",
+    "ref": "Sal 42,6",
+    "aprox": true
+   },
+   "temas": [
+    "tristeza",
+    "depresión",
+    "sed de dios",
+    "esperanza",
+    "llanto",
+    "soledad"
+   ],
+   "liturgia": [
+    "Vigilia Pascual, salmo responsorial (Sal 42-43)"
+   ],
+   "personas": [
+    "salmista"
+   ],
+   "lugares": [
+    "jordan"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "sal-139-1-18",
+   "ref": "Sal 139,1-18",
+   "libro": "sal",
+   "cap": 139,
+   "vv": [
+    [
+     1,
+     18
+    ]
+   ],
+   "titulo": "Tú me conoces",
+   "frase": {
+    "txt": "Te doy gracias porque fui formado de manera tan admirable.",
+    "ref": "Sal 139,14",
+    "aprox": true
+   },
+   "temas": [
+    "soledad",
+    "autoestima",
+    "identidad",
+    "cuerpo",
+    "presencia de dios"
+   ],
+   "liturgia": [
+    "Varios días del tiempo ordinario"
+   ],
+   "personas": [
+    "david"
+   ],
+   "lugares": [],
+   "estado": "revisado"
+  },
+  {
+   "id": "is-43-1-5",
+   "ref": "Is 43,1-5",
+   "libro": "is",
+   "cap": 43,
+   "vv": [
+    [
+     1,
+     5
+    ]
+   ],
+   "titulo": "Eres precioso a mis ojos",
+   "frase": {
+    "txt": "Tú eres de gran precio a mis ojos, porque eres valioso, y yo te amo.",
+    "ref": "Is 43,4",
+    "aprox": true
+   },
+   "temas": [
+    "soledad",
+    "autoestima",
+    "valor",
+    "miedo",
+    "amor de dios",
+    "identidad"
+   ],
+   "liturgia": [
+    "Bautismo del Señor, ciclo C (Is 43,1-7)"
+   ],
+   "personas": [
+    "isaias"
+   ],
+   "lugares": [],
+   "estado": "revisado"
+  },
+  {
+   "id": "jer-1-4-10",
+   "ref": "Jer 1,4-10",
+   "libro": "jer",
+   "cap": 1,
+   "vv": [
+    [
+     4,
+     10
+    ]
+   ],
+   "titulo": "No digas que eres muy joven",
+   "frase": {
+    "txt": "No digas: «Soy demasiado joven», porque tú irás adonde yo te envíe.",
+    "ref": "Jer 1,7",
+    "aprox": true
+   },
+   "temas": [
+    "vocación",
+    "juventud",
+    "miedo",
+    "misión",
+    "llamado",
+    "inseguridad"
+   ],
+   "liturgia": [
+    "Domingo IV del tiempo ordinario, ciclo C"
+   ],
+   "personas": [
+    "jeremias"
+   ],
+   "lugares": [],
+   "estado": "revisado"
+  },
+  {
    "id": "mt-4-18-22",
    "ref": "Mt 4,18-22",
    "libro": "mt",
@@ -41,6 +290,40 @@
    "lugares": [
     "mar-galilea"
    ],
+   "estado": "revisado"
+  },
+  {
+   "id": "mt-6-25-34",
+   "ref": "Mt 6,25-34",
+   "libro": "mt",
+   "cap": 6,
+   "vv": [
+    [
+     25,
+     34
+    ]
+   ],
+   "titulo": "No se inquieten",
+   "frase": {
+    "txt": "No se inquieten por el día de mañana.",
+    "ref": "Mt 6,34",
+    "aprox": true
+   },
+   "temas": [
+    "ansiedad",
+    "preocupación",
+    "confianza",
+    "providencia",
+    "futuro",
+    "estrés"
+   ],
+   "liturgia": [
+    "Domingo VIII del tiempo ordinario, ciclo A"
+   ],
+   "personas": [
+    "jesus"
+   ],
+   "lugares": [],
    "estado": "revisado"
   },
   {
@@ -224,6 +507,79 @@
    "estado": "revisado"
   },
   {
+   "id": "mt-18-21-35",
+   "ref": "Mt 18,21-35",
+   "libro": "mt",
+   "cap": 18,
+   "vv": [
+    [
+     21,
+     35
+    ]
+   ],
+   "titulo": "Setenta veces siete",
+   "frase": {
+    "txt": "No te digo hasta siete veces, sino hasta setenta veces siete.",
+    "ref": "Mt 18,22",
+    "aprox": true
+   },
+   "temas": [
+    "perdonar",
+    "rencor",
+    "misericordia",
+    "deuda",
+    "relaciones"
+   ],
+   "liturgia": [
+    "Domingo XXIV del tiempo ordinario, ciclo A",
+    "Martes de la 3.ª semana de Cuaresma"
+   ],
+   "personas": [
+    "jesus",
+    "pedro"
+   ],
+   "lugares": [],
+   "estado": "revisado"
+  },
+  {
+   "id": "mt-28-16-20",
+   "ref": "Mt 28,16-20",
+   "libro": "mt",
+   "cap": 28,
+   "vv": [
+    [
+     16,
+     20
+    ]
+   ],
+   "titulo": "Estoy con ustedes siempre",
+   "frase": {
+    "txt": "Yo estaré siempre con ustedes hasta el fin del mundo.",
+    "ref": "Mt 28,20",
+    "aprox": true
+   },
+   "temas": [
+    "soledad",
+    "misión",
+    "compañía",
+    "bautismo",
+    "ascensión",
+    "duda"
+   ],
+   "liturgia": [
+    "Ascensión del Señor, ciclo A",
+    "Santísima Trinidad, ciclo B"
+   ],
+   "personas": [
+    "jesus",
+    "doce"
+   ],
+   "lugares": [
+    "galilea"
+   ],
+   "estado": "revisado"
+  },
+  {
    "id": "mc-1-1-8",
    "ref": "Mc 1,1-8",
    "libro": "mc",
@@ -390,6 +746,46 @@
    "estado": "revisado"
   },
   {
+   "id": "lc-2-41-52",
+   "ref": "Lc 2,41-52",
+   "libro": "lc",
+   "cap": 2,
+   "vv": [
+    [
+     41,
+     52
+    ]
+   ],
+   "titulo": "Jesús en el Templo",
+   "frase": {
+    "txt": "Su madre conservaba estas cosas en su corazón.",
+    "ref": "Lc 2,51",
+    "aprox": true
+   },
+   "temas": [
+    "familia",
+    "adolescencia",
+    "padres",
+    "crecer",
+    "identidad",
+    "incomprensión"
+   ],
+   "liturgia": [
+    "Sagrada Familia, ciclo C",
+    "Inmaculado Corazón de María"
+   ],
+   "personas": [
+    "jesus",
+    "maria",
+    "jose"
+   ],
+   "lugares": [
+    "jerusalen",
+    "nazaret"
+   ],
+   "estado": "revisado"
+  },
+  {
    "id": "lc-5-17-26",
    "ref": "Lc 5,17-26",
    "libro": "lc",
@@ -457,6 +853,121 @@
     "discipulos"
    ],
    "lugares": [],
+   "estado": "revisado"
+  },
+  {
+   "id": "lc-15-11-32",
+   "ref": "Lc 15,11-32",
+   "libro": "lc",
+   "cap": 15,
+   "vv": [
+    [
+     11,
+     32
+    ]
+   ],
+   "titulo": "El padre que espera",
+   "frase": {
+    "txt": "Cuando todavía estaba lejos, su padre lo vio y se conmovió profundamente; corrió a su encuentro, lo abrazó y lo besó.",
+    "ref": "Lc 15,20",
+    "aprox": true
+   },
+   "temas": [
+    "familia",
+    "perdón",
+    "misericordia",
+    "volver",
+    "empezar de nuevo",
+    "hermanos",
+    "padre"
+   ],
+   "liturgia": [
+    "Domingo IV de Cuaresma, ciclo C",
+    "Domingo XXIV del tiempo ordinario, ciclo C"
+   ],
+   "personas": [
+    "jesus",
+    "padre-parabola",
+    "hijos-parabola"
+   ],
+   "lugares": [],
+   "estado": "revisado"
+  },
+  {
+   "id": "lc-19-1-10",
+   "ref": "Lc 19,1-10",
+   "libro": "lc",
+   "cap": 19,
+   "vv": [
+    [
+     1,
+     10
+    ]
+   ],
+   "titulo": "Zaqueo, baja pronto",
+   "frase": {
+    "txt": "El Hijo del hombre vino a buscar y a salvar lo que estaba perdido.",
+    "ref": "Lc 19,10",
+    "aprox": true
+   },
+   "temas": [
+    "empezar de nuevo",
+    "autoestima",
+    "conversión",
+    "mirada",
+    "cambio",
+    "dinero"
+   ],
+   "liturgia": [
+    "Domingo XXXI del tiempo ordinario, ciclo C",
+    "Martes de la semana XXXIII del tiempo ordinario"
+   ],
+   "personas": [
+    "jesus",
+    "zaqueo"
+   ],
+   "lugares": [
+    "jerico"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "lc-24-13-35",
+   "ref": "Lc 24,13-35",
+   "libro": "lc",
+   "cap": 24,
+   "vv": [
+    [
+     13,
+     35
+    ]
+   ],
+   "titulo": "Camino de Emaús",
+   "frase": {
+    "txt": "¿No ardía acaso nuestro corazón, mientras nos hablaba en el camino?",
+    "ref": "Lc 24,32",
+    "aprox": true
+   },
+   "temas": [
+    "tristeza",
+    "desilusión",
+    "eucaristía",
+    "compañía",
+    "esperanza",
+    "resurrección"
+   ],
+   "liturgia": [
+    "Domingo III de Pascua, ciclo A",
+    "Miércoles de la octava de Pascua"
+   ],
+   "personas": [
+    "jesus",
+    "cleofas"
+   ],
+   "lugares": [
+    "emaus",
+    "jerusalen"
+   ],
    "estado": "revisado"
   },
   {
@@ -540,14 +1051,200 @@
     "desierto"
    ],
    "estado": "revisado"
+  },
+  {
+   "id": "jn-1-35-39",
+   "ref": "Jn 1,35-39",
+   "libro": "jn",
+   "cap": 1,
+   "vv": [
+    [
+     35,
+     39
+    ]
+   ],
+   "titulo": "¿Qué buscan?",
+   "frase": {
+    "txt": "«¿Qué quieren?» … «Vengan y lo verán».",
+    "ref": "Jn 1,38-39",
+    "aprox": true
+   },
+   "temas": [
+    "vocación",
+    "búsqueda",
+    "encuentro",
+    "seguimiento",
+    "deseo"
+   ],
+   "liturgia": [
+    "Domingo II del tiempo ordinario, ciclo B (Jn 1,35-42)"
+   ],
+   "personas": [
+    "jesus",
+    "juan-bautista",
+    "andres"
+   ],
+   "lugares": [
+    "betania-jordan"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "jn-8-1-11",
+   "ref": "Jn 8,1-11",
+   "libro": "jn",
+   "cap": 8,
+   "vv": [
+    [
+     1,
+     11
+    ]
+   ],
+   "titulo": "Yo tampoco te condeno",
+   "frase": {
+    "txt": "Yo tampoco te condeno. Vete, no peques más en adelante.",
+    "ref": "Jn 8,11",
+    "aprox": true
+   },
+   "temas": [
+    "empezar de nuevo",
+    "culpa",
+    "juicio",
+    "misericordia",
+    "vergüenza"
+   ],
+   "liturgia": [
+    "Domingo V de Cuaresma, ciclo C",
+    "Lunes de la 5.ª semana de Cuaresma"
+   ],
+   "personas": [
+    "jesus",
+    "mujer-adultera",
+    "fariseos"
+   ],
+   "lugares": [
+    "monte-olivos",
+    "jerusalen"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "jn-21-15-19",
+   "ref": "Jn 21,15-19",
+   "libro": "jn",
+   "cap": 21,
+   "vv": [
+    [
+     15,
+     19
+    ]
+   ],
+   "titulo": "Pedro, ¿me amas?",
+   "frase": {
+    "txt": "Señor, tú lo sabes todo; sabes que te quiero.",
+    "ref": "Jn 21,17",
+    "aprox": true
+   },
+   "temas": [
+    "empezar de nuevo",
+    "culpa",
+    "perdón",
+    "amor",
+    "segunda oportunidad",
+    "fracaso"
+   ],
+   "liturgia": [
+    "Viernes de la 7.ª semana de Pascua",
+    "Domingo III de Pascua, ciclo C (Jn 21,1-19)"
+   ],
+   "personas": [
+    "jesus",
+    "pedro"
+   ],
+   "lugares": [
+    "mar-galilea"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "flp-4-4-7",
+   "ref": "Flp 4,4-7",
+   "libro": "flp",
+   "cap": 4,
+   "vv": [
+    [
+     4,
+     7
+    ]
+   ],
+   "titulo": "La paz que supera todo",
+   "frase": {
+    "txt": "No se angustien por nada; en cualquier circunstancia, recurran a la oración.",
+    "ref": "Flp 4,6",
+    "aprox": true
+   },
+   "temas": [
+    "ansiedad",
+    "paz",
+    "oración",
+    "alegría",
+    "angustia"
+   ],
+   "liturgia": [
+    "Domingo III de Adviento, ciclo C"
+   ],
+   "personas": [
+    "pablo"
+   ],
+   "lugares": [
+    "filipos"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "col-3-12-17",
+   "ref": "Col 3,12-17",
+   "libro": "col",
+   "cap": 3,
+   "vv": [
+    [
+     12,
+     17
+    ]
+   ],
+   "titulo": "Revístanse de amor",
+   "frase": {
+    "txt": "Perdónense mutuamente; como el Señor los perdonó, perdonen ustedes también.",
+    "ref": "Col 3,13",
+    "aprox": true
+   },
+   "temas": [
+    "familia",
+    "convivencia",
+    "perdón",
+    "amor",
+    "gratitud",
+    "paz"
+   ],
+   "liturgia": [
+    "Sagrada Familia (todos los ciclos)"
+   ],
+   "personas": [
+    "pablo"
+   ],
+   "lugares": [
+    "colosas"
+   ],
+   "estado": "revisado"
   }
  ],
  "personas": [
   {
    "id": "andres",
    "n": "Andrés",
-   "nota": "Hermano de Pedro. Según el Evangelio de Juan, fue él quien llevó a Pedro hasta Jesús (Jn 1,40-42).",
+   "nota": "Uno de los dos discípulos (1,40).",
    "pasajes": [
+    "jn-1-35-39",
     "mt-4-18-22"
    ]
   },
@@ -560,12 +1257,22 @@
    ]
   },
   {
+   "id": "cleofas",
+   "n": "Cleofás y otro discípulo",
+   "nota": "Dos seguidores de Jesús que se van desanimados.",
+   "pasajes": [
+    "lc-24-13-35"
+   ]
+  },
+  {
    "id": "david",
    "n": "David",
    "nota": "Pastor de Belén que llegó a ser el gran rey de Israel. Dios le prometió un reino sin fin.",
    "pasajes": [
+    "1sm-16-1-13",
     "lc-1-26-38",
-    "mt-9-27-31"
+    "mt-9-27-31",
+    "sal-139-1-18"
    ]
   },
   {
@@ -585,11 +1292,35 @@
    ]
   },
   {
+   "id": "padre-parabola",
+   "n": "El padre",
+   "nota": "Imagen de Dios: espera, corre, abraza y sale a buscar a los dos hijos.",
+   "pasajes": [
+    "lc-15-11-32"
+   ]
+  },
+  {
    "id": "paralitico",
    "n": "El paralítico",
    "nota": "No puede moverse ni llegar solo. Recibe más de lo que vino a pedir.",
    "pasajes": [
     "lc-5-17-26"
+   ]
+  },
+  {
+   "id": "salmista",
+   "n": "El salmista",
+   "nota": "La tradición atribuye este salmo a los «hijos de Coré», cantores del Templo.",
+   "pasajes": [
+    "sal-42"
+   ]
+  },
+  {
+   "id": "eli",
+   "n": "Elí",
+   "nota": "Anciano sacerdote que ayuda a Samuel a reconocer la voz de Dios.",
+   "pasajes": [
+    "1sm-3-1-10"
    ]
   },
   {
@@ -613,8 +1344,25 @@
    "n": "Isaías",
    "nota": "Gran profeta de Jerusalén del siglo VIII a. C. Su libro anuncia al Mesías y consuela al pueblo.",
    "pasajes": [
+    "is-43-1-5",
     "jn-1-6-8-19-28",
     "mc-1-1-8"
+   ]
+  },
+  {
+   "id": "jeremias",
+   "n": "Jeremías",
+   "nota": "Profeta de Anatot, llamado muy joven, en el siglo VII a. C.",
+   "pasajes": [
+    "jer-1-4-10"
+   ]
+  },
+  {
+   "id": "jese",
+   "n": "Jesé",
+   "nota": "Padre de David, de Belén.",
+   "pasajes": [
+    "1sm-16-1-13"
    ]
   },
   {
@@ -623,15 +1371,25 @@
    "nota": "El Hijo de Dios hecho hombre, nacido de María. Es el centro de toda la Escritura.",
    "pasajes": [
     "jn-1-1-18",
+    "jn-1-35-39",
+    "jn-21-15-19",
+    "jn-8-1-11",
     "lc-1-26-38",
     "lc-10-21-24",
+    "lc-15-11-32",
+    "lc-19-1-10",
     "lc-2-1-14",
+    "lc-2-41-52",
+    "lc-24-13-35",
     "lc-5-17-26",
     "mc-1-1-8",
     "mc-13-33-37",
     "mt-11-28-30",
     "mt-15-29-37",
+    "mt-18-21-35",
+    "mt-28-16-20",
     "mt-4-18-22",
+    "mt-6-25-34",
     "mt-7-21-24-27",
     "mt-9-27-31",
     "mt-9-35-38"
@@ -643,7 +1401,16 @@
    "nota": "Esposo de María, descendiente de David. Cuidó a Jesús como padre en Nazaret.",
    "pasajes": [
     "lc-1-26-38",
-    "lc-2-1-14"
+    "lc-2-1-14",
+    "lc-2-41-52"
+   ]
+  },
+  {
+   "id": "jose-egipto",
+   "n": "José, hijo de Jacob",
+   "nota": "Vendido por sus hermanos, llegó a gobernar Egipto.",
+   "pasajes": [
+    "gn-45-1-15"
    ]
   },
   {
@@ -652,6 +1419,7 @@
    "nota": "Hijo de Zacarías e Isabel. Profeta que preparó la llegada de Jesús, lo bautizó en el Jordán y dio testimonio de Él.",
    "pasajes": [
     "jn-1-1-18",
+    "jn-1-35-39",
     "jn-1-6-8-19-28",
     "mc-1-1-8"
    ]
@@ -662,6 +1430,14 @@
    "nota": "Hermano de Santiago. La tradición lo identifica con el discípulo amado.",
    "pasajes": [
     "mt-4-18-22"
+   ]
+  },
+  {
+   "id": "mujer-adultera",
+   "n": "La mujer",
+   "nota": "Expuesta y humillada, recibe una mirada que la levanta.",
+   "pasajes": [
+    "jn-8-1-11"
    ]
   },
   {
@@ -686,8 +1462,9 @@
   {
    "id": "doce",
    "n": "Los Doce apóstoles",
-   "nota": "Jesús les da su propio poder para sanar y los envía en misión.",
+   "nota": "Ya sin Judas; algunos todavía dudan.",
    "pasajes": [
+    "mt-28-16-20",
     "mt-9-35-38"
    ]
   },
@@ -700,12 +1477,29 @@
    ]
   },
   {
+   "id": "hijos-parabola",
+   "n": "Los dos hijos",
+   "nota": "Uno se va lejos; el otro se queda en casa pero con el corazón lejos.",
+   "pasajes": [
+    "lc-15-11-32"
+   ]
+  },
+  {
    "id": "fariseos",
    "n": "Los fariseos",
    "nota": "Grupo judío muy cuidadoso de la Ley; quieren saber con qué autoridad bautiza.",
    "pasajes": [
     "jn-1-6-8-19-28",
+    "jn-8-1-11",
     "lc-5-17-26"
+   ]
+  },
+  {
+   "id": "hermanos-jose",
+   "n": "Los hermanos de José",
+   "nota": "Lo traicionaron por envidia y ahora tienen miedo.",
+   "pasajes": [
+    "gn-45-1-15"
    ]
   },
   {
@@ -730,7 +1524,8 @@
    "nota": "La madre de Jesús, de Nazaret. Dijo sí al plan de Dios y acompañó a su Hijo hasta la cruz.",
    "pasajes": [
     "lc-1-26-38",
-    "lc-2-1-14"
+    "lc-2-1-14",
+    "lc-2-41-52"
    ]
   },
   {
@@ -739,6 +1534,16 @@
    "nota": "El que guió a Israel en la salida de Egipto y recibió la Ley en el Sinaí.",
    "pasajes": [
     "jn-1-1-18"
+   ]
+  },
+  {
+   "id": "pedro",
+   "n": "Pedro",
+   "nota": "El que negó tres veces y ahora afirma tres veces su amor.",
+   "pasajes": [
+    "jn-21-15-19",
+    "mt-18-21-35",
+    "mt-4-18-22"
    ]
   },
   {
@@ -758,6 +1563,24 @@
    ]
   },
   {
+   "id": "samuel",
+   "n": "Samuel",
+   "nota": "Profeta enviado a ungir al nuevo rey.",
+   "pasajes": [
+    "1sm-16-1-13",
+    "1sm-3-1-10"
+   ]
+  },
+  {
+   "id": "pablo",
+   "n": "San Pablo",
+   "nota": "Escribe a una comunidad que necesita aprender a convivir.",
+   "pasajes": [
+    "col-3-12-17",
+    "flp-4-4-7"
+   ]
+  },
+  {
    "id": "santiago-zebedeo",
    "n": "Santiago, hijo de Zebedeo",
    "nota": "Uno de los tres más cercanos a Jesús; el primero de los apóstoles en dar la vida por Él.",
@@ -766,11 +1589,11 @@
    ]
   },
   {
-   "id": "pedro",
-   "n": "Simón Pedro",
-   "nota": "Pescador de Cafarnaúm. Será la roca sobre la que Jesús edifica su Iglesia.",
+   "id": "zaqueo",
+   "n": "Zaqueo",
+   "nota": "Jefe de los cobradores de impuestos de Jericó.",
    "pasajes": [
-    "mt-4-18-22"
+    "lc-19-1-10"
    ]
   },
   {
@@ -788,6 +1611,7 @@
    "n": "Belén",
    "nota": "Pequeño pueblo de Judea, ciudad de David, donde nació Jesús. Su nombre significa «casa del pan».",
    "pasajes": [
+    "1sm-16-1-13",
     "lc-2-1-14"
    ]
   },
@@ -796,7 +1620,24 @@
    "n": "Betania, al otro lado del Jordán",
    "nota": "Lugar al otro lado del Jordán donde bautizaba Juan.",
    "pasajes": [
+    "jn-1-35-39",
     "jn-1-6-8-19-28"
+   ]
+  },
+  {
+   "id": "colosas",
+   "n": "Colosas",
+   "nota": "Ciudad de Asia Menor (hoy Turquía).",
+   "pasajes": [
+    "col-3-12-17"
+   ]
+  },
+  {
+   "id": "egipto",
+   "n": "Egipto",
+   "nota": "Tierra donde José llegó como esclavo y terminó como gobernador.",
+   "pasajes": [
+    "gn-45-1-15"
    ]
   },
   {
@@ -809,13 +1650,38 @@
    ]
   },
   {
+   "id": "emaus",
+   "n": "Emaús",
+   "nota": "Aldea a unos once kilómetros de Jerusalén.",
+   "pasajes": [
+    "lc-24-13-35"
+   ]
+  },
+  {
+   "id": "filipos",
+   "n": "Filipos",
+   "nota": "Ciudad de Macedonia (hoy Grecia), primera comunidad que Pablo fundó en Europa.",
+   "pasajes": [
+    "flp-4-4-7"
+   ]
+  },
+  {
    "id": "galilea",
    "n": "Galilea",
    "nota": "Región del norte de Israel, donde Jesús vivió y comenzó a predicar.",
    "pasajes": [
     "lc-1-26-38",
     "lc-2-1-14",
+    "mt-28-16-20",
     "mt-9-35-38"
+   ]
+  },
+  {
+   "id": "jerico",
+   "n": "Jericó",
+   "nota": "Ciudad rica del valle del Jordán, paso de caminos.",
+   "pasajes": [
+    "lc-19-1-10"
    ]
   },
   {
@@ -824,6 +1690,9 @@
    "nota": "La ciudad santa, con el Templo. Allí Jesús murió y resucitó.",
    "pasajes": [
     "jn-1-6-8-19-28",
+    "jn-8-1-11",
+    "lc-2-41-52",
+    "lc-24-13-35",
     "mc-1-1-8"
    ]
   },
@@ -839,8 +1708,9 @@
   {
    "id": "mar-galilea",
    "n": "Mar de Galilea",
-   "nota": "Jesús sube a una montaña cerca del lago.",
+   "nota": "Junto al lago, donde Pedro fue llamado por primera vez.",
    "pasajes": [
+    "jn-21-15-19",
     "mt-15-29-37",
     "mt-4-18-22"
    ]
@@ -850,6 +1720,7 @@
    "n": "Monte de los Olivos",
    "nota": "Colina frente al Templo de Jerusalén, al este de la ciudad.",
    "pasajes": [
+    "jn-8-1-11",
     "mc-13-33-37"
    ]
   },
@@ -859,7 +1730,8 @@
    "nota": "Aldea de Galilea donde vivieron María y José, y donde creció Jesús.",
    "pasajes": [
     "lc-1-26-38",
-    "lc-2-1-14"
+    "lc-2-1-14",
+    "lc-2-41-52"
    ]
   },
   {
@@ -867,7 +1739,16 @@
    "n": "Río Jordán",
    "nota": "El principal río de Israel. Allí bautizaba Juan y fue bautizado Jesús.",
    "pasajes": [
-    "mc-1-1-8"
+    "mc-1-1-8",
+    "sal-42"
+   ]
+  },
+  {
+   "id": "silo",
+   "n": "Silo",
+   "nota": "Santuario donde estaba el Arca de la Alianza.",
+   "pasajes": [
+    "1sm-3-1-10"
    ]
   },
   {

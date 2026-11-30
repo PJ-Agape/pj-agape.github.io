@@ -1,0 +1,115 @@
+{
+ "id": "lc-15-11-32",
+ "ref": "Lc 15,11-32",
+ "libro": "lc",
+ "cap": 15,
+ "vv": [
+  [
+   11,
+   32
+  ]
+ ],
+ "titulo": "El padre que espera",
+ "frase": {
+  "txt": "Cuando todavía estaba lejos, su padre lo vio y se conmovió profundamente; corrió a su encuentro, lo abrazó y lo besó.",
+  "ref": "Lc 15,20",
+  "aprox": true
+ },
+ "liturgia": [
+  "Domingo IV de Cuaresma, ciclo C",
+  "Domingo XXIV del tiempo ordinario, ciclo C"
+ ],
+ "temas": [
+  "familia",
+  "perdón",
+  "misericordia",
+  "volver",
+  "empezar de nuevo",
+  "hermanos",
+  "padre"
+ ],
+ "resena": "Un hijo pide su herencia, se va lejos y lo pierde todo. Cuando decide volver, su padre lo ve de lejos, corre a abrazarlo y hace una fiesta. El hermano mayor, que nunca se fue, se enoja y no quiere entrar. El padre sale a buscarlo también a él.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Cuenta la parábola a quienes criticaban que comiera con pecadores."
+  },
+  {
+   "id": "padre-parabola",
+   "n": "El padre",
+   "nota": "Imagen de Dios: espera, corre, abraza y sale a buscar a los dos hijos."
+  },
+  {
+   "id": "hijos-parabola",
+   "n": "Los dos hijos",
+   "nota": "Uno se va lejos; el otro se queda en casa pero con el corazón lejos."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Dame la parte de la herencia",
+    "nota": "Pedirla en vida era como decir: «para mí ya estás muerto»."
+   },
+   {
+    "p": "Entró en sí mismo",
+    "nota": "El primer paso de la conversión: volver a uno mismo."
+   },
+   {
+    "p": "Corrió a su encuentro",
+    "nota": "En esa cultura, un hombre mayor no corría: el padre pierde la dignidad por amor."
+   },
+   {
+    "p": "Hijo, tú estás siempre conmigo",
+    "nota": "El padre también ama al que se quedó y lo invita a la fiesta."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "11-16",
+    "t": "El hijo menor se va y lo pierde todo."
+   },
+   {
+    "vv": "17-24",
+    "t": "Vuelve y el padre lo abraza."
+   },
+   {
+    "vv": "25-32",
+    "t": "El hermano mayor no quiere entrar."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que esta parábola describe el camino de la conversión y la misericordia del Padre, que espera siempre. Es el corazón del sacramento de la Reconciliación.",
+  "ccc": [
+   {
+    "n": "1439",
+    "t": "La parábola del hijo pródigo: el proceso de la conversión."
+   },
+   {
+    "n": "2839",
+    "t": "Volver al Padre y pedirle perdón."
+   }
+  ]
+ },
+ "espiritual": "Los santos han visto en el padre el rostro de Dios, y en los dos hijos, partes de nosotros mismos. En la familia, enseña a mirar al otro como el padre: esperando, sin rencor, saliendo a buscar.",
+ "orar": {
+  "leer": "Lean la parábola tres veces: una desde el hijo menor, otra desde el padre y otra desde el hermano mayor.",
+  "meditar": "¿Con quién me identifico hoy? ¿Hay alguien en mi familia con quien necesito reencontrarme?",
+  "orar": "Padre, gracias por esperarme siempre. Dame un corazón como el tuyo con mi familia.",
+  "contemplar": "Imaginen el abrazo del padre. Déjense abrazar.",
+  "actuar": "Den un paso concreto de acercamiento con alguien de su familia: un mensaje, una conversación, un abrazo."
+ },
+ "pregunta": "¿Qué nos enseña esta parábola sobre los conflictos en nuestras familias?",
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PVX.HTM",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 1439, 2839",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

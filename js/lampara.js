@@ -23,19 +23,20 @@ const capUrl = (libro, cap) => {
 
 // ---------------------------------------------------------------------------
 // Datos
-let libros = null, indice = null, cfg = null;
+let libros = null, indice = null, cfg = null, vida = null;
 const pasajes = new Map();
 const st = () => ctx.cloud.state();
 const admin = () => !!(ctx.cloud.enabled && st().isAdmin);
 try { cfg = JSON.parse(localStorage.getItem("agape_lampara_cfg") || "null"); } catch {}
 
 async function cargar() {
-  const [l, i, c] = await Promise.all([
+  const [l, i, c, v] = await Promise.all([
     libros || fetchJSON("data/lampara/libros.json", 30 * 60 * 1000).catch(() => null),
     indice || fetchJSON("data/lampara/indice.json", 30 * 60 * 1000).catch(() => null),
     ctx.cloud.enabled ? ctx.cloud.getLamparaCfg().catch(() => null) : null,
+    vida || fetchJSON("data/lampara/situaciones.json", 30 * 60 * 1000).catch(() => null),
   ]);
-  if (l) libros = l; if (i) indice = i;
+  if (l) libros = l; if (i) indice = i; if (v) vida = v;
   if (c) { cfg = c; try { localStorage.setItem("agape_lampara_cfg", JSON.stringify(c)); } catch {} }
   return !!(libros && indice);
 }
@@ -81,7 +82,7 @@ function rangos(c) {
 const contiene = (x, c) => x.libro === c.libro && x.cap === c.cap && (!c.v1 || x.vv.some(([a, b]) => c.v1 <= b && c.v2 >= a));
 
 function buscar(q) {
-  const out = { cita: null, pasajes: [], libros: [], personas: [], lugares: [] };
+  const out = { cita: null, pasajes: [], libros: [], personas: [], lugares: [], vida: [] };
   const t = norm(q); if (t.length < 2) return out;
   const c = parseCita(q);
   const ps = indice.pasajes.filter((p) => visible("pasaje", p));
@@ -92,6 +93,7 @@ function buscar(q) {
     return out;
   }
   const has = (s) => norm(s).includes(t);
+  if (vida) out.vida = vida.situaciones.filter((x) => sitVisible(x) && (has(x.t) || has(x.gancho) || x.palabras.some((w) => has(w) || norm(w).split(" ").some((y) => y.length > 3 && t.includes(y)))));
   out.libros = libros.libros.filter((l) => visible("libro", l) && (has(l.n) || l.abr.some((a) => norm(a) === t) || has(l.g)));
   const nombres = (ids, lista) => ids.map((id) => (lista.find((x) => x.id === id) || {}).n || "");
   out.pasajes = ps.filter((p) => has(p.titulo) || has(p.ref) || p.temas.some(has) || p.liturgia.some(has) || (p.frase && has(p.frase.txt))
@@ -165,7 +167,17 @@ function pintar() {
   const box = document.getElementById("lamBody"); if (!box || !indice) return;
   if (consulta.trim().length >= 2) { box.innerHTML = resultados(consulta); return; }
   const tabs = `<div class="not-tabs lam-tabs" role="tablist" aria-label="Secciones">${PESTANAS.map(([k, l]) => `<button class="chip ${pest === k ? "accent" : ""}" role="tab" aria-selected="${pest === k}" data-action="lamPest" data-p="${k}">${l}</button>`).join("")}</div>`;
-  box.innerHTML = tabs + `<div class="lam-list">${lista(pest)}</div>`;
+  box.innerHTML = paraTuVida() + tabs + `<div class="lam-list">${lista(pest)}</div>`;
+}
+// «Para tu vida»: entrar por lo que uno siente o vive
+const sitVisible = (x) => x.pasajes.some((id) => { const p = indice.pasajes.find((y) => y.id === id); return p && visible("pasaje", p); });
+const tarjetaSit = (x) => `<a class="lam-sit" href="#/lampara/vida/${esc(x.id)}"><strong>${esc(x.t)}</strong><span>${esc(x.gancho)}</span></a>`;
+function paraTuVida() {
+  if (!vida) return "";
+  const gs = vida.grupos.map((g) => [g, vida.situaciones.filter((x) => x.grupo === g.id && sitVisible(x))]).filter(([, xs]) => xs.length);
+  if (!gs.length) return "";
+  return `<section class="lam-vida"><span class="lam-hand">para tu vida</span><h2>¿Qué están viviendo hoy?</h2>
+    ${gs.map(([g, xs]) => `<h3 class="lam-grupo">${esc(g.t)}</h3><div class="lam-sits">${xs.map(tarjetaSit).join("")}</div>`).join("")}</section>`;
 }
 const vacio = (t, s) => `<div class="not-vacio"><strong>${t}</strong>${s ? `<p class="muted small">${s}</p>` : ""}</div>`;
 function lista(k) {
@@ -203,8 +215,11 @@ function resultados(q) {
     h += `<div class="card lam-cita"><span class="lam-card-ref">${esc(l.n)}</span><strong>${esc(ref)}</strong>
       ${r.cita.cap > l.cap ? `<p class="small muted">${esc(l.n)} tiene ${l.cap} capítulos.</p>` : `<a class="btn btn-soft btn-sm" href="${esc(capUrl(l.id, r.cita.cap))}" target="_blank" rel="noopener">Leer en ${esc(BIBLIA.n)} ${icon("arrowR")}</a>`}</div>`;
   }
+  if (r.cita && !r.pasajes.length && r.cita.cap <= libroDe(r.cita.libro).cap)
+    h += `<a class="btn btn-primary btn-sm lam-estudiar" href="#/lampara/cita/${encodeURIComponent(q.trim())}">${LAMP} Estudiar esta cita</a>`;
+  if (r.vida.length) h = `<h2 class="lam-res-h">Para tu vida</h2><div class="lam-sits">${r.vida.map(tarjetaSit).join("")}</div>` + h;
   if (r.pasajes.length) h += `<h2 class="lam-res-h">Fichas de pasaje</h2><div class="lam-grid">${r.pasajes.map(tarjetaPasaje).join("")}</div>`;
-  else if (r.cita) h += `<p class="small muted">Este pasaje todavía no tiene ficha.</p>`;
+  else if (r.cita) h += `<p class="small muted">Este pasaje todavía no tiene ficha completa; el estudio breve les ayuda a rezarlo igual.</p>`;
   if (r.libros.length) h += `<h2 class="lam-res-h">Libros</h2><div class="lam-libros">${r.libros.map(filaLibro).join("")}</div>`;
   for (const [k, t] of [["personas", "Personas"], ["lugares", "Lugares"]]) if (r[k].length)
     h += `<h2 class="lam-res-h">${t}</h2><div class="lam-nombres">${r[k].map((x) => `<a class="lam-nombre" href="#/lampara/${k === "personas" ? "persona" : "lugar"}/${esc(x.id)}"><b>${esc(x.n)}</b></a>`).join("")}</div>`;
@@ -354,7 +369,7 @@ function fichaPasaje(p) {
       <h1><span class="lam-ref">${esc(p.ref)}</span> ${esc(p.titulo)}</h1>
       <div class="row-wrap lam-chips">${borradorChip("pasaje", p)}${(p.liturgia || []).map((x) => `<span class="chip">${esc(x)}</span>`).join("")}</div>
     </header>
-    ${p.frase ? `<blockquote class="lam-frase"><p>«${esc(p.frase.txt)}»</p><cite>${esc(p.frase.ref)} · ${esc(BIBLIA.n)}</cite></blockquote>` : ""}
+    ${p.frase ? `<blockquote class="lam-frase"><p>«${esc(p.frase.txt)}»</p><cite>${esc(p.frase.ref)}${p.frase.aprox ? "" : ` · ${esc(BIBLIA.n)}`}</cite></blockquote>` : ""}
     <div class="row-wrap lam-acc no-print">
       <a class="btn btn-soft btn-sm" href="${esc(p.enlace || capUrl(p.libro, p.cap))}" target="_blank" rel="noopener">${icon("book")} Leer el pasaje completo</a>
       <button class="btn ${fav ? "btn-gold" : "btn-ghost"} btn-sm" data-action="lamFav" data-k="p:${esc(p.id)}" aria-pressed="${fav}">${icon("award")} ${fav ? "Guardada" : "Guardar"}</button>
@@ -379,10 +394,59 @@ function fichaPasaje(p) {
     ${p.pregunta ? sec("invita", "Para compartir en grupo", `<p class="lam-preg">${esc(p.pregunta)}</p>`) : ""}
     <section class="lam-fuentes"><h2>Fuentes</h2><ul>${(p.fuentes || []).map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
       <p class="xs muted">Cada ficha distingue lo que dice el texto, lo que enseña la Iglesia y lo que es una invitación personal. Se apoya en Dei Verbum 12 y en el Catecismo 109-119.</p></section>
+    ${vida ? (() => { const xs = vida.situaciones.filter((x) => x.pasajes.includes(p.id)); return xs.length ? `<div class="no-print lam-en-vida"><span class="xs muted">También en «Para tu vida»:</span> ${xs.map((x) => `<a class="chip" href="#/lampara/vida/${esc(x.id)}">${esc(x.t)}</a>`).join(" ")}</div>` : ""; })() : ""}
     ${l && visible("libro", l) ? `<a class="card lam-card no-print" href="#/lampara/libro/${esc(l.id)}"><span class="lam-card-ref">Sobre el libro</span><strong>${esc(l.n)}</strong><span class="lam-card-f">${esc(l.resumen)}</span></a>` : ""}
     ${admin() && (p.revisar || []).length ? `<div class="note warn no-print"><b>Para revisar:</b><ul>${p.revisar.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
     ${aprobarHTML("pasaje", p)}
   </article>`;
+}
+
+// ---------------------------------------------------------------------------
+// Situación de «Para tu vida» (#/lampara/vida/<id>)
+function ayudaHTML() {
+  const a = vida && vida.ayuda; if (!a) return "";
+  return `<aside class="lam-ayuda"><strong>${esc(a.titulo)}</strong><p>${esc(a.texto)}</p>
+    <ul>${a.lineas.map((x) => `<li><a href="tel:${esc(x.tel.replace(/\s/g, ""))}"><b>${esc(x.tel)}</b></a> ${esc(x.n)} <span class="xs muted">(${esc(x.nota)})</span></li>`).join("")}</ul></aside>`;
+}
+export function viewVida(id) {
+  ctx.onAfterRender(async () => {
+    const el = document.getElementById("lamOne"); if (!el) return;
+    await cargar();
+    const x = vida && vida.situaciones.find((y) => y.id === id);
+    if (!el.isConnected) return;
+    if (!x || !sitVisible(x)) { el.innerHTML = noDisponible("No encontramos esta página."); return; }
+    const ps = x.pasajes.map((pid) => indice.pasajes.find((p) => p.id === pid)).filter((p) => p && visible("pasaje", p));
+    const otras = vida.situaciones.filter((y) => y.id !== x.id && y.grupo === x.grupo && sitVisible(y));
+    el.innerHTML = `<article class="lam-ficha lam-vida-one">
+      <header class="lam-f-head"><span class="eyebrow">Lámpara · para tu vida</span><h1>${esc(x.t)}</h1><p class="lam-gancho">${esc(x.gancho)}</p></header>
+      <p class="lam-resumen">${esc(x.intro)}</p>
+      ${x.ayuda ? ayudaHTML() : ""}
+      <h2 class="lam-res-h">La Palabra para este momento</h2><div class="lam-grid">${ps.map(tarjetaPasaje).join("")}</div>
+      ${sec("invita", "Para rezar", `<p class="lam-preg">${esc(x.oracion)}</p>`)}
+      ${sec("invita", "Un paso para hoy", `<p>${esc(x.paso)}</p>`)}
+      ${sec("invita", "Para compartir en grupo", `<p class="lam-preg">${esc(x.pregunta)}</p>`)}
+      ${otras.length ? `<div class="no-print"><h3 class="lam-grupo">Otras situaciones</h3><div class="lam-sits">${otras.map(tarjetaSit).join("")}</div></div>` : ""}
+    </article>`;
+  });
+  return `${volver}<div id="lamOne" class="lam-one"><p class="muted small">Cargando…</p></div>`;
+}
+// Estudio breve de cualquier cita (#/lampara/cita/<texto>)
+export function viewCita(q) {
+  ctx.onAfterRender(async () => {
+    const el = document.getElementById("lamOne"); if (!el) return;
+    await cargar();
+    let txt = q || ""; try { txt = decodeURIComponent(txt); } catch {}
+    const c = parseCita(txt), l = c && libroDe(c.libro);
+    if (!el.isConnected) return;
+    if (!c || !l || c.cap > l.cap) { el.innerHTML = noDisponible("No reconocimos esa cita. Prueba, por ejemplo, con «Rom 8,28»."); return; }
+    const p = indice.pasajes.find((x) => contiene(x, c) && visible("pasaje", x));
+    if (p) { const f = await pasaje(p.id); if (f && el.isConnected) { el.innerHTML = fichaPasaje(f); return; } }
+    const ab = (/^\d/.test(l.id) ? l.abr.find((x) => / /.test(x)) : "") || l.abr[0];
+    const ref = `${ab.replace(/[a-zñ]/, (m) => m.toUpperCase())} ${c.cap}${c.v1 ? "," + c.v1 + (c.v2 !== c.v1 ? "-" + c.v2 : "") : ""}`;
+    el.innerHTML = estudioDelDia({ cita: ref, titulo: `${l.n}, capítulo ${c.cap}`, frase: "" }).replace("estudio del día", "estudio breve")
+      .replace("Leer el Evangelio completo", "Leer el capítulo completo").replace("para rezarlo hoy", "para rezarlo").replace("Lean el Evangelio completo", "Lean el pasaje completo").replaceAll("este Evangelio", "esta Palabra");
+  });
+  return `${volver}<div id="lamOne" class="lam-one"><p class="muted small">Cargando…</p></div>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -440,7 +504,7 @@ export function viewNombre(tipo, id) {
 async function imagen(p) {
   const E = await import("./estudio.js");
   await E.ready();
-  const d = { kicker: "Lámpara", hand: p.frase.ref, title: marcar(p.frase.txt), sub: `${p.ref} · ${BIBLIA.n}`, ill: "biblia",
+  const d = { kicker: "Lámpara", hand: p.frase.ref, title: marcar(p.frase.txt), sub: p.frase.aprox ? p.ref : `${p.ref} · ${BIBLIA.n}`, ill: "biblia",
     qr: `${APP}#/lampara/${p.id}`, qrLabel: "estúdialo en agAPPe" };
   await E.preload(E.illsFor("noche", d));
   const cv = document.createElement("canvas"); cv.width = 1080; cv.height = 1920;

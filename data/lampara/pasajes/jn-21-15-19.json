@@ -1,0 +1,111 @@
+{
+ "id": "jn-21-15-19",
+ "ref": "Jn 21,15-19",
+ "libro": "jn",
+ "cap": 21,
+ "vv": [
+  [
+   15,
+   19
+  ]
+ ],
+ "titulo": "Pedro, ¿me amas?",
+ "frase": {
+  "txt": "Señor, tú lo sabes todo; sabes que te quiero.",
+  "ref": "Jn 21,17",
+  "aprox": true
+ },
+ "liturgia": [
+  "Viernes de la 7.ª semana de Pascua",
+  "Domingo III de Pascua, ciclo C (Jn 21,1-19)"
+ ],
+ "temas": [
+  "empezar de nuevo",
+  "culpa",
+  "perdón",
+  "amor",
+  "segunda oportunidad",
+  "fracaso"
+ ],
+ "resena": "Después de haber negado a Jesús tres veces, Pedro se encuentra con Él resucitado junto al lago. Jesús no le reprocha nada: le pregunta tres veces si lo ama. Pedro, triste, responde que sí. Y Jesús le confía su rebaño y le dice otra vez: «Sígueme».",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Resucitado, prepara el desayuno y sana la herida de Pedro."
+  },
+  {
+   "id": "pedro",
+   "n": "Simón Pedro",
+   "nota": "El que negó tres veces y ahora afirma tres veces su amor."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "mar-galilea",
+   "n": "Mar de Galilea",
+   "nota": "Junto al lago, donde Pedro fue llamado por primera vez."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "¿Me amas?",
+    "nota": "Tres preguntas que corresponden a las tres negaciones: Jesús sana la herida en el mismo lugar."
+   },
+   {
+    "p": "Pedro se entristeció",
+    "nota": "La pregunta toca la herida, pero para curarla."
+   },
+   {
+    "p": "Apacienta mis ovejas",
+    "nota": "Jesús no lo degrada: le confía más."
+   },
+   {
+    "p": "Sígueme",
+    "nota": "La misma palabra del primer llamado. Todo vuelve a empezar."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "15-17",
+    "t": "Tres preguntas y tres respuestas."
+   },
+   {
+    "vv": "18-19",
+    "t": "El anuncio de su martirio y el nuevo «Sígueme»."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Jesús confió a Pedro el cuidado de su rebaño. La conversión de Pedro después de su negación muestra la misericordia infinita de Jesús.",
+  "ccc": [
+   {
+    "n": "553",
+    "t": "Jesús confía a Pedro su rebaño."
+   },
+   {
+    "n": "1429",
+    "t": "La conversión de Pedro después de su triple negación."
+   }
+  ]
+ },
+ "espiritual": "San Agustín explicó que la triple confesión de amor borra la triple negación. Para quien carga una culpa, es la prueba de que con Jesús siempre se puede empezar de nuevo.",
+ "orar": {
+  "leer": "Lean el diálogo despacio, escuchando el tono de Jesús.",
+  "meditar": "¿Qué fracaso o qué culpa me pesa? ¿Puedo dejar que Jesús me pregunte: «¿me amas?»",
+  "orar": "Señor, tú lo sabes todo; sabes que te quiero, aunque te haya fallado.",
+  "contemplar": "Imaginen el fuego, el pescado y el pan, y a Jesús esperándolos para desayunar.",
+  "actuar": "Celebren la Reconciliación o, si ya lo hicieron, empiecen de nuevo con algo que habían dejado."
+ },
+ "pregunta": "¿Cómo podemos dar segundas oportunidades en el grupo, como hizo Jesús con Pedro?",
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PWR.HTM",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 553, 1429",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

@@ -1,0 +1,103 @@
+{
+ "id": "is-43-1-5",
+ "ref": "Is 43,1-5",
+ "libro": "is",
+ "cap": 43,
+ "vv": [
+  [
+   1,
+   5
+  ]
+ ],
+ "titulo": "Eres precioso a mis ojos",
+ "frase": {
+  "txt": "Tú eres de gran precio a mis ojos, porque eres valioso, y yo te amo.",
+  "ref": "Is 43,4",
+  "aprox": true
+ },
+ "liturgia": [
+  "Bautismo del Señor, ciclo C (Is 43,1-7)"
+ ],
+ "temas": [
+  "soledad",
+  "autoestima",
+  "valor",
+  "miedo",
+  "amor de dios",
+  "identidad"
+ ],
+ "resena": "Dios le habla a un pueblo desterrado, que se siente olvidado y sin valor. Le recuerda que lo creó, que lo llama por su nombre y que estará con él cuando cruce las aguas y el fuego. Y le dice lo más importante: eres valioso para mí y te amo.",
+ "personas": [
+  {
+   "id": "isaias",
+   "n": "Isaías",
+   "nota": "Este texto pertenece a la segunda parte del libro, escrita para los desterrados en Babilonia."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Te llamé por tu nombre",
+    "nota": "En la Biblia, el nombre es la persona misma: Dios conoce a cada uno."
+   },
+   {
+    "p": "Eres mío",
+    "nota": "No como una posesión, sino como pertenencia amorosa."
+   },
+   {
+    "p": "Las aguas y el fuego",
+    "nota": "Imágenes de los peores peligros. Dios no promete que no vengan, sino que estará ahí."
+   },
+   {
+    "p": "No temas",
+    "nota": "La frase que más se repite en la Biblia."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "1",
+    "t": "No temas: te llamé por tu nombre."
+   },
+   {
+    "vv": "2-3",
+    "t": "Estaré contigo en las pruebas."
+   },
+   {
+    "vv": "4-5",
+    "t": "Eres precioso y te amo."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que cada persona, creada a imagen de Dios, tiene la dignidad de persona: no es algo, sino alguien. Dios llama a cada uno por su nombre, y en el Bautismo ese nombre queda unido para siempre a su amor.",
+  "ccc": [
+   {
+    "n": "357",
+    "t": "Cada persona tiene la dignidad de ser alguien, no algo."
+   },
+   {
+    "n": "2158",
+    "t": "Dios llama a cada uno por su nombre."
+   }
+  ]
+ },
+ "espiritual": "Los cristianos han leído aquí el anuncio del Bautismo: pasar por las aguas y ser llamados por nuestro nombre. Para quien se siente solo o poca cosa, es una declaración de amor personal.",
+ "orar": {
+  "leer": "Lean el texto poniendo su propio nombre donde dice «Jacob» o «Israel».",
+  "meditar": "¿Me creo valioso? ¿Qué cambiaría si de verdad creyera que Dios me ama así?",
+  "orar": "Señor, gracias por llamarme por mi nombre. Ayúdame a creer que soy valioso para ti.",
+  "contemplar": "Escuchen en silencio a Dios diciéndoles su nombre y «te amo».",
+  "actuar": "Díganle hoy a alguien, con palabras concretas, lo valioso que es para ustedes."
+ },
+ "pregunta": "¿Qué nos hace sentir poco valiosos, y cómo podemos ayudarnos a mirarnos como Dios nos mira?",
+ "enlace": "",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 357, 2158",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

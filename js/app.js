@@ -110,6 +110,8 @@ const routes = [
   [/^\/oracion$/, () => capilla.view(), "oracion"],
   [/^\/lampara(?:\?q=(.*))?$/, (q) => lampara.view(q || ""), "oracion"],
   [/^\/lampara\/libro\/([a-z0-9]+)$/, (id) => lampara.viewLibro(id), "oracion"],
+  [/^\/lampara\/vida\/([a-z0-9-]+)$/, (id) => lampara.viewVida(id), "oracion"],
+  [/^\/lampara\/cita\/(.+)$/, (q) => lampara.viewCita(q), "oracion"],
   [/^\/lampara\/(persona|lugar)\/([a-z0-9-]+)$/, (t, id) => lampara.viewNombre(t, id), "oracion"],
   [/^\/lampara\/([a-z0-9-]+)$/, (id) => lampara.viewPasaje(id), "oracion"],
   [/^\/rosario\/sala(?:\?(.*))?$/, (q) => rosarioSala.view(q || ""), "oracion"],

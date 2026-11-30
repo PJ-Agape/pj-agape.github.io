@@ -1,0 +1,118 @@
+{
+ "id": "jn-1-35-39",
+ "ref": "Jn 1,35-39",
+ "libro": "jn",
+ "cap": 1,
+ "vv": [
+  [
+   35,
+   39
+  ]
+ ],
+ "titulo": "¿Qué buscan?",
+ "frase": {
+  "txt": "«¿Qué quieren?» … «Vengan y lo verán».",
+  "ref": "Jn 1,38-39",
+  "aprox": true
+ },
+ "liturgia": [
+  "Domingo II del tiempo ordinario, ciclo B (Jn 1,35-42)"
+ ],
+ "temas": [
+  "vocación",
+  "búsqueda",
+  "encuentro",
+  "seguimiento",
+  "deseo"
+ ],
+ "resena": "Juan el Bautista señala a Jesús, y dos de sus discípulos lo siguen. Jesús se da vuelta y les pregunta: «¿Qué quieren?». Ellos le preguntan dónde vive, y Jesús les responde: «Vengan y lo verán». Se quedan con Él ese día. Uno de ellos recordará hasta la hora: las cuatro de la tarde.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Pregunta antes de proponer."
+  },
+  {
+   "id": "juan-bautista",
+   "n": "Juan el Bautista",
+   "nota": "Señala a Jesús y deja que sus discípulos se vayan con Él."
+  },
+  {
+   "id": "andres",
+   "n": "Andrés",
+   "nota": "Uno de los dos discípulos (1,40)."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "betania-jordan",
+   "n": "Betania, al otro lado del Jordán",
+   "nota": "Donde Juan bautizaba."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "¿Qué quieren?",
+    "nota": "Las primeras palabras de Jesús en este Evangelio son una pregunta sobre el deseo."
+   },
+   {
+    "p": "Rabí, ¿dónde vives?",
+    "nota": "No piden una doctrina: quieren conocer su vida."
+   },
+   {
+    "p": "Vengan y lo verán",
+    "nota": "La fe empieza por una experiencia, no por una explicación."
+   },
+   {
+    "p": "Las cuatro de la tarde",
+    "nota": "Un detalle de alguien que nunca olvidó la hora de su encuentro."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "35-37",
+    "t": "Juan señala; dos discípulos siguen."
+   },
+   {
+    "vv": "38",
+    "t": "«¿Qué quieren?»."
+   },
+   {
+    "vv": "39",
+    "t": "«Vengan y lo verán»: se quedan con Él."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que la fe es ante todo un encuentro personal con Jesús, y que la primera vocación del cristiano es seguirlo. Dios pone en el corazón humano un deseo que solo Él puede llenar.",
+  "ccc": [
+   {
+    "n": "27",
+    "t": "El deseo de Dios está inscrito en el corazón humano."
+   },
+   {
+    "n": "2232",
+    "t": "Seguir a Jesús, primera vocación del cristiano."
+   }
+  ]
+ },
+ "espiritual": "Benedicto XVI enseñó que no se comienza a ser cristiano por una decisión ética o una gran idea, sino por el encuentro con una Persona. Este pasaje es ese primer encuentro.",
+ "orar": {
+  "leer": "Lean el pasaje y respondan en voz baja la pregunta de Jesús.",
+  "meditar": "¿Qué estoy buscando de verdad en mi vida? ¿Lo estoy buscando en Jesús?",
+  "orar": "Jesús, quiero saber dónde vives. Muéstrame tu vida.",
+  "contemplar": "Imaginen que se quedan con Jesús toda una tarde. ¿De qué hablarían?",
+  "actuar": "Regálense esta semana un rato largo con Jesús: adoración, una visita a la capilla o un paseo rezando."
+ },
+ "pregunta": "¿Qué buscamos los jóvenes hoy, y qué puede ofrecernos el encuentro con Jesús?",
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PW7.HTM",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 27, 2232",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

@@ -5585,3 +5585,18 @@ dialog.cv-dlg::backdrop { background: rgba(15, 12, 28, .18); backdrop-filter: no
 .lam-capst-b p { line-height: 1.55; margin: 8px 0; }
 .lam-capst-b h3 { font-size: .9rem; margin: 14px 0 4px; }
 .lam-capst-b .btn { margin-top: 10px; }
+/* Lámpara · Para tu vida */
+.lam-vida { margin: 16px 0 8px; padding: 18px 16px; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); }
+.lam-vida h2 { font-family: var(--font-display); font-size: 1.35rem; margin: 4px 0 4px; }
+.lam-vida .lam-hand { color: var(--co); }
+.lam-sits { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-bottom: 6px; }
+.lam-sit { display: grid; gap: 3px; align-content: start; padding: 10px 12px; border-radius: var(--r); background: var(--co-s, var(--surface-2)); color: inherit; text-decoration: none; border: 1px solid var(--line); }
+.lam-sit strong { font-family: var(--font-display); font-size: 1.08rem; }
+.lam-sit span { font-size: .8rem; color: var(--ink-2); line-height: 1.35; }
+.lam-gancho { font-family: var(--font-display); font-style: italic; font-size: 1.1rem; color: var(--ink-2); margin: 0; }
+.lam-ayuda { margin: 14px 0; padding: 14px 16px; border-radius: var(--r-lg); border: 2px solid var(--co); background: var(--surface); }
+.lam-ayuda p { margin: 6px 0; line-height: 1.5; }
+.lam-ayuda ul { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 4px; }
+.lam-ayuda a { color: var(--accent-text); }
+.lam-estudiar { margin: 4px 0 10px; }
+.lam-en-vida { margin: 14px 0 6px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }

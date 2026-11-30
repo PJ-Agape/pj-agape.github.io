@@ -1,0 +1,103 @@
+{
+ "id": "jer-1-4-10",
+ "ref": "Jer 1,4-10",
+ "libro": "jer",
+ "cap": 1,
+ "vv": [
+  [
+   4,
+   10
+  ]
+ ],
+ "titulo": "No digas que eres muy joven",
+ "frase": {
+  "txt": "No digas: «Soy demasiado joven», porque tú irás adonde yo te envíe.",
+  "ref": "Jer 1,7",
+  "aprox": true
+ },
+ "liturgia": [
+  "Domingo IV del tiempo ordinario, ciclo C"
+ ],
+ "temas": [
+  "vocación",
+  "juventud",
+  "miedo",
+  "misión",
+  "llamado",
+  "inseguridad"
+ ],
+ "resena": "Dios llama a Jeremías siendo muy joven. Él se excusa: no sabe hablar, es muy joven. Dios no le discute: le dice que no tenga miedo, que estará con él, toca su boca y pone en ella sus palabras.",
+ "personas": [
+  {
+   "id": "jeremias",
+   "n": "Jeremías",
+   "nota": "Profeta de Anatot, llamado muy joven, en el siglo VII a. C."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Antes de formarte en el vientre, te conocía",
+    "nota": "La vocación no es un accidente: Dios conoce a cada uno desde antes de nacer."
+   },
+   {
+    "p": "Soy demasiado joven",
+    "nota": "La excusa de siempre. Dios no la niega: la vuelve irrelevante."
+   },
+   {
+    "p": "Yo estoy contigo",
+    "nota": "La fuerza del llamado no está en el que es llamado, sino en quien llama."
+   },
+   {
+    "p": "Arrancar y plantar",
+    "nota": "La misión del profeta: quitar lo que hace daño y sembrar lo nuevo."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "4-5",
+    "t": "Dios lo conoce y lo consagra."
+   },
+   {
+    "vv": "6",
+    "t": "La excusa: soy muy joven."
+   },
+   {
+    "vv": "7-10",
+    "t": "La respuesta de Dios: no temas, yo estoy contigo."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que la primera vocación de todo cristiano es seguir a Jesús y que Dios llama a cada uno de manera personal. Los profetas muestran que la oración y la misión van juntas.",
+  "ccc": [
+   {
+    "n": "2232",
+    "t": "La primera vocación del cristiano es seguir a Jesús."
+   },
+   {
+    "n": "2584",
+    "t": "Los profetas sacan de la oración la fuerza para su misión."
+   }
+  ]
+ },
+ "espiritual": "El papa Francisco recordó a los jóvenes que no son «el futuro», sino «el ahora de Dios». Jeremías es la prueba de que la edad no es un límite para Dios.",
+ "orar": {
+  "leer": "Lean el diálogo entre Dios y Jeremías como si fuera con ustedes.",
+  "meditar": "¿Qué excusas pongo cuando siento que Dios me pide algo? ¿A qué tengo miedo?",
+  "orar": "Señor, aquí estoy aunque me sienta pequeño. Pon tus palabras en mi boca.",
+  "contemplar": "Quédense con la frase «Yo estoy contigo».",
+  "actuar": "Anímense esta semana a hacer algo que vienen postergando por sentirse poco preparados."
+ },
+ "pregunta": "¿Qué nos dice este texto sobre el lugar de los jóvenes en la Iglesia hoy?",
+ "enlace": "",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 2232, 2584",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

@@ -1,0 +1,115 @@
+{
+ "id": "lc-19-1-10",
+ "ref": "Lc 19,1-10",
+ "libro": "lc",
+ "cap": 19,
+ "vv": [
+  [
+   1,
+   10
+  ]
+ ],
+ "titulo": "Zaqueo, baja pronto",
+ "frase": {
+  "txt": "El Hijo del hombre vino a buscar y a salvar lo que estaba perdido.",
+  "ref": "Lc 19,10",
+  "aprox": true
+ },
+ "liturgia": [
+  "Domingo XXXI del tiempo ordinario, ciclo C",
+  "Martes de la semana XXXIII del tiempo ordinario"
+ ],
+ "temas": [
+  "empezar de nuevo",
+  "autoestima",
+  "conversión",
+  "mirada",
+  "cambio",
+  "dinero"
+ ],
+ "resena": "Zaqueo es jefe de publicanos, rico y mal mirado por todos. Es bajo de estatura y se sube a un árbol para ver pasar a Jesús. Jesús se detiene, lo llama por su nombre y se invita a su casa. Ese encuentro le cambia la vida: Zaqueo decide compartir y reparar el daño.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Se detiene, mira hacia arriba y llama por su nombre."
+  },
+  {
+   "id": "zaqueo",
+   "n": "Zaqueo",
+   "nota": "Jefe de los cobradores de impuestos de Jericó."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "jerico",
+   "n": "Jericó",
+   "nota": "Ciudad rica del valle del Jordán, paso de caminos."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Publicano",
+    "nota": "Cobrador de impuestos para Roma: considerado traidor y ladrón."
+   },
+   {
+    "p": "Bajo de estatura",
+    "nota": "Un detalle real, y también una imagen: alguien que se sentía poca cosa."
+   },
+   {
+    "p": "Hoy tengo que alojarme en tu casa",
+    "nota": "Jesús no exige un cambio previo: primero va, y el cambio viene después."
+   },
+   {
+    "p": "Hoy ha llegado la salvación",
+    "nota": "En Lucas, el «hoy» de la salvación es ahora."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "1-4",
+    "t": "Zaqueo busca ver a Jesús."
+   },
+   {
+    "vv": "5-7",
+    "t": "Jesús lo llama y la gente murmura."
+   },
+   {
+    "vv": "8-10",
+    "t": "Zaqueo cambia; Jesús anuncia la salvación."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Jesús invita a los pecadores a la mesa del Reino y que la conversión verdadera incluye reparar el daño causado, como hizo Zaqueo.",
+  "ccc": [
+   {
+    "n": "545",
+    "t": "Jesús invita a los pecadores al Reino."
+   },
+   {
+    "n": "2412",
+    "t": "La restitución: Zaqueo repara lo robado."
+   }
+  ]
+ },
+ "espiritual": "La tradición ve en Zaqueo a cualquiera que busca a Jesús aunque se sienta indigno: lo importante es subir al árbol. Y Jesús siempre lo encuentra primero.",
+ "orar": {
+  "leer": "Lean el relato y deténganse en la mirada de Jesús hacia arriba.",
+  "meditar": "¿Qué me hace sentir poca cosa o indigno de Jesús? ¿A qué «árbol» podría subir para verlo?",
+  "orar": "Jesús, búscame tú. Entra hoy en mi casa y cambia lo que tenga que cambiar.",
+  "contemplar": "Imaginen a Jesús deteniéndose bajo su árbol y diciendo su nombre.",
+  "actuar": "Reparen algo que hayan hecho mal: una deuda, una palabra, una promesa no cumplida."
+ },
+ "pregunta": "¿Cómo miramos en nuestro grupo a quien tiene mala fama? ¿Cómo lo miraría Jesús?",
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PW1.HTM",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 545, 2412",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

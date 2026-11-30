@@ -1,0 +1,107 @@
+{
+ "id": "mt-6-25-34",
+ "ref": "Mt 6,25-34",
+ "libro": "mt",
+ "cap": 6,
+ "vv": [
+  [
+   25,
+   34
+  ]
+ ],
+ "titulo": "No se inquieten",
+ "frase": {
+  "txt": "No se inquieten por el día de mañana.",
+  "ref": "Mt 6,34",
+  "aprox": true
+ },
+ "liturgia": [
+  "Domingo VIII del tiempo ordinario, ciclo A"
+ ],
+ "temas": [
+  "ansiedad",
+  "preocupación",
+  "confianza",
+  "providencia",
+  "futuro",
+  "estrés"
+ ],
+ "resena": "En el Sermón de la montaña, Jesús mira los pájaros y las flores del campo y le habla a gente preocupada por la comida, la ropa y el mañana. No niega las necesidades: invita a ponerlas en manos de un Padre que conoce lo que nos hace falta, y a buscar primero su Reino.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Habla desde su propia confianza en el Padre."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Inquietarse",
+    "nota": "Literalmente, «dividirse por dentro»: la preocupación que parte el corazón en pedazos."
+   },
+   {
+    "p": "Pájaros del cielo, lirios del campo",
+    "nota": "Jesús enseña con lo que todos podían ver: Dios cuida lo pequeño."
+   },
+   {
+    "p": "Hombres de poca fe",
+    "nota": "No es un reto: es una invitación a confiar un poco más."
+   },
+   {
+    "p": "Busquen primero el Reino",
+    "nota": "No es despreocuparse de todo, sino poner a Dios en el centro y lo demás en su lugar."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "25",
+    "t": "No se inquieten por la vida."
+   },
+   {
+    "vv": "26-30",
+    "t": "Miren los pájaros y los lirios."
+   },
+   {
+    "vv": "31-33",
+    "t": "El Padre sabe lo que necesitan: busquen primero el Reino."
+   },
+   {
+    "vv": "34",
+    "t": "Cada día con su propia preocupación."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Dios conduce todas las cosas con su Providencia y que Jesús pide un abandono filial en ella, que no es pasividad sino confianza activa. En el Padrenuestro pedimos el pan «de cada día»: lo necesario para hoy.",
+  "ccc": [
+   {
+    "n": "305",
+    "t": "Jesús pide un abandono filial en la Providencia del Padre."
+   },
+   {
+    "n": "2830",
+    "t": "Pedir el pan de cada día con confianza de hijos."
+   }
+  ]
+ },
+ "espiritual": "Los santos repitieron este pasaje en tiempos de angustia: «Nada te turbe», escribía santa Teresa. Confiar no quita las preguntas, pero cambia el lugar desde donde se miran.",
+ "orar": {
+  "leer": "Lean el pasaje despacio y cuenten cuántas veces aparece la palabra «inquietarse».",
+  "meditar": "¿Qué me tiene inquieto hoy? ¿Qué parte depende de mí y qué parte tengo que dejar en manos de Dios?",
+  "orar": "Padre, tú sabes lo que necesito. Te entrego esta preocupación y te pido paz para hoy.",
+  "contemplar": "Salgan a mirar el cielo o una planta un par de minutos, en silencio, recordando que Dios los cuida.",
+  "actuar": "Hagan hoy una sola cosa concreta sobre lo que les preocupa, y lo demás déjenlo para mañana."
+ },
+ "pregunta": "¿Qué cosas nos quitan la paz como jóvenes, y cómo podemos ayudarnos a confiar más?",
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PUG.HTM",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 305, 2830",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

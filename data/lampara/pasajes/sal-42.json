@@ -1,0 +1,105 @@
+{
+ "id": "sal-42",
+ "ref": "Sal 42",
+ "libro": "sal",
+ "cap": 42,
+ "vv": [
+  [
+   1,
+   12
+  ]
+ ],
+ "titulo": "Mi alma tiene sed de Dios",
+ "frase": {
+  "txt": "¿Por qué te deprimes, alma mía? Espera en Dios.",
+  "ref": "Sal 42,6",
+  "aprox": true
+ },
+ "liturgia": [
+  "Vigilia Pascual, salmo responsorial (Sal 42-43)"
+ ],
+ "temas": [
+  "tristeza",
+  "depresión",
+  "sed de dios",
+  "esperanza",
+  "llanto",
+  "soledad"
+ ],
+ "resena": "Es la oración de alguien triste, lejos de casa y lejos de la alegría que antes tenía. No esconde nada: llora de día y de noche, y siente que Dios está lejos. Pero tres veces se habla a sí mismo y se anima a esperar en Dios.",
+ "personas": [
+  {
+   "id": "salmista",
+   "n": "El salmista",
+   "nota": "La tradición atribuye este salmo a los «hijos de Coré», cantores del Templo."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "jordan",
+   "n": "Río Jordán",
+   "nota": "El salmista reza desde lejos, en la región de las fuentes del Jordán."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Como la cierva",
+    "nota": "Una imagen de sed intensa: el deseo de Dios se siente en el cuerpo."
+   },
+   {
+    "p": "Mis lágrimas son mi pan",
+    "nota": "La tristeza se vuelve rutina diaria. La Biblia no la oculta."
+   },
+   {
+    "p": "¿Por qué te deprimes, alma mía?",
+    "nota": "Un estribillo que se repite: el orante dialoga con su propia tristeza."
+   },
+   {
+    "p": "Espera en Dios",
+    "nota": "La esperanza no niega el dolor: lo atraviesa."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "2-6",
+    "t": "La sed de Dios y el recuerdo de tiempos mejores."
+   },
+   {
+    "vv": "7-12",
+    "t": "El abismo y la esperanza que resiste."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que el deseo de Dios está inscrito en el corazón humano y que los Salmos expresan todas las situaciones de la vida, también la tristeza. Rezarlos es aprender a hablar con Dios desde lo que somos.",
+  "ccc": [
+   {
+    "n": "27",
+    "t": "El deseo de Dios está inscrito en el corazón del hombre."
+   },
+   {
+    "n": "2588",
+    "t": "Los Salmos reúnen la oración en todas las situaciones de la vida."
+   }
+  ]
+ },
+ "espiritual": "Jesús rezó los salmos, también los de tristeza. La tradición ve en este salmo el camino del creyente que, aun en la noche, mantiene viva la sed de Dios.",
+ "orar": {
+  "leer": "Lean el salmo despacio. Marquen el estribillo que se repite.",
+  "meditar": "¿Qué frase de este salmo dice algo que yo siento? ¿A qué me agarro cuando estoy triste?",
+  "orar": "Dios mío, no sé bien qué me pasa, pero te lo traigo. Ayúdame a esperar en ti.",
+  "contemplar": "Quédense con la palabra «espera» y repítanla en silencio.",
+  "actuar": "Hablen hoy con alguien de confianza sobre cómo se sienten. No tienen que cargarlo solos."
+ },
+ "pregunta": "¿Qué nos ayuda cuando estamos tristes? ¿Cómo podemos estar atentos a quien está pasando por un mal momento?",
+ "enlace": "",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 27, 2588",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

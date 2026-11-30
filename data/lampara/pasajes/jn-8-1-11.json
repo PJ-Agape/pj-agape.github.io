@@ -1,0 +1,124 @@
+{
+ "id": "jn-8-1-11",
+ "ref": "Jn 8,1-11",
+ "libro": "jn",
+ "cap": 8,
+ "vv": [
+  [
+   1,
+   11
+  ]
+ ],
+ "titulo": "Yo tampoco te condeno",
+ "frase": {
+  "txt": "Yo tampoco te condeno. Vete, no peques más en adelante.",
+  "ref": "Jn 8,11",
+  "aprox": true
+ },
+ "liturgia": [
+  "Domingo V de Cuaresma, ciclo C",
+  "Lunes de la 5.ª semana de Cuaresma"
+ ],
+ "temas": [
+  "empezar de nuevo",
+  "culpa",
+  "juicio",
+  "misericordia",
+  "vergüenza"
+ ],
+ "resena": "Traen ante Jesús a una mujer sorprendida en adulterio, para probarlo. Según la ley, debía ser apedreada. Jesús escribe en el suelo y dice: «El que no tenga pecado, que tire la primera piedra». Todos se van. Jesús no la condena y la invita a una vida nueva.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "No justifica el pecado, pero salva a la persona."
+  },
+  {
+   "id": "mujer-adultera",
+   "n": "La mujer",
+   "nota": "Expuesta y humillada, recibe una mirada que la levanta."
+  },
+  {
+   "id": "fariseos",
+   "n": "Los escribas y fariseos",
+   "nota": "Usan a la mujer para poner a prueba a Jesús."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "monte-olivos",
+   "n": "Monte de los Olivos",
+   "nota": "Donde Jesús pasó la noche antes de ir al Templo."
+  },
+  {
+   "id": "jerusalen",
+   "n": "Jerusalén",
+   "nota": "La escena ocurre en el Templo."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Para ponerlo a prueba",
+    "nota": "A los acusadores no les importa la mujer: es una trampa para Jesús."
+   },
+   {
+    "p": "Escribía en el suelo",
+    "nota": "No sabemos qué escribía. Su silencio desarma la violencia."
+   },
+   {
+    "p": "Comenzando por los más ancianos",
+    "nota": "Los que más vivieron reconocen primero sus propios pecados."
+   },
+   {
+    "p": "No peques más",
+    "nota": "La misericordia no deja todo igual: abre un futuro distinto."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "1-6a",
+    "t": "La trampa."
+   },
+   {
+    "vv": "6b-9",
+    "t": "La respuesta de Jesús y la retirada de todos."
+   },
+   {
+    "vv": "10-11",
+    "t": "«Yo tampoco te condeno»."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Dios es rico en misericordia y que acoger su perdón exige reconocer el propio pecado. Jesús separa siempre a la persona de su pecado: condena el mal y salva a la persona.",
+  "ccc": [
+   {
+    "n": "1846",
+    "t": "El Evangelio revela la misericordia de Dios con los pecadores."
+   },
+   {
+    "n": "1847",
+    "t": "Para recibir la misericordia hay que reconocer las faltas."
+   }
+  ]
+ },
+ "espiritual": "San Agustín resumió esta escena en dos palabras: quedaron solas «la miseria y la misericordia». Para quien se siente juzgado o avergonzado, la última palabra la tiene Jesús.",
+ "orar": {
+  "leer": "Lean la escena desde la mujer, y después desde quienes tenían piedras en la mano.",
+  "meditar": "¿Me siento juzgado? ¿Juzgo yo a otros? ¿Qué piedras tengo en la mano?",
+  "orar": "Jesús, gracias por no condenarme. Ayúdame a empezar de nuevo y a no condenar a nadie.",
+  "contemplar": "Imaginen el silencio después de que todos se van, y a Jesús levantando la mirada hacia ustedes.",
+  "actuar": "Dejen hoy una «piedra»: un comentario, una crítica o un juicio sobre alguien."
+ },
+ "pregunta": "¿Cómo podemos ser una comunidad que no apedrea, sino que ayuda a levantarse?",
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PWE.HTM",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 1846, 1847",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

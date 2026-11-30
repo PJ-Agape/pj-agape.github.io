@@ -1,0 +1,110 @@
+{
+ "id": "gn-45-1-15",
+ "ref": "Gn 45,1-15",
+ "libro": "gn",
+ "cap": 45,
+ "vv": [
+  [
+   1,
+   15
+  ]
+ ],
+ "titulo": "José perdona a sus hermanos",
+ "frase": {
+  "txt": "No fueron ustedes los que me enviaron aquí, sino Dios.",
+  "ref": "Gn 45,8",
+  "aprox": true
+ },
+ "liturgia": [
+  "Jueves de la semana XIV del tiempo ordinario, años impares (Gn 44-45)"
+ ],
+ "temas": [
+  "perdonar",
+  "familia",
+  "hermanos",
+  "reconciliación",
+  "heridas",
+  "providencia"
+ ],
+ "resena": "Años atrás, sus hermanos vendieron a José como esclavo por envidia. Ahora él es gobernador de Egipto y ellos llegan pidiendo alimento sin reconocerlo. José no aguanta más, llora y se da a conocer. En lugar de vengarse, los abraza y les dice que Dios sacó bien de aquel mal.",
+ "personas": [
+  {
+   "id": "jose-egipto",
+   "n": "José, hijo de Jacob",
+   "nota": "Vendido por sus hermanos, llegó a gobernar Egipto."
+  },
+  {
+   "id": "hermanos-jose",
+   "n": "Los hermanos de José",
+   "nota": "Lo traicionaron por envidia y ahora tienen miedo."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "egipto",
+   "n": "Egipto",
+   "nota": "Tierra donde José llegó como esclavo y terminó como gobernador."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "José lloró a gritos",
+    "nota": "El perdón no es frío: José pasa por la emoción, no la esconde."
+   },
+   {
+    "p": "Yo soy José",
+    "nota": "Darse a conocer es el primer paso de la reconciliación."
+   },
+   {
+    "p": "No se aflijan",
+    "nota": "José no niega el daño, pero libera a sus hermanos de la culpa que los paraliza."
+   },
+   {
+    "p": "Dios me envió",
+    "nota": "José relee su historia y descubre que Dios sacó vida de algo malo."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "1-3",
+    "t": "José se da a conocer."
+   },
+   {
+    "vv": "4-8",
+    "t": "Relee su historia: Dios estaba ahí."
+   },
+   {
+    "vv": "9-15",
+    "t": "Abrazos y reconciliación."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Dios, en su Providencia, puede sacar bien incluso del mal causado por las personas, sin que eso haga bueno el mal. La historia de José es el ejemplo que da el Catecismo.",
+  "ccc": [
+   {
+    "n": "312",
+    "t": "Dios saca bien del mal: «No fueron ustedes, sino Dios»."
+   }
+  ]
+ },
+ "espiritual": "Los Padres de la Iglesia vieron en José una figura de Cristo: traicionado por los suyos y salvador de ellos. Perdonar no es negar la herida, sino no dejar que tenga la última palabra.",
+ "orar": {
+  "leer": "Lean el relato despacio, imaginando el reencuentro.",
+  "meditar": "¿Hay alguna herida familiar que todavía me duele? ¿Puedo ver dónde estuvo Dios en esa historia?",
+  "orar": "Señor, sana esta herida. Dame la libertad de José para no vivir atado al rencor.",
+  "contemplar": "Imaginen el abrazo de José y sus hermanos, entre lágrimas.",
+  "actuar": "Si es posible y seguro, den un pequeño paso de acercamiento con alguien de su familia."
+ },
+ "pregunta": "¿Cómo podemos sanar las heridas entre hermanos o en la familia?",
+ "enlace": "",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 312",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

@@ -1,0 +1,124 @@
+{
+ "id": "lc-24-13-35",
+ "ref": "Lc 24,13-35",
+ "libro": "lc",
+ "cap": 24,
+ "vv": [
+  [
+   13,
+   35
+  ]
+ ],
+ "titulo": "Camino de Emaús",
+ "frase": {
+  "txt": "¿No ardía acaso nuestro corazón, mientras nos hablaba en el camino?",
+  "ref": "Lc 24,32",
+  "aprox": true
+ },
+ "liturgia": [
+  "Domingo III de Pascua, ciclo A",
+  "Miércoles de la octava de Pascua"
+ ],
+ "temas": [
+  "tristeza",
+  "desilusión",
+  "eucaristía",
+  "compañía",
+  "esperanza",
+  "resurrección"
+ ],
+ "resena": "Dos discípulos se alejan de Jerusalén, desilusionados: esperaban otra cosa de Jesús. Un desconocido camina con ellos, escucha su tristeza y les explica las Escrituras. Al partir el pan lo reconocen: era Jesús resucitado. Y vuelven corriendo, de noche, a contarlo.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Camina con ellos sin hacerse reconocer al principio."
+  },
+  {
+   "id": "cleofas",
+   "n": "Cleofás y otro discípulo",
+   "nota": "Dos seguidores de Jesús que se van desanimados."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "emaus",
+   "n": "Emaús",
+   "nota": "Aldea a unos once kilómetros de Jerusalén."
+  },
+  {
+   "id": "jerusalen",
+   "n": "Jerusalén",
+   "nota": "De donde se alejan tristes y adonde vuelven con alegría."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Nosotros esperábamos",
+    "nota": "La frase de la desilusión: lo que imaginaban no sucedió como querían."
+   },
+   {
+    "p": "Les explicó las Escrituras",
+    "nota": "Jesús les ayuda a releer su historia a la luz de la Palabra."
+   },
+   {
+    "p": "Quédate con nosotros",
+    "nota": "La invitación que abre la puerta al encuentro."
+   },
+   {
+    "p": "Partió el pan",
+    "nota": "Los gestos de la Eucaristía: ahí lo reconocen."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "13-24",
+    "t": "El camino de la tristeza."
+   },
+   {
+    "vv": "25-27",
+    "t": "Jesús explica las Escrituras."
+   },
+   {
+    "vv": "28-32",
+    "t": "Lo reconocen al partir el pan."
+   },
+   {
+    "vv": "33-35",
+    "t": "Vuelven a Jerusalén a anunciarlo."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Cristo resucitado se da a conocer en la Palabra y en la fracción del pan, es decir, en la Eucaristía. Así sigue caminando con sus discípulos.",
+  "ccc": [
+   {
+    "n": "1329",
+    "t": "La fracción del pan, nombre antiguo de la Eucaristía."
+   },
+   {
+    "n": "1347",
+    "t": "Emaús y la Eucaristía: la Palabra y el pan."
+   }
+  ]
+ },
+ "espiritual": "La tradición ve en Emaús la forma de la Misa: escuchar la Palabra y reconocer a Jesús en el pan. Y también la forma de acompañar a otros: caminar con ellos, escuchar antes de hablar.",
+ "orar": {
+  "leer": "Lean el relato como si caminaran con los dos discípulos.",
+  "meditar": "¿De qué me estoy alejando por desilusión? ¿Dónde ha caminado Jesús conmigo sin que me diera cuenta?",
+  "orar": "Quédate conmigo, Señor, que se hace tarde. Haz arder mi corazón otra vez.",
+  "contemplar": "Imaginen el momento en que Jesús parte el pan y sus ojos se abren.",
+  "actuar": "Vayan a misa este domingo con la intención de reconocer a Jesús en la Palabra y en el pan."
+ },
+ "pregunta": "¿Cómo podemos caminar con quien está desilusionado, como hizo Jesús, escuchando antes de hablar?",
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PW6.HTM",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 1329, 1347",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

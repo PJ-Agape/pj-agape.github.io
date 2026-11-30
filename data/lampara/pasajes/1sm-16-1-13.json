@@ -1,0 +1,119 @@
+{
+ "id": "1sm-16-1-13",
+ "ref": "1 Sm 16,1-13",
+ "libro": "1sm",
+ "cap": 16,
+ "vv": [
+  [
+   1,
+   13
+  ]
+ ],
+ "titulo": "Dios mira el corazón",
+ "frase": {
+  "txt": "El hombre mira las apariencias, pero el Señor mira el corazón.",
+  "ref": "1 Sm 16,7",
+  "aprox": true
+ },
+ "liturgia": [
+  "Domingo IV de Cuaresma, ciclo A (1 Sm 16,1b.6-7.10-13a)"
+ ],
+ "temas": [
+  "autoestima",
+  "apariencias",
+  "elección",
+  "vocación",
+  "corazón",
+  "valor"
+ ],
+ "resena": "Dios envía a Samuel a la casa de Jesé, en Belén, a ungir a un nuevo rey. Pasan los hijos mayores, altos y de buena presencia, pero Dios no elige a ninguno. Falta el menor, que está cuidando las ovejas: David. Ese es el elegido.",
+ "personas": [
+  {
+   "id": "samuel",
+   "n": "Samuel",
+   "nota": "Profeta enviado a ungir al nuevo rey."
+  },
+  {
+   "id": "jese",
+   "n": "Jesé",
+   "nota": "Padre de David, de Belén."
+  },
+  {
+   "id": "david",
+   "n": "David",
+   "nota": "El hijo menor, pastor, en quien nadie había pensado."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "belen",
+   "n": "Belén",
+   "nota": "Pueblo de Jesé y de David."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "No te fijes en su aspecto",
+    "nota": "Dios corrige incluso al profeta, que se dejó llevar por la apariencia."
+   },
+   {
+    "p": "El Señor mira el corazón",
+    "nota": "En la Biblia, el corazón es el centro de la persona: lo que piensa, decide y ama."
+   },
+   {
+    "p": "Queda todavía el más pequeño",
+    "nota": "El que nadie invitó a la fiesta es el elegido."
+   },
+   {
+    "p": "El espíritu del Señor",
+    "nota": "La unción trae la fuerza de Dios para la misión."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "1-5",
+    "t": "Dios envía a Samuel a Belén."
+   },
+   {
+    "vv": "6-10",
+    "t": "Los hijos mayores no son elegidos."
+   },
+   {
+    "vv": "11-13",
+    "t": "Ungen a David, el menor."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Dios elige libremente y que David, el pastor, es figura de Cristo, el Buen Pastor. La dignidad de cada persona no depende de su apariencia, sino de ser amada y llamada por Dios.",
+  "ccc": [
+   {
+    "n": "2579",
+    "t": "David, el rey según el corazón de Dios."
+   },
+   {
+    "n": "357",
+    "t": "La dignidad de la persona humana."
+   }
+  ]
+ },
+ "espiritual": "La tradición ha visto aquí la lógica de Dios que elige lo pequeño. En un mundo de filtros y apariencias, recuerda que Dios mira otra cosa.",
+ "orar": {
+  "leer": "Lean el relato poniéndose en el lugar de David, que estaba con las ovejas.",
+  "meditar": "¿Cuánto me importa lo que los demás ven de mí? ¿Qué ve Dios en mi corazón?",
+  "orar": "Señor, mírame como tú miras. Dame un corazón que te agrade.",
+  "contemplar": "Quédense con la frase «el Señor mira el corazón».",
+  "actuar": "Hoy, antes de juzgar a alguien por su apariencia, deténganse y busquen algo bueno en su corazón."
+ },
+ "pregunta": "¿Cómo influyen las redes sociales y las apariencias en cómo nos valoramos?",
+ "enlace": "",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 2579, 357",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

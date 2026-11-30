@@ -1,0 +1,115 @@
+{
+ "id": "mt-28-16-20",
+ "ref": "Mt 28,16-20",
+ "libro": "mt",
+ "cap": 28,
+ "vv": [
+  [
+   16,
+   20
+  ]
+ ],
+ "titulo": "Estoy con ustedes siempre",
+ "frase": {
+  "txt": "Yo estaré siempre con ustedes hasta el fin del mundo.",
+  "ref": "Mt 28,20",
+  "aprox": true
+ },
+ "liturgia": [
+  "Ascensión del Señor, ciclo A",
+  "Santísima Trinidad, ciclo B"
+ ],
+ "temas": [
+  "soledad",
+  "misión",
+  "compañía",
+  "bautismo",
+  "ascensión",
+  "duda"
+ ],
+ "resena": "Es el final del Evangelio de Mateo. Los once discípulos van al monte que Jesús les había indicado. Algunos todavía dudan. Jesús los envía a hacer discípulos en todos los pueblos y les hace una promesa que vale para siempre: estaré con ustedes todos los días.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Resucitado, con toda autoridad en el cielo y en la tierra."
+  },
+  {
+   "id": "doce",
+   "n": "Los once discípulos",
+   "nota": "Ya sin Judas; algunos todavía dudan."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "galilea",
+   "n": "Galilea",
+   "nota": "Donde todo comenzó: Jesús los cita allí."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Algunos todavía dudaron",
+    "nota": "Jesús envía también a los que dudan. La duda no los deja fuera."
+   },
+   {
+    "p": "Hagan discípulos",
+    "nota": "No solo convencer: acompañar a otros a seguir a Jesús."
+   },
+   {
+    "p": "Bautizándolos en el nombre del Padre, del Hijo y del Espíritu Santo",
+    "nota": "La fórmula del Bautismo cristiano."
+   },
+   {
+    "p": "Yo estaré con ustedes",
+    "nota": "El Evangelio empezó llamando a Jesús «Emanuel», Dios con nosotros (1,23), y termina con la misma promesa."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "16-17",
+    "t": "En el monte: adoración y duda."
+   },
+   {
+    "vv": "18-20a",
+    "t": "El envío misionero."
+   },
+   {
+    "vv": "20b",
+    "t": "La promesa: siempre con ustedes."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que de este mandato nace su misión de anunciar el Evangelio a todos los pueblos y de bautizar. Cristo sigue presente en su Iglesia y en cada bautizado.",
+  "ccc": [
+   {
+    "n": "849",
+    "t": "El mandato misionero de Jesús a la Iglesia."
+   },
+   {
+    "n": "1257",
+    "t": "El Señor une la salvación al Bautismo."
+   }
+  ]
+ },
+ "espiritual": "Para quien se siente solo, esta es la última palabra de Jesús en Mateo: no se va, se queda de otra manera. La tradición lo reconoce presente en la Palabra, en los sacramentos y en la comunidad.",
+ "orar": {
+  "leer": "Lean el pasaje y deténganse en la última frase.",
+  "meditar": "¿En qué momentos me he sentido solo? ¿Creo que Jesús estaba ahí?",
+  "orar": "Jesús, gracias por quedarte conmigo todos los días, también los difíciles.",
+  "contemplar": "Repitan en silencio: «Estoy contigo todos los días».",
+  "actuar": "Acompañen hoy a alguien que esté solo: un mensaje, una visita, una invitación."
+ },
+ "pregunta": "¿Cómo puede nuestra comunidad ser un signo de que nadie está solo?",
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PV2.HTM",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 849, 1257",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

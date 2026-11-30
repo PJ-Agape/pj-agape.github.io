@@ -1,0 +1,133 @@
+{
+ "id": "lc-2-41-52",
+ "ref": "Lc 2,41-52",
+ "libro": "lc",
+ "cap": 2,
+ "vv": [
+  [
+   41,
+   52
+  ]
+ ],
+ "titulo": "Jesús en el Templo",
+ "frase": {
+  "txt": "Su madre conservaba estas cosas en su corazón.",
+  "ref": "Lc 2,51",
+  "aprox": true
+ },
+ "liturgia": [
+  "Sagrada Familia, ciclo C",
+  "Inmaculado Corazón de María"
+ ],
+ "temas": [
+  "familia",
+  "adolescencia",
+  "padres",
+  "crecer",
+  "identidad",
+  "incomprensión"
+ ],
+ "resena": "Jesús tiene doce años. Después de la fiesta de Pascua en Jerusalén, se queda en el Templo sin avisar. María y José lo buscan angustiados durante tres días. Cuando lo encuentran, hay preguntas y respuestas que no entienden del todo. Jesús vuelve con ellos a Nazaret y sigue creciendo.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Un adolescente que empieza a descubrir su misión."
+  },
+  {
+   "id": "maria",
+   "n": "María",
+   "nota": "Se angustia, pregunta y guarda en su corazón lo que no entiende."
+  },
+  {
+   "id": "jose",
+   "n": "José",
+   "nota": "Busca a Jesús junto a María."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "jerusalen",
+   "n": "Jerusalén",
+   "nota": "La familia sube cada año para la Pascua."
+  },
+  {
+   "id": "nazaret",
+   "n": "Nazaret",
+   "nota": "Donde Jesús crece en sabiduría, estatura y gracia."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Angustiados",
+    "nota": "María y José viven la angustia de cualquier padre que pierde a un hijo."
+   },
+   {
+    "p": "¿No sabían que debo estar en la casa de mi Padre?",
+    "nota": "Las primeras palabras de Jesús en Lucas: su identidad de Hijo de Dios."
+   },
+   {
+    "p": "No comprendieron",
+    "nota": "Ni la Sagrada Familia lo entendía todo. La fe convive con preguntas."
+   },
+   {
+    "p": "Les estaba sujeto",
+    "nota": "Jesús vuelve a casa y obedece: crece dentro de su familia."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "41-45",
+    "t": "La pérdida."
+   },
+   {
+    "vv": "46-50",
+    "t": "El encuentro en el Templo."
+   },
+   {
+    "vv": "51-52",
+    "t": "La vuelta a Nazaret: crecer."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia contempla en la vida oculta de Nazaret la santidad de lo cotidiano y la obediencia de Jesús. El hallazgo en el Templo muestra su consagración al Padre. Los hijos están llamados a respetar a sus padres, y los padres a respetar la vocación de sus hijos.",
+  "ccc": [
+   {
+    "n": "531-533",
+    "t": "La vida oculta de Nazaret."
+   },
+   {
+    "n": "534",
+    "t": "El hallazgo de Jesús en el Templo."
+   },
+   {
+    "n": "2214-2217",
+    "t": "Deberes de los hijos."
+   },
+   {
+    "n": "2232",
+    "t": "Los padres deben respetar la vocación de sus hijos."
+   }
+  ]
+ },
+ "espiritual": "La tradición ve en María el modelo de quien no entiende todo pero guarda y medita. Para las familias, es consuelo saber que también en Nazaret hubo angustia, preguntas y diálogo.",
+ "orar": {
+  "leer": "Lean el relato desde María y José, y luego desde Jesús.",
+  "meditar": "¿Qué no entienden mis padres de mí, y qué no entiendo yo de ellos?",
+  "orar": "Jesús, tú también creciste en una familia. Bendice la mía y ayúdanos a entendernos.",
+  "contemplar": "Imaginen el camino de vuelta a Nazaret, los tres juntos, en silencio.",
+  "actuar": "Conversen con sus padres esta semana sobre algo que les importa, con calma y respeto."
+ },
+ "pregunta": "¿Cómo podemos conversar mejor en familia cuando no nos entendemos?",
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PVK.HTM",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 531-534, 2214-2217, 2232",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

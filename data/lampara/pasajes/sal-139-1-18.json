@@ -1,0 +1,106 @@
+{
+ "id": "sal-139-1-18",
+ "ref": "Sal 139,1-18",
+ "libro": "sal",
+ "cap": 139,
+ "vv": [
+  [
+   1,
+   18
+  ]
+ ],
+ "titulo": "Tú me conoces",
+ "frase": {
+  "txt": "Te doy gracias porque fui formado de manera tan admirable.",
+  "ref": "Sal 139,14",
+  "aprox": true
+ },
+ "liturgia": [
+  "Varios días del tiempo ordinario"
+ ],
+ "temas": [
+  "soledad",
+  "autoestima",
+  "identidad",
+  "cuerpo",
+  "presencia de dios"
+ ],
+ "resena": "Un orante descubre que Dios lo conoce por completo: cuando se sienta, cuando camina, lo que piensa antes de decirlo. No puede escapar de su presencia, y eso no le da miedo: le da paz. Agradece porque Dios lo formó desde el seno de su madre.",
+ "personas": [
+  {
+   "id": "david",
+   "n": "David",
+   "nota": "La tradición le atribuye este salmo."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Me sondeas y me conoces",
+    "nota": "Como quien conoce un terreno palmo a palmo: no hay rincón que Dios no vea con amor."
+   },
+   {
+    "p": "¿Adónde iré lejos de tu espíritu?",
+    "nota": "No es vigilancia: es compañía que nunca se va."
+   },
+   {
+    "p": "Me tejiste en el seno de mi madre",
+    "nota": "Cada vida es obra artesanal de Dios."
+   },
+   {
+    "p": "Admirable",
+    "nota": "El orante se maravilla de sí mismo como obra de Dios."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "1-6",
+    "t": "Dios me conoce por completo."
+   },
+   {
+    "vv": "7-12",
+    "t": "Dios está en todas partes."
+   },
+   {
+    "vv": "13-18",
+    "t": "Dios me formó: gracias."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que cada persona es querida por Dios por sí misma y que la vida humana es sagrada desde su comienzo. Dios llama a cada uno a un encuentro personal con Él.",
+  "ccc": [
+   {
+    "n": "357",
+    "t": "La persona humana, querida por Dios por sí misma."
+   },
+   {
+    "n": "2270",
+    "t": "La vida humana es sagrada desde su concepción."
+   },
+   {
+    "n": "2566",
+    "t": "Dios llama a cada persona al encuentro."
+   }
+  ]
+ },
+ "espiritual": "Los santos rezaron este salmo para aprender a vivir en la presencia de Dios. Para un joven, es una invitación a mirarse con otros ojos: no como un error, sino como una obra admirable.",
+ "orar": {
+  "leer": "Lean el salmo lentamente y quédense en el versículo 14.",
+  "meditar": "¿Qué parte de mí me cuesta aceptar? ¿Cómo la mira Dios?",
+  "orar": "Señor, tú me conoces mejor que nadie. Gracias por cómo me hiciste.",
+  "contemplar": "Pongan una mano en el pecho y sientan su respiración: es vida que Dios les regala.",
+  "actuar": "Escriban tres cosas buenas que Dios puso en ustedes, y agradézcanlas."
+ },
+ "pregunta": "¿Por qué nos cuesta tanto querernos? ¿Qué cambia saber que Dios nos conoce por completo?",
+ "enlace": "",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 357, 2270, 2566",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

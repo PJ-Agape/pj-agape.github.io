@@ -1,0 +1,108 @@
+{
+ "id": "flp-4-4-7",
+ "ref": "Flp 4,4-7",
+ "libro": "flp",
+ "cap": 4,
+ "vv": [
+  [
+   4,
+   7
+  ]
+ ],
+ "titulo": "La paz que supera todo",
+ "frase": {
+  "txt": "No se angustien por nada; en cualquier circunstancia, recurran a la oración.",
+  "ref": "Flp 4,6",
+  "aprox": true
+ },
+ "liturgia": [
+  "Domingo III de Adviento, ciclo C"
+ ],
+ "temas": [
+  "ansiedad",
+  "paz",
+  "oración",
+  "alegría",
+  "angustia"
+ ],
+ "resena": "Pablo escribe desde la cárcel, y aun así invita a la alegría. Les dice a los filipenses que no se angustien, que pongan todo en oración y con acción de gracias, y les promete una paz que no depende de que todo salga bien.",
+ "personas": [
+  {
+   "id": "pablo",
+   "n": "San Pablo",
+   "nota": "Escribe preso, sin saber si saldrá con vida."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "filipos",
+   "n": "Filipos",
+   "nota": "Ciudad de Macedonia (hoy Grecia), primera comunidad que Pablo fundó en Europa."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Alégrense en el Señor",
+    "nota": "No es estar siempre contentos, sino una alegría que se apoya en Alguien."
+   },
+   {
+    "p": "El Señor está cerca",
+    "nota": "Cerca en el tiempo y cerca en el corazón."
+   },
+   {
+    "p": "Con acción de gracias",
+    "nota": "Pedir y agradecer van juntos: ayuda a ver lo que ya hemos recibido."
+   },
+   {
+    "p": "Custodiará sus corazones",
+    "nota": "Una palabra militar: la paz de Dios hace guardia como un centinela."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "4-5",
+    "t": "Alégrense: el Señor está cerca."
+   },
+   {
+    "vv": "6",
+    "t": "No se angustien: oren con acción de gracias."
+   },
+   {
+    "vv": "7",
+    "t": "La paz de Dios cuidará sus corazones."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que la oración de petición expresa la confianza de hijos y que en toda necesidad podemos presentarnos ante Dios. La paz es un fruto del Espíritu Santo, no solo un estado de ánimo.",
+  "ccc": [
+   {
+    "n": "2633",
+    "t": "Toda necesidad puede convertirse en objeto de oración."
+   },
+   {
+    "n": "1832",
+    "t": "La paz es fruto del Espíritu Santo."
+   }
+  ]
+ },
+ "espiritual": "La tradición ve en este texto un camino sencillo: llevar la angustia a la oración, agradecer, y dejar que Dios cuide el corazón. No es una técnica: es una relación.",
+ "orar": {
+  "leer": "Lean el pasaje dos veces. La segunda, en voz alta.",
+  "meditar": "¿Qué me angustia? ¿Lo he hablado alguna vez con Dios, tal cual es?",
+  "orar": "Señor, te cuento lo que me angustia… y te doy gracias por… Cuida mi corazón con tu paz.",
+  "contemplar": "Respiren lento. Al inspirar digan «El Señor», al soltar el aire, «está cerca».",
+  "actuar": "Escriban en una lista tres preocupaciones y, al lado de cada una, algo por lo que dar gracias."
+ },
+ "pregunta": "¿Cómo podemos acompañarnos cuando alguien del grupo pasa por un momento de angustia?",
+ "enlace": "",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 2633, 1832",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

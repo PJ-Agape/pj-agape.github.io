@@ -1,0 +1,112 @@
+{
+ "id": "mt-18-21-35",
+ "ref": "Mt 18,21-35",
+ "libro": "mt",
+ "cap": 18,
+ "vv": [
+  [
+   21,
+   35
+  ]
+ ],
+ "titulo": "Setenta veces siete",
+ "frase": {
+  "txt": "No te digo hasta siete veces, sino hasta setenta veces siete.",
+  "ref": "Mt 18,22",
+  "aprox": true
+ },
+ "liturgia": [
+  "Domingo XXIV del tiempo ordinario, ciclo A",
+  "Martes de la 3.ª semana de Cuaresma"
+ ],
+ "temas": [
+  "perdonar",
+  "rencor",
+  "misericordia",
+  "deuda",
+  "relaciones"
+ ],
+ "resena": "Pedro pregunta cuántas veces hay que perdonar, y propone siete, que ya era mucho. Jesús responde: setenta veces siete, es decir, siempre. Lo explica con la parábola de un servidor al que le perdonan una deuda enorme y que después no quiere perdonar una pequeña.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Responde con una parábola."
+  },
+  {
+   "id": "pedro",
+   "n": "Pedro",
+   "nota": "Hace la pregunta que todos se hacen."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Setenta veces siete",
+    "nota": "No es una cuenta: es una forma de decir «siempre», sin límite."
+   },
+   {
+    "p": "Diez mil talentos",
+    "nota": "Una cantidad imposible de pagar: así es lo que Dios nos perdona."
+   },
+   {
+    "p": "Cien denarios",
+    "nota": "Unos cien días de trabajo: una deuda real, pero pequeña en comparación."
+   },
+   {
+    "p": "De corazón",
+    "nota": "El perdón no es solo de palabras: nace de dentro, aunque tome tiempo."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "21-22",
+    "t": "La pregunta de Pedro y la respuesta de Jesús."
+   },
+   {
+    "vv": "23-27",
+    "t": "El rey perdona una deuda enorme."
+   },
+   {
+    "vv": "28-34",
+    "t": "El servidor no perdona una deuda pequeña."
+   },
+   {
+    "vv": "35",
+    "t": "Perdonar de corazón."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que no podemos recibir el perdón de Dios si nos negamos a perdonar, y que el perdón no tiene límite. Perdonar no es olvidar ni justificar el mal, sino no dejar que el rencor gobierne el corazón.",
+  "ccc": [
+   {
+    "n": "2843",
+    "t": "Perdonar de corazón, como pide Jesús."
+   },
+   {
+    "n": "2845",
+    "t": "No hay límite ni medida para el perdón."
+   }
+  ]
+ },
+ "espiritual": "Los santos enseñan que el perdón es un camino, no siempre un momento. Se puede empezar pidiendo a Dios las ganas de perdonar.",
+ "orar": {
+  "leer": "Lean la parábola y fíjense en la diferencia entre las dos deudas.",
+  "meditar": "¿A quién me cuesta perdonar? ¿Qué me ha perdonado Dios a mí?",
+  "orar": "Señor, no tengo fuerzas para perdonar a… Dame tu corazón. Empieza tú en mí.",
+  "contemplar": "Piensen en esa persona y pidan a Dios que la bendiga, aunque cueste.",
+  "actuar": "Den un paso pequeño hacia el perdón: dejar de hablar mal, rezar por esa persona o escribirle."
+ },
+ "pregunta": "¿Qué diferencia hay entre perdonar, olvidar y aguantar cualquier cosa?",
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PUS.HTM",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 2843, 2845",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}
