@@ -1,0 +1,125 @@
+{
+ "id": "lc-5-17-26",
+ "ref": "Lc 5,17-26",
+ "libro": "lc",
+ "cap": 5,
+ "vv": [
+  [
+   17,
+   26
+  ]
+ ],
+ "titulo": "Levántate y camina",
+ "frase": {
+  "txt": "Levántate, toma tu camilla y vuelve a tu casa.",
+  "ref": "Lc 5,24"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PVN.HTM",
+ "liturgia": [
+  "Lunes de la 2.ª semana de Adviento"
+ ],
+ "temas": [
+  "perdón",
+  "amistad",
+  "curación",
+  "fe",
+  "reconciliación",
+  "comunidad"
+ ],
+ "resena": "Jesús enseña en una casa llena de gente. Unos hombres traen a un paralítico en una camilla y, como no pueden entrar, lo bajan por el techo. Al ver la fe de ellos, Jesús le dice al enfermo: «Tus pecados te son perdonados». Algunos se escandalizan, y Jesús muestra su autoridad curándolo también del cuerpo.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Perdona y sana: muestra que tiene la autoridad de Dios."
+  },
+  {
+   "id": "paralitico",
+   "n": "El paralítico",
+   "nota": "No puede moverse ni llegar solo. Recibe más de lo que vino a pedir."
+  },
+  {
+   "id": "amigos-paralitico",
+   "n": "Los que llevan la camilla",
+   "nota": "Su fe y su ingenio abren el camino hasta Jesús."
+  },
+  {
+   "id": "fariseos",
+   "n": "Los fariseos y doctores de la Ley",
+   "nota": "Se preguntan quién puede perdonar los pecados sino solo Dios."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Al ver la fe de ellos",
+    "nota": "Jesús mira la fe de los amigos: la fe de unos sostiene a otros."
+   },
+   {
+    "p": "Tus pecados te son perdonados",
+    "nota": "Jesús va a la raíz: la curación más profunda es la reconciliación con Dios."
+   },
+   {
+    "p": "Blasfemia",
+    "nota": "Solo Dios perdona pecados: los escribas entienden bien lo que Jesús está diciendo de sí mismo."
+   },
+   {
+    "p": "Hijo del hombre",
+    "nota": "El título que Jesús usa para sí, tomado de Daniel 7: el que recibe de Dios todo poder."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "17-19",
+    "t": "La casa llena y los amigos que abren el techo."
+   },
+   {
+    "vv": "20-21",
+    "t": "El perdón y el escándalo."
+   },
+   {
+    "vv": "22-25",
+    "t": "La pregunta de Jesús y la curación."
+   },
+   {
+    "vv": "26",
+    "t": "El asombro y la alabanza de todos."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Jesús, al perdonar los pecados, se revela como Dios, y que dio a la Iglesia el poder de perdonar en su nombre. Cristo es médico de las almas y de los cuerpos, y continúa su obra de curación en los sacramentos de la Reconciliación y de la Unción de los enfermos.",
+  "ccc": [
+   {
+    "n": "589",
+    "t": "Jesús perdona los pecados: o es blasfemia o es Dios."
+   },
+   {
+    "n": "1421",
+    "t": "Cristo, médico de las almas y de los cuerpos, perdonó y curó al paralítico."
+   },
+   {
+    "n": "1441",
+    "t": "Solo Dios perdona los pecados; Jesús comunica ese poder a su Iglesia."
+   }
+  ]
+ },
+ "espiritual": "La tradición ve en los amigos que cargan la camilla la imagen de la comunidad que lleva a Jesús a quien no puede ir solo, y en la camilla, todo lo que nos paraliza. El perdón de Dios devuelve la capacidad de caminar.",
+ "orar": {
+  "leer": "Lean el pasaje poniéndose primero en el lugar del paralítico y después en el de sus amigos.",
+  "meditar": "¿Qué me paraliza hoy? ¿A quién estoy llevando, o podría llevar, hasta Jesús?",
+  "orar": "Jesús, perdóname y levántame. Gracias por los amigos que me acercan a ti.",
+  "contemplar": "Imaginen el techo abierto, la luz que entra y la mirada de Jesús hacia arriba.",
+  "actuar": "Busquen la Reconciliación antes de Navidad, o acompañen a alguien que necesite acercarse a Dios."
+ },
+ "pregunta": "¿Cómo podemos ser como esos amigos que abrieron el techo, para acercar a otros a Jesús?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 589, 1421, 1441",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

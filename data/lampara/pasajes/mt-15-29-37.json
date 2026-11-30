@@ -1,0 +1,122 @@
+{
+ "id": "mt-15-29-37",
+ "ref": "Mt 15,29-37",
+ "libro": "mt",
+ "cap": 15,
+ "vv": [
+  [
+   29,
+   37
+  ]
+ ],
+ "titulo": "Me da pena esta multitud",
+ "frase": {
+  "txt": "Me da pena esta multitud, porque hace tres días que están conmigo y no tienen qué comer.",
+  "ref": "Mt 15,32"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PUP.HTM",
+ "liturgia": [
+  "Miércoles de la 1.ª semana de Adviento"
+ ],
+ "temas": [
+  "compasión",
+  "eucaristía",
+  "curación",
+  "pan",
+  "multiplicación",
+  "compartir"
+ ],
+ "resena": "Jesús sube a una montaña junto al mar de Galilea y la gente le trae a sus enfermos: él los cura. Después de tres días, siente compasión de la multitud que tiene hambre. Con siete panes y unos pocos pescados, da gracias, los parte y los entrega a sus discípulos para que los repartan. Todos comen y sobra.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Ve la necesidad antes de que se la digan."
+  },
+  {
+   "id": "discipulos",
+   "n": "Los discípulos",
+   "nota": "Ven la falta («¿de dónde sacaríamos pan?»), pero ponen lo poco que tienen."
+  },
+  {
+   "id": "multitud",
+   "n": "La multitud",
+   "nota": "Gente sencilla, con enfermos y con hambre, que se queda tres días junto a Jesús."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "mar-galilea",
+   "n": "Mar de Galilea",
+   "nota": "Jesús sube a una montaña cerca del lago."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Me da pena (splanjnízomai)",
+    "nota": "Literalmente «se me conmueven las entrañas»: la compasión de Dios, que se siente en el cuerpo."
+   },
+   {
+    "p": "La montaña",
+    "nota": "En Mateo es lugar de revelación, como el Sinaí. Allí Jesús enseña, cura y alimenta."
+   },
+   {
+    "p": "Dio gracias, los partió y los dio",
+    "nota": "Son los mismos gestos de la Última Cena. Mateo quiere que pensemos en la Eucaristía."
+   },
+   {
+    "p": "Siete canastas",
+    "nota": "El siete expresa plenitud: Dios da en abundancia."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "29-31",
+    "t": "Jesús cura a muchos enfermos y la gente alaba a Dios."
+   },
+   {
+    "vv": "32-34",
+    "t": "La compasión de Jesús y la pregunta por el pan."
+   },
+   {
+    "vv": "35-37",
+    "t": "Jesús parte el pan; todos comen y sobra."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que los milagros de Jesús son signos de que el Reino de Dios ya está presente. La multiplicación de los panes, con los gestos de bendecir, partir y distribuir, prefigura la sobreabundancia del único pan de la Eucaristía.",
+  "ccc": [
+   {
+    "n": "548",
+    "t": "Los signos de Jesús muestran que Él es el enviado del Padre."
+   },
+   {
+    "n": "549",
+    "t": "Jesús libera de males como el hambre, la enfermedad y la muerte."
+   },
+   {
+    "n": "1335",
+    "t": "La multiplicación de los panes prefigura la Eucaristía."
+   }
+  ]
+ },
+ "espiritual": "La tradición lee este pasaje junto a la profecía de Isaías sobre el banquete que Dios preparará para todos los pueblos (Is 25,6). Lo poco que se entrega en manos de Jesús alcanza para muchos.",
+ "orar": {
+  "leer": "Lean el pasaje y subrayen mentalmente cada gesto de Jesús.",
+  "meditar": "¿Cuáles son mis «siete panes»: lo poco que tengo y que podría poner en manos de Jesús?",
+  "orar": "Señor, ten compasión de nosotros y de los que tienen hambre. Toma lo poco que tengo y multiplícalo.",
+  "contemplar": "Imaginen a Jesús partiendo el pan y pasándoselo a ustedes para que lo repartan.",
+  "actuar": "Compartan esta semana algo concreto con alguien que lo necesite: comida, tiempo o compañía."
+ },
+ "pregunta": "¿Qué «hambres» vemos en nuestra comunidad y qué podríamos poner en común para responder a ellas?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 548-549, 1335",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

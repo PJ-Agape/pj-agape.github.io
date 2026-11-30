@@ -1,0 +1,106 @@
+{
+ "id": "mt-7-21-24-27",
+ "ref": "Mt 7,21.24-27",
+ "libro": "mt",
+ "cap": 7,
+ "vv": [
+  [
+   21,
+   21
+  ],
+  [
+   24,
+   27
+  ]
+ ],
+ "titulo": "La casa sobre roca",
+ "frase": {
+  "txt": "Todo el que escucha mis palabras y las pone en práctica puede compararse a un hombre sensato que edificó su casa sobre roca.",
+  "ref": "Mt 7,24"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PUH.HTM",
+ "liturgia": [
+  "Jueves de la 1.ª semana de Adviento"
+ ],
+ "temas": [
+  "coherencia",
+  "obediencia",
+  "fe y obras",
+  "roca",
+  "voluntad de dios",
+  "fundamento"
+ ],
+ "resena": "Es el final del Sermón de la montaña. Jesús advierte que no basta con decir «Señor, Señor»: hay que hacer la voluntad del Padre. Lo explica con una imagen sencilla: dos casas, una sobre roca y otra sobre arena. Mientras hay buen tiempo parecen iguales; la diferencia se nota cuando llega la tormenta.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Termina su gran enseñanza invitando a pasar de escuchar a vivir."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "«Señor, Señor»",
+    "nota": "Una fe que se queda en las palabras o en lo exterior."
+   },
+   {
+    "p": "Sensato",
+    "nota": "El que piensa a largo plazo y construye sobre lo que no se mueve."
+   },
+   {
+    "p": "Roca",
+    "nota": "En los Salmos, Dios es la «roca» de Israel. Aquí, la roca es la Palabra de Jesús vivida."
+   },
+   {
+    "p": "Lluvia, torrentes y viento",
+    "nota": "Las pruebas de la vida y el juicio de Dios: lo que revela qué hay en los cimientos."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "21",
+    "t": "No basta decir: hay que hacer la voluntad del Padre."
+   },
+   {
+    "vv": "24-25",
+    "t": "La casa sobre roca resiste."
+   },
+   {
+    "vv": "26-27",
+    "t": "La casa sobre arena se derrumba."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que la Ley del Evangelio pide una decisión de fondo entre dos caminos, y que la fe verdadera se expresa en el cumplimiento de la voluntad de Dios. Al rezar «hágase tu voluntad» pedimos la gracia de unir nuestra vida a la de Cristo.",
+  "ccc": [
+   {
+    "n": "1970",
+    "t": "La Ley evangélica pide elegir entre dos caminos y poner en práctica las palabras del Señor."
+   },
+   {
+    "n": "2826",
+    "t": "«No todo el que me dice Señor, Señor…»: hacer la voluntad del Padre."
+   }
+  ]
+ },
+ "espiritual": "Los Padres de la Iglesia vieron en la roca a Cristo mismo. Adviento es buen tiempo para revisar los cimientos: no se trata de hacer más cosas, sino de apoyar la vida en Él.",
+ "orar": {
+  "leer": "Lean el pasaje e imaginen las dos casas, una al lado de la otra, antes de la tormenta.",
+  "meditar": "¿Sobre qué estoy construyendo mi vida: la opinión de los demás, el éxito, Jesús? ¿Qué tormentas me han mostrado mis cimientos?",
+  "orar": "Jesús, quiero construir sobre ti. Ayúdame a vivir lo que escucho y no quedarme solo en palabras.",
+  "contemplar": "Repitan en silencio: «Tú eres mi roca».",
+  "actuar": "Elijan una frase del Evangelio que ya saben y pónganla en práctica hoy de forma concreta."
+ },
+ "pregunta": "¿Qué cosas de nuestra fe se quedan solo en palabras, y cómo podríamos llevarlas a la práctica como grupo?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 1970, 2826",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

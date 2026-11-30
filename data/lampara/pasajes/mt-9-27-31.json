@@ -1,0 +1,120 @@
+{
+ "id": "mt-9-27-31",
+ "ref": "Mt 9,27-31",
+ "libro": "mt",
+ "cap": 9,
+ "vv": [
+  [
+   27,
+   31
+  ]
+ ],
+ "titulo": "Que suceda como han creído",
+ "frase": {
+  "txt": "Que suceda como ustedes han creído.",
+  "ref": "Mt 9,29"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PUJ.HTM",
+ "liturgia": [
+  "Viernes de la 1.ª semana de Adviento"
+ ],
+ "temas": [
+  "fe",
+  "curación",
+  "ceguera",
+  "súplica",
+  "hijo de david",
+  "confianza"
+ ],
+ "resena": "Dos ciegos siguen a Jesús gritando: «Ten piedad de nosotros, Hijo de David». Cuando llegan a la casa, Jesús les pregunta si creen que Él puede hacerlo. Ellos responden: «Sí, Señor». Jesús les toca los ojos y recuperan la vista.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Antes de curar, pregunta por la fe."
+  },
+  {
+   "id": "dos-ciegos",
+   "n": "Los dos ciegos",
+   "nota": "No ven, pero reconocen en Jesús al Mesías, el «Hijo de David»."
+  },
+  {
+   "id": "david",
+   "n": "David",
+   "nota": "El título «Hijo de David» indica que Jesús es el Mesías prometido a su descendencia."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Hijo de David",
+    "nota": "Título del Mesías. Los ciegos «ven» lo que muchos que ven no reconocen."
+   },
+   {
+    "p": "Ten piedad",
+    "nota": "La súplica más antigua de la oración cristiana: «Kyrie eleison»."
+   },
+   {
+    "p": "¿Creen que puedo hacerlo?",
+    "nota": "Jesús no hace magia: busca un encuentro de fe."
+   },
+   {
+    "p": "Les tocó los ojos",
+    "nota": "La salvación llega a través del contacto con la humanidad de Jesús."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "27-28a",
+    "t": "El grito de los ciegos."
+   },
+   {
+    "vv": "28b-29",
+    "t": "El diálogo de fe y la curación."
+   },
+   {
+    "vv": "30-31",
+    "t": "La orden de silencio y la noticia que se difunde."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Jesús pide la fe para obrar sus signos, y que en sus curaciones ya se ve el Reino. Cristo sigue «tocándonos» para sanarnos en los sacramentos. La oración de los ciegos es modelo de la oración humilde y confiada.",
+  "ccc": [
+   {
+    "n": "439",
+    "t": "Muchos judíos reconocieron en Jesús al «Hijo de David» prometido."
+   },
+   {
+    "n": "548",
+    "t": "Jesús pide creer en Él para realizar sus signos."
+   },
+   {
+    "n": "1504",
+    "t": "Cristo toca a los enfermos para sanarlos; hoy lo hace en los sacramentos."
+   },
+   {
+    "n": "2616",
+    "t": "La oración de fe que Jesús escucha en los que piden curación."
+   }
+  ]
+ },
+ "espiritual": "La tradición ve en la ceguera el estado de quien no reconoce a Dios en su vida. Adviento es tiempo de pedir ojos nuevos para ver al Señor que viene.",
+ "orar": {
+  "leer": "Lean el diálogo y escuchen la pregunta de Jesús como dirigida a ustedes.",
+  "meditar": "¿En qué estoy «ciego»? ¿Creo de verdad que Jesús puede hacer algo nuevo en mí?",
+  "orar": "Jesús, Hijo de David, ten piedad de mí. Sí, Señor, creo que puedes.",
+  "contemplar": "Repitan lentamente, al ritmo de la respiración: «Jesús, ten piedad de mí».",
+  "actuar": "Presenten hoy a Jesús, con fe, a alguien que está pasando por un momento difícil."
+ },
+ "pregunta": "¿Qué cosas nos impiden ver a Dios en nuestra vida diaria, y qué nos ha ayudado a «abrir los ojos»?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 439, 548, 1504, 2616",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

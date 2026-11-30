@@ -585,7 +585,7 @@ function paintGospel() {
   const ln = document.getElementById("capEvLink"); if (ln) ln.href = evUrl();
   const g = pick();
   // Lámpara: si el Evangelio de hoy tiene ficha, un enlace para estudiarlo
-  if (g && g.cita && document.getElementById("capLampara")) import("./lampara.js").then((m) => m.capillaLink(g.cita))
+  if (g && g.cita && document.getElementById("capLampara")) import("./lampara.js").then((m) => m.capillaStudy(g))
     .then((h) => { const b = document.getElementById("capLampara"); if (b) b.innerHTML = h || ""; }).catch(() => {});
 }
 

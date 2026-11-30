@@ -15,7 +15,7 @@ const APP = "https://pj-agape.github.io/";
 const BIBLIA = { n: "El Libro del Pueblo de Dios", url: "https://www.vatican.va/archive/ESL0506/_INDEX.HTM" };
 // Capítulo 1 de cada libro en la Biblia de vatican.va (IntraText numera los capítulos seguidos, en base 36).
 // Solo los comprobados; para los demás, el enlace lleva al índice de la Biblia.
-const CAP1 = { mc: "V3", lc: "VJ", jn: "W7" };
+const CAP1 = { mt: "UB", mc: "V3", lc: "VJ", jn: "W7" };
 const capUrl = (libro, cap) => {
   const c = CAP1[libro]; if (!c || !cap) return BIBLIA.url;
   return `https://www.vatican.va/archive/ESL0506/__P${(parseInt(c, 36) + cap - 1).toString(36).toUpperCase()}.HTM`;
@@ -211,38 +211,97 @@ function resultados(q) {
   return h || vacio("No encontramos nada con esa búsqueda", "Prueba con una cita (por ejemplo, Lc 1,38), un tema como «conversión» o un nombre como «María».");
 }
 
+// Ficha (visible) que corresponde a una cita litúrgica, o null.
+function fichaDe(cita) {
+  const c = rangos(cita); if (!c || !indice) return null;
+  const p = indice.pasajes.find((x) => x.libro === c.libro && x.cap === c.cap && x.vv[0][0] === c.vv[0][0]);
+  return p && visible("pasaje", p) ? p : null;
+}
+// Lectio divina para cualquier Evangelio sin ficha completa: se guía con la frase del día.
+function lectioDelDia(dia) {
+  const f = dia.frase ? `«${dia.frase}»` : "la frase que más les llame la atención";
+  return {
+    leer: `Lean el Evangelio completo, despacio. Después vuelvan a esta frase: ${f}. Léanla dos o tres veces.`,
+    meditar: "¿Qué palabra o gesto de Jesús me llama la atención hoy? ¿Qué tiene que ver con lo que estoy viviendo?",
+    orar: "Díganle a Jesús, con sus propias palabras, lo que despertó en ustedes este Evangelio: gracias, perdón o una petición.",
+    contemplar: "Quédense un minuto en silencio, repitiendo la frase al ritmo de la respiración.",
+    actuar: "Elijan un gesto pequeño y concreto para hoy que nazca de esta Palabra.",
+  };
+}
+const PASOS = [["leer", "Leer", "¿Qué dice el texto?"], ["meditar", "Meditar", "¿Qué me dice a mí?"], ["orar", "Orar", "¿Qué le digo a Dios?"], ["contemplar", "Contemplar", "Quedarse con Él"], ["actuar", "Actuar", "¿Qué voy a hacer?"]];
+const lectioHTML = (o) => `<ol class="lam-lectio">${PASOS.filter(([k]) => o[k]).map(([k, t, s]) => `<li><b>${t}</b> <span class="xs muted">${s}</span><p>${esc(o[k])}</p></li>`).join("")}</ol>`;
+
+// Estudio del día (#/lampara/hoy): la ficha completa si existe; si no, un estudio armado con piezas ya publicadas.
+export function viewHoy() {
+  ctx.onAfterRender(async () => {
+    const el = document.getElementById("lamOne"); if (!el) return;
+    const { cita, dia, p } = await fichaDeHoy();
+    if (!el.isConnected) return;
+    if (!cita) { el.innerHTML = noDisponible("No encontramos el Evangelio de hoy. Revisa tu conexión."); return; }
+    if (p) { const f = await pasaje(p.id); if (f && el.isConnected) { el.innerHTML = fichaPasaje(f); return; } }
+    el.innerHTML = estudioDelDia(dia);
+  });
+  return `${volver}<div id="lamOne" class="lam-one"><p class="muted small">Cargando…</p></div>`;
+}
+function estudioDelDia(dia) {
+  const c = parseCita(dia.cita), l = c && libroDe(c.libro);
+  return `<article class="lam-ficha">
+    <header class="lam-f-head"><span class="eyebrow">Lámpara · estudio del día</span>
+      <h1><span class="lam-ref">${esc(dia.cita)}</span> ${esc(dia.titulo || "El Evangelio de hoy")}</h1></header>
+    ${dia.frase ? `<blockquote class="lam-frase"><p>«${esc(dia.frase)}»</p><cite>${esc(dia.cita)} · ${esc(BIBLIA.n)}</cite></blockquote>` : ""}
+    <div class="row-wrap lam-acc no-print">
+      <a class="btn btn-soft btn-sm" href="${esc(c ? capUrl(c.libro, c.cap) : BIBLIA.url)}" target="_blank" rel="noopener">${icon("book")} Leer el Evangelio completo</a>
+      <button class="btn btn-ghost btn-sm" data-action="lamPdf">${icon("dl")} PDF</button>
+    </div>
+    <p class="xs muted lam-biblia">Este pasaje todavía no tiene ficha completa. Aquí tienen lo esencial para rezarlo hoy.</p>
+    ${l ? sec("texto", `El libro: ${esc(l.n)}`, `<p>${esc(l.resumen)}</p><dl class="lam-datos"><div class="lam-dato"><dt>Autor</dt><dd>${esc(l.autor)}</dd></div><div class="lam-dato"><dt>Para quiénes escribió</dt><dd>${esc(l.dest)}</dd></div><div class="lam-dato"><dt>Contexto</dt><dd>${esc(l.contexto)}</dd></div></dl>
+      <p class="no-print"><a href="#/lampara/libro/${esc(l.id)}">Ver la ficha del libro ${icon("arrowR")}</a></p>`) : ""}
+    ${sec("invita", "Para orar", `<p class="xs muted">Con los pasos de la lectio divina.</p>${lectioHTML(lectioDelDia(dia))}`)}
+    ${sec("invita", "Para compartir en grupo", `<p class="lam-preg">¿Qué nos dice hoy este Evangelio como grupo, y qué podríamos hacer juntos con él?</p>`)}
+  </article>`;
+}
+
 // La Palabra de hoy: si el Evangelio del día tiene ficha, arriba y con enlace a la Capilla.
 async function fichaDeHoy() {
   const g = await fetchJSON("data/evangelio.json", 60 * 1000).catch(() => null);
   const d = new Date(), k = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-  const cita = g && g.days && g.days[k] && g.days[k].cita;
-  if (!cita || !(await cargar())) return { cita: cita || "" };
-  const c = rangos(cita); if (!c) return { cita };
-  const p = indice.pasajes.find((x) => x.libro === c.libro && x.cap === c.cap && x.vv[0][0] === c.vv[0][0]);
-  return { cita, p: p && visible("pasaje", p) ? p : null };
+  const dia = (g && g.days && g.days[k]) || null, cita = dia && dia.cita;
+  if (!cita || !(await cargar())) return { cita: cita || "", dia };
+  return { cita, dia, p: fichaDe(cita) };
 }
 async function pintarHoy() {
   const box = document.getElementById("lamHoy"); if (!box) return;
-  const { cita, p } = await fichaDeHoy();
+  const { cita, dia, p } = await fichaDeHoy();
   if (!box.isConnected || !cita) return;
   box.innerHTML = p ? `<section class="lam-hoy"><span class="lam-hand">la Palabra de hoy</span>
       <a class="lam-hoy-ficha" href="#/lampara/${esc(p.id)}"><span class="lam-card-ref">${esc(p.ref)} ${borradorChip("pasaje", p)}</span><strong>${esc(p.titulo)}</strong>
       ${p.frase ? `<span class="lam-card-f">«${esc(p.frase.txt)}»</span>` : ""}</a>
       <div class="row-wrap" style="gap:8px"><a class="btn btn-primary btn-sm" href="#/lampara/${esc(p.id)}">Estudiar este Evangelio</a><a class="btn btn-ghost btn-sm" href="#/oracion">${icon("flame")} Ir a la Capilla</a></div></section>`
-    : `<p class="lam-hoy-sin small muted">El Evangelio de hoy es ${esc(cita)}. Todavía no tiene ficha · <a href="#/oracion">Ir a la Capilla</a></p>`;
+    : `<section class="lam-hoy"><span class="lam-hand">la Palabra de hoy</span>
+      <a class="lam-hoy-ficha" href="#/lampara/hoy"><span class="lam-card-ref">${esc(cita)}</span><strong>${esc((dia && dia.titulo) || "El Evangelio de hoy")}</strong>
+      ${dia && dia.frase ? `<span class="lam-card-f">«${esc(dia.frase)}»</span>` : ""}</a>
+      <div class="row-wrap" style="gap:8px"><a class="btn btn-primary btn-sm" href="#/lampara/hoy">Estudiar este Evangelio</a><a class="btn btn-ghost btn-sm" href="#/oracion">${icon("flame")} Ir a la Capilla</a></div></section>`;
 }
 // Para la Capilla: ¿se muestra Lámpara? Sí, si hay alguna ficha revisada o si es el administrador.
 export async function mostrar() {
   if (!(await cargar())) return false;
   return admin() || indice.pasajes.some((p) => revisada("pasaje", p)) || libros.libros.some((l) => revisada("libro", l));
 }
-// Para la Capilla: enlace bajo el Evangelio del día cuando ese pasaje tiene ficha revisada.
-export async function capillaLink(cita) {
-  if (!cita || !(await cargar())) return "";
-  const c = rangos(cita); if (!c) return "";
-  const p = indice.pasajes.find((x) => x.libro === c.libro && x.cap === c.cap && x.vv[0][0] === c.vv[0][0]);
-  if (!p || !visible("pasaje", p)) return "";
-  return `<a class="cap-hoy-link lam-cap" href="#/lampara/${esc(p.id)}">${LAMP} Estudiar este Evangelio en Lámpara${revisada("pasaje", p) ? "" : " (borrador)"} ${icon("arrowR")}</a>`;
+// Para la Capilla: estudiar el Evangelio del día ahí mismo (lectio divina y lo esencial), con enlace a la ficha.
+export async function capillaStudy(dia) {
+  if (!dia || !dia.cita || !(await cargar())) return "";
+  const p = fichaDe(dia.cita), f = p ? await pasaje(p.id) : null;
+  const c = parseCita(dia.cita), l = c && libroDe(c.libro);
+  const cuerpo = f
+    ? `<p class="lam-cs-t"><b>${esc(f.titulo)}</b></p><p>${esc(f.resena)}</p>
+       ${((f.exegesis && f.exegesis.palabras) || []).slice(0, 2).map((x) => `<p class="small"><b>${esc(x.p)}.</b> ${esc(x.nota)}</p>`).join("")}
+       <h3>Para orar</h3>${lectioHTML(f.orar || lectioDelDia(dia))}
+       ${f.pregunta ? `<p class="lam-preg small">${esc(f.pregunta)}</p>` : ""}
+       <a class="btn btn-soft btn-sm" href="#/lampara/${esc(f.id)}">${LAMP} Ver la ficha completa</a>`
+    : `${l ? `<p class="small"><b>${esc(l.n)}.</b> ${esc(l.resumen)}</p>` : ""}
+       <h3>Para orar</h3>${lectioHTML(lectioDelDia(dia))}
+       <a class="btn btn-soft btn-sm" href="#/lampara/hoy">${LAMP} Abrir el estudio del día</a>`;
+  return `<details class="lam-capst"><summary>${LAMP} <span>Estudiar este Evangelio</span> <span class="xs muted">${f ? "con Lámpara" : "lectio divina"}</span></summary><div class="lam-capst-b">${cuerpo}</div></details>`;
 }
 export const LAMP = `<svg class="lam-ico" viewBox="0 0 24 24" width="1.15em" height="1.15em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14.5c0-1.6 4-2.5 9-2.5s9 .9 9 2.5-3.2 4.5-9 4.5-9-2.9-9-4.5z"/><path d="M21 14.5 23 13"/><path d="M12 12V9.5"/><path d="M12 3.5c1.3 1.5 2 2.7 2 3.7a2 2 0 0 1-4 0c0-1 .7-2.2 2-3.7z"/></svg>`;
 
@@ -271,6 +330,7 @@ const noDisponible = (t) => `<div class="note">${t}</div><p><a class="btn btn-gh
 const volver = `<nav class="ent-backs no-print is-top" aria-label="Volver"><a class="ent-back" href="#/lampara">${icon("left")} Lámpara</a><a class="ent-back is-sec" href="#/oracion">${icon("flame")} Capilla</a></nav>`;
 
 export function viewPasaje(id) {
+  if (id === "hoy") return viewHoy();
   ctx.onAfterRender(async () => {
     const el = document.getElementById("lamOne"); if (!el) return;
     await cargar();

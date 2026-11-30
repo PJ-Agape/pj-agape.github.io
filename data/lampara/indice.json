@@ -1,7 +1,228 @@
 {
  "version": 1,
- "generado": "2026-11-29",
+ "generado": "2026-11-30",
  "pasajes": [
+  {
+   "id": "mt-4-18-22",
+   "ref": "Mt 4,18-22",
+   "libro": "mt",
+   "cap": 4,
+   "vv": [
+    [
+     18,
+     22
+    ]
+   ],
+   "titulo": "Pescadores de hombres",
+   "frase": {
+    "txt": "Síganme, y yo los haré pescadores de hombres.",
+    "ref": "Mt 4,19"
+   },
+   "temas": [
+    "vocación",
+    "seguimiento",
+    "discipulado",
+    "llamado",
+    "apóstoles",
+    "misión"
+   ],
+   "liturgia": [
+    "San Andrés, apóstol (30 de noviembre)",
+    "Domingo III del tiempo ordinario, ciclo A (forma larga)"
+   ],
+   "personas": [
+    "jesus",
+    "pedro",
+    "andres",
+    "santiago-zebedeo",
+    "juan-apostol",
+    "zebedeo"
+   ],
+   "lugares": [
+    "mar-galilea"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "mt-7-21-24-27",
+   "ref": "Mt 7,21.24-27",
+   "libro": "mt",
+   "cap": 7,
+   "vv": [
+    [
+     21,
+     21
+    ],
+    [
+     24,
+     27
+    ]
+   ],
+   "titulo": "La casa sobre roca",
+   "frase": {
+    "txt": "Todo el que escucha mis palabras y las pone en práctica puede compararse a un hombre sensato que edificó su casa sobre roca.",
+    "ref": "Mt 7,24"
+   },
+   "temas": [
+    "coherencia",
+    "obediencia",
+    "fe y obras",
+    "roca",
+    "voluntad de dios",
+    "fundamento"
+   ],
+   "liturgia": [
+    "Jueves de la 1.ª semana de Adviento"
+   ],
+   "personas": [
+    "jesus"
+   ],
+   "lugares": [],
+   "estado": "revisado"
+  },
+  {
+   "id": "mt-9-27-31",
+   "ref": "Mt 9,27-31",
+   "libro": "mt",
+   "cap": 9,
+   "vv": [
+    [
+     27,
+     31
+    ]
+   ],
+   "titulo": "Que suceda como han creído",
+   "frase": {
+    "txt": "Que suceda como ustedes han creído.",
+    "ref": "Mt 9,29"
+   },
+   "temas": [
+    "fe",
+    "curación",
+    "ceguera",
+    "súplica",
+    "hijo de david",
+    "confianza"
+   ],
+   "liturgia": [
+    "Viernes de la 1.ª semana de Adviento"
+   ],
+   "personas": [
+    "jesus",
+    "dos-ciegos",
+    "david"
+   ],
+   "lugares": [],
+   "estado": "revisado"
+  },
+  {
+   "id": "mt-9-35-38",
+   "ref": "Mt 9,35-38; 10,1.6-8",
+   "libro": "mt",
+   "cap": 9,
+   "vv": [
+    [
+     35,
+     38
+    ]
+   ],
+   "titulo": "Gratis recibieron, gratis den",
+   "frase": {
+    "txt": "Por el camino, proclamen que el Reino de los Cielos está cerca.",
+    "ref": "Mt 10,7"
+   },
+   "temas": [
+    "misión",
+    "vocación",
+    "compasión",
+    "apóstoles",
+    "gratuidad",
+    "reino de dios"
+   ],
+   "liturgia": [
+    "Sábado de la 1.ª semana de Adviento"
+   ],
+   "personas": [
+    "jesus",
+    "doce",
+    "multitud"
+   ],
+   "lugares": [
+    "galilea"
+   ],
+   "estado": "revisado"
+  },
+  {
+   "id": "mt-11-28-30",
+   "ref": "Mt 11,28-30",
+   "libro": "mt",
+   "cap": 11,
+   "vv": [
+    [
+     28,
+     30
+    ]
+   ],
+   "titulo": "Vengan a mí",
+   "frase": {
+    "txt": "Vengan a mí todos los que están afligidos y agobiados, y yo los aliviaré.",
+    "ref": "Mt 11,28"
+   },
+   "temas": [
+    "descanso",
+    "cansancio",
+    "humildad",
+    "mansedumbre",
+    "consuelo",
+    "corazón de jesús"
+   ],
+   "liturgia": [
+    "Miércoles de la 2.ª semana de Adviento",
+    "Sagrado Corazón de Jesús, ciclo A"
+   ],
+   "personas": [
+    "jesus"
+   ],
+   "lugares": [],
+   "estado": "revisado"
+  },
+  {
+   "id": "mt-15-29-37",
+   "ref": "Mt 15,29-37",
+   "libro": "mt",
+   "cap": 15,
+   "vv": [
+    [
+     29,
+     37
+    ]
+   ],
+   "titulo": "Me da pena esta multitud",
+   "frase": {
+    "txt": "Me da pena esta multitud, porque hace tres días que están conmigo y no tienen qué comer.",
+    "ref": "Mt 15,32"
+   },
+   "temas": [
+    "compasión",
+    "eucaristía",
+    "curación",
+    "pan",
+    "multiplicación",
+    "compartir"
+   ],
+   "liturgia": [
+    "Miércoles de la 1.ª semana de Adviento"
+   ],
+   "personas": [
+    "jesus",
+    "discipulos",
+    "multitud"
+   ],
+   "lugares": [
+    "mar-galilea"
+   ],
+   "estado": "revisado"
+  },
   {
    "id": "mc-1-1-8",
    "ref": "Mc 1,1-8",
@@ -169,6 +390,76 @@
    "estado": "revisado"
   },
   {
+   "id": "lc-5-17-26",
+   "ref": "Lc 5,17-26",
+   "libro": "lc",
+   "cap": 5,
+   "vv": [
+    [
+     17,
+     26
+    ]
+   ],
+   "titulo": "Levántate y camina",
+   "frase": {
+    "txt": "Levántate, toma tu camilla y vuelve a tu casa.",
+    "ref": "Lc 5,24"
+   },
+   "temas": [
+    "perdón",
+    "amistad",
+    "curación",
+    "fe",
+    "reconciliación",
+    "comunidad"
+   ],
+   "liturgia": [
+    "Lunes de la 2.ª semana de Adviento"
+   ],
+   "personas": [
+    "jesus",
+    "paralitico",
+    "amigos-paralitico",
+    "fariseos"
+   ],
+   "lugares": [],
+   "estado": "revisado"
+  },
+  {
+   "id": "lc-10-21-24",
+   "ref": "Lc 10,21-24",
+   "libro": "lc",
+   "cap": 10,
+   "vv": [
+    [
+     21,
+     24
+    ]
+   ],
+   "titulo": "Revelado a los pequeños",
+   "frase": {
+    "txt": "¡Felices los ojos que ven lo que ustedes ven!",
+    "ref": "Lc 10,23"
+   },
+   "temas": [
+    "alegría",
+    "humildad",
+    "revelación",
+    "padre",
+    "espíritu santo",
+    "oración de jesús"
+   ],
+   "liturgia": [
+    "Martes de la 1.ª semana de Adviento"
+   ],
+   "personas": [
+    "jesus",
+    "discipulos"
+   ],
+   "lugares": [],
+   "estado": "revisado"
+  },
+  {
    "id": "jn-1-1-18",
    "ref": "Jn 1,1-18",
    "libro": "jn",
@@ -253,6 +544,14 @@
  ],
  "personas": [
   {
+   "id": "andres",
+   "n": "Andrés",
+   "nota": "Hermano de Pedro. Según el Evangelio de Juan, fue él quien llevó a Pedro hasta Jesús (Jn 1,40-42).",
+   "pasajes": [
+    "mt-4-18-22"
+   ]
+  },
+  {
    "id": "augusto",
    "n": "César Augusto",
    "nota": "Primer emperador romano (27 a. C. - 14 d. C.).",
@@ -265,7 +564,8 @@
    "n": "David",
    "nota": "Pastor de Belén que llegó a ser el gran rey de Israel. Dios le prometió un reino sin fin.",
    "pasajes": [
-    "lc-1-26-38"
+    "lc-1-26-38",
+    "mt-9-27-31"
    ]
   },
   {
@@ -282,6 +582,14 @@
    "nota": "Ángel enviado por Dios. Su nombre significa «fuerza de Dios».",
    "pasajes": [
     "lc-1-26-38"
+   ]
+  },
+  {
+   "id": "paralitico",
+   "n": "El paralítico",
+   "nota": "No puede moverse ni llegar solo. Recibe más de lo que vino a pedir.",
+   "pasajes": [
+    "lc-5-17-26"
    ]
   },
   {
@@ -316,9 +624,17 @@
    "pasajes": [
     "jn-1-1-18",
     "lc-1-26-38",
+    "lc-10-21-24",
     "lc-2-1-14",
+    "lc-5-17-26",
     "mc-1-1-8",
-    "mc-13-33-37"
+    "mc-13-33-37",
+    "mt-11-28-30",
+    "mt-15-29-37",
+    "mt-4-18-22",
+    "mt-7-21-24-27",
+    "mt-9-27-31",
+    "mt-9-35-38"
    ]
   },
   {
@@ -341,11 +657,46 @@
    ]
   },
   {
+   "id": "juan-apostol",
+   "n": "Juan, hijo de Zebedeo",
+   "nota": "Hermano de Santiago. La tradición lo identifica con el discípulo amado.",
+   "pasajes": [
+    "mt-4-18-22"
+   ]
+  },
+  {
+   "id": "multitud",
+   "n": "La multitud",
+   "nota": "Gente sencilla, con enfermos y con hambre, que se queda tres días junto a Jesús.",
+   "pasajes": [
+    "mt-15-29-37",
+    "mt-9-35-38"
+   ]
+  },
+  {
    "id": "discipulos",
    "n": "Los discípulos",
-   "nota": "Pedro, Santiago, Juan y Andrés le habían preguntado cuándo sucedería todo (13,3-4).",
+   "nota": "Acaban de volver de la misión de los setenta y dos (Lc 10,1-20).",
    "pasajes": [
-    "mc-13-33-37"
+    "lc-10-21-24",
+    "mc-13-33-37",
+    "mt-15-29-37"
+   ]
+  },
+  {
+   "id": "doce",
+   "n": "Los Doce apóstoles",
+   "nota": "Jesús les da su propio poder para sanar y los envía en misión.",
+   "pasajes": [
+    "mt-9-35-38"
+   ]
+  },
+  {
+   "id": "dos-ciegos",
+   "n": "Los dos ciegos",
+   "nota": "No ven, pero reconocen en Jesús al Mesías, el «Hijo de David».",
+   "pasajes": [
+    "mt-9-27-31"
    ]
   },
   {
@@ -353,7 +704,8 @@
    "n": "Los fariseos",
    "nota": "Grupo judío muy cuidadoso de la Ley; quieren saber con qué autoridad bautiza.",
    "pasajes": [
-    "jn-1-6-8-19-28"
+    "jn-1-6-8-19-28",
+    "lc-5-17-26"
    ]
   },
   {
@@ -362,6 +714,14 @@
    "nota": "Trabajadores pobres, que vivían al margen. Son los primeros testigos.",
    "pasajes": [
     "lc-2-1-14"
+   ]
+  },
+  {
+   "id": "amigos-paralitico",
+   "n": "Los que llevan la camilla",
+   "nota": "Su fe y su ingenio abren el camino hasta Jesús.",
+   "pasajes": [
+    "lc-5-17-26"
    ]
   },
   {
@@ -395,6 +755,30 @@
    "nota": "Responsables del culto del Templo, enviados para averiguar quién es Juan.",
    "pasajes": [
     "jn-1-6-8-19-28"
+   ]
+  },
+  {
+   "id": "santiago-zebedeo",
+   "n": "Santiago, hijo de Zebedeo",
+   "nota": "Uno de los tres más cercanos a Jesús; el primero de los apóstoles en dar la vida por Él.",
+   "pasajes": [
+    "mt-4-18-22"
+   ]
+  },
+  {
+   "id": "pedro",
+   "n": "Simón Pedro",
+   "nota": "Pescador de Cafarnaúm. Será la roca sobre la que Jesús edifica su Iglesia.",
+   "pasajes": [
+    "mt-4-18-22"
+   ]
+  },
+  {
+   "id": "zebedeo",
+   "n": "Zebedeo",
+   "nota": "Padre de Santiago y Juan, dueño de una barca de pesca.",
+   "pasajes": [
+    "mt-4-18-22"
    ]
   }
  ],
@@ -430,7 +814,8 @@
    "nota": "Región del norte de Israel, donde Jesús vivió y comenzó a predicar.",
    "pasajes": [
     "lc-1-26-38",
-    "lc-2-1-14"
+    "lc-2-1-14",
+    "mt-9-35-38"
    ]
   },
   {
@@ -449,6 +834,15 @@
    "pasajes": [
     "lc-2-1-14",
     "mc-1-1-8"
+   ]
+  },
+  {
+   "id": "mar-galilea",
+   "n": "Mar de Galilea",
+   "nota": "Jesús sube a una montaña cerca del lago.",
+   "pasajes": [
+    "mt-15-29-37",
+    "mt-4-18-22"
    ]
   },
   {

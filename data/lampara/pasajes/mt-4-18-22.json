@@ -1,0 +1,134 @@
+{
+ "id": "mt-4-18-22",
+ "ref": "Mt 4,18-22",
+ "libro": "mt",
+ "cap": 4,
+ "vv": [
+  [
+   18,
+   22
+  ]
+ ],
+ "titulo": "Pescadores de hombres",
+ "frase": {
+  "txt": "Síganme, y yo los haré pescadores de hombres.",
+  "ref": "Mt 4,19"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PUE.HTM",
+ "liturgia": [
+  "San Andrés, apóstol (30 de noviembre)",
+  "Domingo III del tiempo ordinario, ciclo A (forma larga)"
+ ],
+ "temas": [
+  "vocación",
+  "seguimiento",
+  "discipulado",
+  "llamado",
+  "apóstoles",
+  "misión"
+ ],
+ "resena": "Jesús camina junto al mar de Galilea y ve a dos parejas de hermanos trabajando: Simón y Andrés, Santiago y Juan. No los llama en el Templo ni después de un examen, sino en medio de su trabajo. Les dice «Síganme», y ellos lo dejan todo al instante para ir detrás de Él.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Toma la iniciativa: Él mira, llama y promete."
+  },
+  {
+   "id": "pedro",
+   "n": "Simón Pedro",
+   "nota": "Pescador de Cafarnaúm. Será la roca sobre la que Jesús edifica su Iglesia."
+  },
+  {
+   "id": "andres",
+   "n": "Andrés",
+   "nota": "Hermano de Pedro. Según el Evangelio de Juan, fue él quien llevó a Pedro hasta Jesús (Jn 1,40-42)."
+  },
+  {
+   "id": "santiago-zebedeo",
+   "n": "Santiago, hijo de Zebedeo",
+   "nota": "Uno de los tres más cercanos a Jesús; el primero de los apóstoles en dar la vida por Él."
+  },
+  {
+   "id": "juan-apostol",
+   "n": "Juan, hijo de Zebedeo",
+   "nota": "Hermano de Santiago. La tradición lo identifica con el discípulo amado."
+  },
+  {
+   "id": "zebedeo",
+   "n": "Zebedeo",
+   "nota": "Padre de Santiago y Juan, dueño de una barca de pesca."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "mar-galilea",
+   "n": "Mar de Galilea",
+   "nota": "Un gran lago de agua dulce, también llamado lago de Tiberíades o de Genesaret. En sus orillas Jesús vivió buena parte de su misión."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Síganme",
+    "nota": "Literalmente «vengan detrás de mí»: es lo que hacía el discípulo con su maestro, caminar tras él y aprender de su vida."
+   },
+   {
+    "p": "Pescadores de hombres",
+    "nota": "Jesús no les borra su oficio: lo transforma. Ahora van a «sacar» a las personas de lo que las ahoga."
+   },
+   {
+    "p": "Inmediatamente",
+    "nota": "Mateo subraya la prontitud de la respuesta. No hay negociación."
+   },
+   {
+    "p": "Dejaron las redes… a su padre",
+    "nota": "Seguir a Jesús pone en un nuevo orden el trabajo y la familia: no los desprecia, pero ya no son lo primero."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "18-20",
+    "t": "Primer llamado: Simón y Andrés dejan las redes."
+   },
+   {
+    "vv": "21-22",
+    "t": "Segundo llamado: Santiago y Juan dejan la barca y a su padre."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Jesús, desde el comienzo, asoció a sus discípulos a su vida y a su misión: eligió a los Doce para que estuvieran con Él y para enviarlos. La primera vocación de todo cristiano es seguir a Jesús, y los vínculos familiares, aunque importantes, no son absolutos frente a ese llamado.",
+  "ccc": [
+   {
+    "n": "551",
+    "t": "Jesús eligió a los Doce y los asoció a su misión."
+   },
+   {
+    "n": "787",
+    "t": "Jesús asoció a sus discípulos a su propia vida."
+   },
+   {
+    "n": "2232-2233",
+    "t": "La primera vocación del cristiano es seguir a Jesús."
+   }
+  ]
+ },
+ "espiritual": "La tradición ha visto en la barca la imagen de la Iglesia y en la pesca la misión de anunciar el Evangelio. San Andrés, el primero en ser llamado según el cuarto Evangelio, es modelo de quien encuentra a Jesús y enseguida se lo presenta a otro.",
+ "orar": {
+  "leer": "Lean el pasaje despacio. Fíjense en los verbos: ver, llamar, dejar, seguir.",
+  "meditar": "¿En qué parte de mi vida diaria me está mirando Jesús? ¿Qué «redes» me cuesta soltar para seguirlo?",
+  "orar": "Jesús, aquí estoy, con lo que sé hacer y con lo que soy. Enséñame a seguirte sin tantas condiciones.",
+  "contemplar": "Imaginen la orilla del lago, las barcas y la mirada de Jesús que se detiene en ustedes.",
+  "actuar": "Como Andrés, inviten esta semana a alguien a acercarse a Jesús: a la misa, al grupo o a esta app."
+ },
+ "pregunta": "¿Cómo nos llama Jesús hoy, en lo que hacemos todos los días, y qué nos cuesta dejar para seguirlo?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 551, 787, 2232-2233",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

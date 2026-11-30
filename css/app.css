@@ -5575,3 +5575,13 @@ dialog.cv-dlg::backdrop { background: rgba(15, 12, 28, .18); backdrop-filter: no
   body.lam-print .lam-ficha::after { content: "Lámpara · agAPPe, Pastoral Juvenil Ágape · pj-agape.github.io"; display: block; margin-top: 12mm; font-size: 9pt; color: #555; }
 }
 .cg-it[hidden] { display: none !important; }
+/* Lámpara dentro de la Capilla: estudiar el Evangelio del día ahí mismo */
+.lam-capst { margin: 12px 0 4px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface); }
+.lam-capst > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 8px; padding: 12px 14px; font-weight: 800; color: var(--accent-text); }
+.lam-capst > summary::-webkit-details-marker { display: none; }
+.lam-capst > summary .xs { font-weight: 600; margin-left: auto; }
+.lam-capst[open] > summary { border-bottom: 1px solid var(--line); }
+.lam-capst-b { padding: 4px 16px 16px; }
+.lam-capst-b p { line-height: 1.55; margin: 8px 0; }
+.lam-capst-b h3 { font-size: .9rem; margin: 14px 0 4px; }
+.lam-capst-b .btn { margin-top: 10px; }

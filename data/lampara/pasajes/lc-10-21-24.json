@@ -1,0 +1,111 @@
+{
+ "id": "lc-10-21-24",
+ "ref": "Lc 10,21-24",
+ "libro": "lc",
+ "cap": 10,
+ "vv": [
+  [
+   21,
+   24
+  ]
+ ],
+ "titulo": "Revelado a los pequeños",
+ "frase": {
+  "txt": "¡Felices los ojos que ven lo que ustedes ven!",
+  "ref": "Lc 10,23"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PVS.HTM",
+ "liturgia": [
+  "Martes de la 1.ª semana de Adviento"
+ ],
+ "temas": [
+  "alegría",
+  "humildad",
+  "revelación",
+  "padre",
+  "espíritu santo",
+  "oración de jesús"
+ ],
+ "resena": "Los setenta y dos discípulos vuelven felices de la misión. Jesús, lleno de la alegría del Espíritu Santo, alaba al Padre porque se ha dado a conocer a los sencillos y no a los que se creen sabios. Luego les dice a sus discípulos que son dichosos: están viendo lo que muchos profetas y reyes desearon ver.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Reza en voz alta: es una de las pocas oraciones suyas que conocemos palabra por palabra."
+  },
+  {
+   "id": "discipulos",
+   "n": "Los discípulos",
+   "nota": "Acaban de volver de la misión de los setenta y dos (Lc 10,1-20)."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Se estremeció de gozo",
+    "nota": "Una alegría intensa, que viene del Espíritu Santo. Lucas une siempre oración, Espíritu y alegría."
+   },
+   {
+    "p": "Pequeños",
+    "nota": "Los sencillos, los que no cuentan en la sociedad. No es ignorancia, sino un corazón disponible."
+   },
+   {
+    "p": "Sabios y prudentes",
+    "nota": "Los que creían saberlo todo sobre Dios y por eso no podían recibir algo nuevo."
+   },
+   {
+    "p": "Felices",
+    "nota": "Es la palabra de las bienaventuranzas: una dicha profunda, no solo un buen momento."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "21",
+    "t": "La alabanza de Jesús al Padre."
+   },
+   {
+    "vv": "22",
+    "t": "El Hijo y el Padre se conocen y se dan a conocer."
+   },
+   {
+    "vv": "23-24",
+    "t": "La dicha de los discípulos que ven y oyen."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Jesús revela a Dios como Padre y que nadie conoce al Padre sino por el Hijo. Esta oración de Jesús es modelo de la oración cristiana: alabanza y confianza filial. El Reino se da a conocer a los pequeños, a quienes lo acogen con un corazón humilde.",
+  "ccc": [
+   {
+    "n": "240",
+    "t": "Jesús revela que Dios es Padre de un modo nuevo."
+   },
+   {
+    "n": "544",
+    "t": "El Reino pertenece a los pobres y a los pequeños."
+   },
+   {
+    "n": "2603",
+    "t": "La oración de alabanza de Jesús: «Te alabo, Padre»."
+   }
+  ]
+ },
+ "espiritual": "Los santos han visto en este pasaje la escuela de la humildad: a Dios no se lo conquista con la inteligencia, se lo recibe como un regalo. Adviento invita a recuperar la mirada de los pequeños, capaces de asombrarse.",
+ "orar": {
+  "leer": "Lean la oración de Jesús en voz alta, despacio, como si la rezaran con Él.",
+  "meditar": "¿Me acerco a Dios como alguien que ya lo sabe todo, o como un pequeño que quiere aprender?",
+  "orar": "Padre, gracias por darte a conocer a los sencillos. Hazme pequeño para recibirte.",
+  "contemplar": "Quédense con la palabra «felices» y miren todo lo bueno que han visto de Dios este año.",
+  "actuar": "Escriban hoy tres cosas por las que dan gracias a Dios y compártanlas con alguien."
+ },
+ "pregunta": "¿Qué nos impide asombrarnos de Dios? ¿Dónde hemos visto su paso este último tiempo?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 240, 544, 2603",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

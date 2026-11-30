@@ -1,0 +1,103 @@
+{
+ "id": "mt-11-28-30",
+ "ref": "Mt 11,28-30",
+ "libro": "mt",
+ "cap": 11,
+ "vv": [
+  [
+   28,
+   30
+  ]
+ ],
+ "titulo": "Vengan a mí",
+ "frase": {
+  "txt": "Vengan a mí todos los que están afligidos y agobiados, y yo los aliviaré.",
+  "ref": "Mt 11,28"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PUL.HTM",
+ "liturgia": [
+  "Miércoles de la 2.ª semana de Adviento",
+  "Sagrado Corazón de Jesús, ciclo A"
+ ],
+ "temas": [
+  "descanso",
+  "cansancio",
+  "humildad",
+  "mansedumbre",
+  "consuelo",
+  "corazón de jesús"
+ ],
+ "resena": "En tres versículos, Jesús hace una de las invitaciones más tiernas del Evangelio: llama a los cansados y agobiados para darles descanso. Les ofrece su yugo, que es suave, y les pide aprender de Él, que es manso y humilde de corazón.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Se presenta como manso y humilde de corazón."
+  }
+ ],
+ "lugares": [],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Agobiados",
+    "nota": "Los que llevan cargas pesadas: trabajo, preocupaciones y también una religión vivida como peso."
+   },
+   {
+    "p": "Yugo",
+    "nota": "El madero que unía a los bueyes para trabajar. Los maestros judíos hablaban del «yugo de la Ley». Jesús ofrece el suyo."
+   },
+   {
+    "p": "Manso y humilde",
+    "nota": "No es debilidad: es la fuerza de quien no se impone ni aplasta."
+   },
+   {
+    "p": "Descanso",
+    "nota": "No solo dormir: el reposo profundo del que se sabe amado por Dios."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "28",
+    "t": "La invitación: vengan los cansados."
+   },
+   {
+    "vv": "29",
+    "t": "La propuesta: tomen mi yugo y aprendan de mí."
+   },
+   {
+    "vv": "30",
+    "t": "La promesa: mi yugo es suave y mi carga liviana."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que el Hijo de Dios se hizo hombre para ser nuestro modelo de santidad: «aprendan de mí, que soy manso y humilde de corazón». Toda la vida de Cristo es enseñanza, y en su corazón se revela el amor de Dios.",
+  "ccc": [
+   {
+    "n": "459",
+    "t": "El Verbo se encarnó para ser nuestro modelo de santidad."
+   },
+   {
+    "n": "520",
+    "t": "Toda la vida de Cristo es modelo para nosotros."
+   }
+  ]
+ },
+ "espiritual": "La tradición ha visto aquí una puerta abierta al Corazón de Jesús, fuente de consuelo. En medio del ajetreo de diciembre, esta Palabra recuerda que la fe no es otra carga más, sino el lugar donde descansar.",
+ "orar": {
+  "leer": "Lean estos tres versículos muy despacio, tres veces. Son pocos, pero densos.",
+  "meditar": "¿Qué me tiene cansado o agobiado hoy? ¿Lo he puesto alguna vez en manos de Jesús?",
+  "orar": "Jesús, aquí está mi cansancio. Enséñame a ser manso y humilde como tú.",
+  "contemplar": "Sentados cómodos, respiren hondo y quédense en silencio dos minutos, descansando en Él.",
+  "actuar": "Regálense hoy un tiempo de descanso verdadero y aligeren la carga de alguien que está agobiado."
+ },
+ "pregunta": "¿Qué nos agobia como jóvenes, y cómo puede la comunidad ser un lugar de descanso y no de más exigencias?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 459, 520",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}

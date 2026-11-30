@@ -1,0 +1,126 @@
+{
+ "id": "mt-9-35-38",
+ "ref": "Mt 9,35-38; 10,1.6-8",
+ "libro": "mt",
+ "cap": 9,
+ "vv": [
+  [
+   35,
+   38
+  ]
+ ],
+ "titulo": "Gratis recibieron, gratis den",
+ "frase": {
+  "txt": "Por el camino, proclamen que el Reino de los Cielos está cerca.",
+  "ref": "Mt 10,7"
+ },
+ "enlace": "https://www.vatican.va/archive/ESL0506/__PUJ.HTM",
+ "liturgia": [
+  "Sábado de la 1.ª semana de Adviento"
+ ],
+ "temas": [
+  "misión",
+  "vocación",
+  "compasión",
+  "apóstoles",
+  "gratuidad",
+  "reino de dios"
+ ],
+ "resena": "Jesús recorre pueblos y ciudades enseñando y curando. Al ver a la multitud, siente compasión porque están como ovejas sin pastor. Pide rezar para que haya trabajadores para la cosecha y, enseguida, llama a los Doce y los envía: deben anunciar que el Reino está cerca y dar gratis lo que gratis recibieron.",
+ "personas": [
+  {
+   "id": "jesus",
+   "n": "Jesús",
+   "nota": "Ve, siente compasión, pide oración y envía."
+  },
+  {
+   "id": "doce",
+   "n": "Los Doce apóstoles",
+   "nota": "Jesús les da su propio poder para sanar y los envía en misión."
+  },
+  {
+   "id": "multitud",
+   "n": "La multitud",
+   "nota": "Cansada y abatida, como ovejas sin pastor."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "galilea",
+   "n": "Galilea",
+   "nota": "Jesús recorre sus pueblos y ciudades."
+  }
+ ],
+ "exegesis": {
+  "palabras": [
+   {
+    "p": "Ovejas sin pastor",
+    "nota": "Expresión de los profetas (Ez 34): un pueblo sin quien lo cuide."
+   },
+   {
+    "p": "La cosecha",
+    "nota": "Imagen del tiempo final, cuando Dios reúne a su pueblo. La cosecha es mucha y ya está madura."
+   },
+   {
+    "p": "Apóstol",
+    "nota": "Significa «enviado». Jesús los llama para que estén con Él y para mandarlos."
+   },
+   {
+    "p": "Gratis",
+    "nota": "La misión no es un negocio: se da lo que se recibió como regalo."
+   }
+  ],
+  "estructura": [
+   {
+    "vv": "9,35",
+    "t": "Jesús recorre los pueblos enseñando y sanando."
+   },
+   {
+    "vv": "9,36-38",
+    "t": "La compasión de Jesús y el pedido de oración."
+   },
+   {
+    "vv": "10,1",
+    "t": "Llama a los Doce y les da poder."
+   },
+   {
+    "vv": "10,6-8",
+    "t": "El envío: anunciar el Reino y sanar, gratuitamente."
+   }
+  ]
+ },
+ "teologico": {
+  "txt": "La Iglesia enseña que Jesús eligió a los Doce y los hizo partícipes de su misión y de su autoridad. Toda la Iglesia es apostólica: es enviada al mundo entero, y cada bautizado participa de ese envío según su vocación.",
+  "ccc": [
+   {
+    "n": "551",
+    "t": "Jesús eligió a los Doce y los envió a predicar el Reino."
+   },
+   {
+    "n": "765",
+    "t": "El Señor dotó a su comunidad de una estructura, con los Doce y Pedro a la cabeza."
+   },
+   {
+    "n": "858-859",
+    "t": "Los apóstoles, enviados por Jesús como Él fue enviado por el Padre."
+   }
+  ]
+ },
+ "espiritual": "Los santos han leído aquí que la misión nace de la compasión y de la oración: antes de enviar, Jesús mira y pide rezar. Lo que hemos recibido de Dios es para darlo.",
+ "orar": {
+  "leer": "Lean el pasaje y detengan la lectura en la mirada compasiva de Jesús.",
+  "meditar": "¿Qué he recibido gratis de Dios? ¿A quién podría dárselo?",
+  "orar": "Señor de la cosecha, envía trabajadores a tu campo. Y si quieres, envíame también a mí.",
+  "contemplar": "Imaginen a Jesús mirando su barrio, su colegio o su trabajo con compasión.",
+  "actuar": "Recen hoy por las vocaciones y hagan un servicio gratuito, sin esperar nada a cambio."
+ },
+ "pregunta": "¿Quiénes son hoy las «ovejas sin pastor» a nuestro alrededor, y cómo podríamos salir a su encuentro?",
+ "fuentes": [
+  "El Libro del Pueblo de Dios (vatican.va)",
+  "Notas de La Biblia de Jerusalén",
+  "Catecismo de la Iglesia Católica, 551, 765, 858-859",
+  "Benedicto XVI, Verbum Domini 87 (los pasos de la lectio divina)"
+ ],
+ "biblia": "El Libro del Pueblo de Dios (vatican.va)",
+ "estado": "revisado"
+}
