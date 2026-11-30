@@ -1,0 +1,35 @@
+{
+ "nota": "Debate del jueves: va al final del saludo de buenos días del jueves (clave = fecha del jueves). Es sobre el Evangelio del domingo siguiente. Se responde en el grupo de WhatsApp con A o B. El cierre va en el saludo de la noche del mismo jueves.",
+ "debates": {
+  "2026-12-03": {
+   "domingo": "II domingo de Adviento",
+   "cita": "Mc 1,1-8",
+   "ficha": "mc-1-1-8",
+   "pregunta": "Juan el Bautista vivía en el desierto, vestía piel de camello y hablaba sin rodeos. Para que otros conozcan a Jesús hoy, ¿qué funciona mejor?",
+   "a": "Ser distinto y radical, como Juan: que se note que vivimos de otra manera.",
+   "b": "Estar en medio de la gente, como uno más, y mostrar a Jesús desde ahí.",
+   "cierre": "Las dos posturas tienen algo del Evangelio. Juan llamaba la atención con su vida, pero nunca hablaba de sí mismo: todo apuntaba a «el que viene detrás de mí». Jesús, en cambio, comió con todos. Lo que no cambia es el centro: que se vea a Jesús y no a nosotros.",
+   "personal": "¿Mi vida dice algo de Jesús sin que yo tenga que explicarlo?"
+  },
+  "2026-12-10": {
+   "domingo": "III domingo de Adviento",
+   "cita": "Jn 1,6-8.19-28",
+   "ficha": "jn-1-6-8-19-28",
+   "pregunta": "Cuando le preguntan «¿quién eres?», Juan el Bautista responde primero lo que no es. ¿Qué dice más de una persona?",
+   "a": "Lo que logra y lo que es: sus talentos, sus metas y sus éxitos.",
+   "b": "A quién sirve y hacia dónde apunta su vida.",
+   "cierre": "Juan no se define por sus logros, que eran muchos: la gente lo seguía y hasta lo confundían con el Mesías. Se define por su misión: ser la voz que señala a Jesús. Eso no le quita valor; le da libertad. No necesita ser el centro para ser feliz.",
+   "personal": "Si hoy alguien me preguntara «¿quién eres?», ¿qué le respondería?"
+  },
+  "2026-12-17": {
+   "domingo": "IV domingo de Adviento",
+   "cita": "Lc 1,26-38",
+   "ficha": "lc-1-26-38",
+   "pregunta": "Antes de decir que sí, María le pregunta al ángel: «¿Cómo será esto?». Frente a lo que Dios nos pide…",
+   "a": "Preguntar es parte de la fe: Dios no se molesta con nuestras preguntas.",
+   "b": "La fe verdadera es confiar sin necesidad de entenderlo todo.",
+   "cierre": "María hace las dos cosas. Pregunta con honestidad, no porque dude de Dios, sino para entender cómo. Y cuando no lo entiende todo, confía: «Que se cumpla en mí lo que has dicho». La fe no apaga las preguntas: las lleva hasta la confianza.",
+   "personal": "¿Qué pregunta le haría hoy a Dios antes de decirle que sí?"
+  }
+ }
+}

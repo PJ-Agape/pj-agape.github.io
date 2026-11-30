@@ -90,6 +90,32 @@ const img = (k, iso) => `saludos/${k === "noche" ? "noche" : k === "perla" ? "pe
 const NOMBRE = { dia: "☀️ Buenos días", perla: "✨ Perla de sabiduría", noche: "🌙 Buenas noches" };
 const ARCH = { dia: "buenos-dias", perla: "perla-de-sabiduria", noche: "buenas-noches", familia: "buenos-dias-familia" };
 
+// Debate del jueves y pausa del miércoles (van al final del saludo de buenos días; se agregan solos).
+// Jueves: pregunta sobre el Evangelio del domingo, con dos posturas; se responde en el grupo con A o B.
+//         En el saludo de la noche del jueves va el cierre, con la pregunta personal y la ficha de Lámpara.
+// Miércoles: una situación de «Para tu vida» (Lámpara), una distinta cada semana.
+async function conDebateYPausa(d) {
+  const get = (u) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const [deb, vida] = await Promise.all([get("data/debates.json"), get("data/lampara/situaciones.json")]);
+  const debates = (deb && deb.debates) || {}, sits = (vida && vida.situaciones) || [];
+  d.dias.forEach((x) => {
+    const dow = new Date(x.iso + "T12:00:00").getDay();
+    const b = debates[x.iso];
+    if (dow === 4 && b && x.dia && !x.dia.includes("Debate del jueves")) {
+      x.dia += `\n\n🔥 *Debate del jueves*\n_Para el Evangelio de este domingo (${b.cita})_\n\n${b.pregunta}\n\n*A)* ${b.a}\n*B)* ${b.b}\n\nRespondan aquí en el grupo con *A* o *B*, y cuéntennos por qué.`;
+      if (x.noche && !x.noche.includes("debate de hoy"))
+{
+        const ps = x.noche.split("\n\n"), cierre = `💬 *Para cerrar el debate de hoy*\n${b.cierre}\n\n_${b.personal}_${b.ficha ? `\nPara profundizarlo: ${APP}#/lampara/${b.ficha}` : ""}`;
+        ps.splice(Math.max(1, ps.length - 1), 0, cierre); x.noche = ps.join("\n\n");
+      }
+    }
+    if (dow === 3 && sits.length && x.dia && !x.dia.includes("Pausa de mitad de semana")) {
+      const sem = Math.floor(new Date(x.iso + "T12:00:00").getTime() / (7 * 864e5)), s = sits[sem % sits.length];
+      x.dia += `\n\n🌿 *Pausa de mitad de semana*\nPara quien lo necesite hoy · *${s.t}*\n_«${s.oracion}»_\nMás en Lámpara 👉 ${APP}#/lampara/vida/${s.id}`;
+    }
+  });
+}
+
 async function load() {
   if (data) return data;
   try { data = await fetch("saludos/saludos.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)); } catch { data = null; }
@@ -108,6 +134,7 @@ async function load() {
       }
     });
   }
+  if (data) await conDebateYPausa(data);
   return data;
 }
 
