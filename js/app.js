@@ -9,6 +9,7 @@ import * as wall from "./muro.js";
 import * as mano from "./mano.js";
 import * as noticias from "./noticias.js";
 import * as lampara from "./lampara.js";
+import * as rincon from "./rincon.js";
 import * as sobremi from "./sobremi.js";
 import * as chat from "./chat.js";
 import * as avisos from "./avisos.js";
@@ -108,6 +109,7 @@ const routes = [
   [/^\/(?:itinerario|unidad|encuentro|vivir|cuaderno|constancia|verificar|imprimir\/curso)(?:\/.*)?(?:\?.*)?$/, () => { location.replace("#/recursos"); return null; }, "formacion"],
   [/^\/materiales(?:\?f=([a-z]+))?$/, (f) => { location.replace(`#/recursos${f ? "?f=" + f : ""}`); return null; }, "formacion"],
   [/^\/oracion$/, () => capilla.view(), "oracion"],
+  [/^\/rincon$/, () => rincon.view(), "oracion"],
   [/^\/lampara(?:\?q=(.*))?$/, (q) => lampara.view(q || ""), "oracion"],
   [/^\/lampara\/libro\/([a-z0-9]+)$/, (id) => lampara.viewLibro(id), "oracion"],
   [/^\/lampara\/vida\/([a-z0-9-]+)$/, (id) => lampara.viewVida(id), "oracion"],
@@ -999,6 +1001,7 @@ wall.setup({ actions, render: () => render(), onAfterRender, onLeave, cloud, fot
 mano.setup({ actions, render: () => render(), onAfterRender, onLeave, cloud });
 noticias.setup({ actions, render: () => render(), onAfterRender, cloud });
 lampara.setup({ actions, render: () => render(), onAfterRender, cloud });
+rincon.setup({ actions, onAfterRender, cloud });
 sobremi.setup({ actions, render: () => render(), onAfterRender, cloud });
 window.addEventListener("agape:logro", () => toast("¡Felicitaciones! Compartimos tu logro en el muro de la comunidad", "ok", 6000));
 chat.setup({ actions, render: () => render(), onAfterRender, onLeave, cloud });

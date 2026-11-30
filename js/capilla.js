@@ -454,6 +454,7 @@ export function view(opt = {}) {
     <div class="cap-vbox" id="capEvVid" ${vidSel === "ev" ? "" : "hidden"}>${evVideoHTML()}</div>
     <div class="cap-a-ev" id="capGospel">${gospelHead(s)}</div>
     <a class="cap-hoy-link" id="capEvLink" href="${esc(evUrl())}" target="_blank" rel="noopener">Leer el Evangelio completo en Vatican News ${icon("arrowR")}</a>
+    <div id="capRincon"></div>
     <div id="capLampara"></div>
     <div id="capSaludo"></div>
     ${TP.despuesHTML()}
@@ -584,6 +585,8 @@ function paintGospel() {
   const vb = document.getElementById("capEvVid"); if (vb) vb.innerHTML = evVideoHTML();
   const ln = document.getElementById("capEvLink"); if (ln) ln.href = evUrl();
   const g = pick();
+  // Tu rincón (solo administrador)
+  import("./rincon.js").then((m) => { const b = document.getElementById("capRincon"); if (b) b.innerHTML = m.capillaCard(); }).catch(() => {});
   // Lámpara: si el Evangelio de hoy tiene ficha, un enlace para estudiarlo
   if (g && g.cita && document.getElementById("capLampara")) import("./lampara.js").then((m) => m.capillaStudy(g))
     .then((h) => { const b = document.getElementById("capLampara"); if (b) b.innerHTML = h || ""; }).catch(() => {});
