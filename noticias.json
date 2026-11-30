@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T02:55:34.819Z",
+ "actualizado": "2026-11-30T14:21:47.110Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -22,6 +22,156 @@
  },
  "items": [
   {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ébola: más de seis mil fallecidos en la República Democrática del Congo",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-11/ebola-en-la-republica-democratica-del-congo-fallecimientos.html",
+   "d": "2026-11-30T13:54:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/11/27/07/1795759368304.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En el país de África Central aumentan las muertes y los casos confirmados de contagio por ébola. Se trata de la epidemia más grave en la historia de la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Buscó sin descanso a Dios y vivió el cáncer con esperanza: el testimonio de Elena Calero",
+   "u": "https://www.ewtnnews.com/es/perfiles/elena-calero-dios-cancer-llamada",
+   "d": "2026-11-30T13:51:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Elena1_wk7qen.png",
+   "r": "Belén, postuladora de la causa de beatificación de su hermana Elena Calero, desvela los detalles de su vida, en la que no dejó de buscar a Dios con confianza…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Myanmar: nueva oleada de bombardeos; entre las víctimas también hay niños",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-11/myanmar-nueva-oleada-de-bombardeos-entre-las-victimas-hay-ninos.html",
+   "d": "2026-11-30T13:40:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/11/29/07/1795932770529.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El balance habla de al menos 70 muertos y decenas de heridos. Entre los lugares alcanzados figuran barrios residenciales, una escuela y un monasterio budista.…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cinco joyas ocultas en el Diario personal del Papa Francisco",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/cinco-joyas-ocultas-en-el-diario-personal-del-papa-francisco.html",
+   "d": "2026-11-30T13:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/23/6.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Lo que más llamó la atención en un primer momento fueron las afirmaciones sobre el diablo, pero el núcleo del volumen editado por el cardenal Víctor Manuel…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa recibe en audiencia al canciller de Alemania, Friedrich Merz",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-11/el-papa-recibe-en-audiencia-al-canciller-de-alemania.html",
+   "d": "2026-11-30T12:48:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/30/2026-11-30-s-e--il-signor-friedrich-merz--cancelliere-della-repu/1796029961087.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El encuentro tuvo lugar la mañana de este lunes en el Palacio Apostólico Vaticano. Durante las conversaciones en la Secretaría de Estado, se habló de política…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cárceles, el desafío pastoral del Celam: la dignidad no se pierde",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/carceles-el-desafio-pastoral-del-celam-la-dignidad-no-se-pierde.html",
+   "d": "2026-11-30T12:43:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/11/11/13/1794401117365.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Más de 21.000 personas privadas de libertad, una de cada cuatro sin condena definitiva y una prohibición en Costa Rica que impide a las madres llevar…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Camerún: asesinan a un sacerdote polaco dedicado a la asistencia humanitaria",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/camerun-asesinan-a-un-sacerdote-polaco-dedicado-a-la-asistencia.html",
+   "d": "2026-11-30T12:27:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/30/sacerdote.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El cuerpo del padre Przemysław Szewczyk fue encontrado en la habitación en la que se alojaba en Duala. El sacerdote, originario de la archidiócesis de Łódź,…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV convoca a un consistorio extraordinario de cardenales en febrero",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-convoca-consistorio-extraordinario-de-cardenales",
+   "d": "2026-11-30T12:17:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Papa-Leon-XIV-cardenales_VaticanMedia_301126_cdtemd.jpg",
+   "r": "El consistorio será el tercer encuentro de este tipo convocado por el pontífice."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Merz dice al Papa León XIV que el apoyo alemán a Ucrania busca terminar la guerra",
+   "u": "https://www.ewtnnews.com/es/vaticano/friedrich-merz-papa-leon-xiv-guerra-ucrania",
+   "d": "2026-11-30T11:59:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/WhatsApp_Image_2026-11-30_at_20.45.34_x97n1d.jpg",
+   "r": "El canciller alemán Friedrich Merz afirmó que comunicó al Papa León XIV que el respaldo de Alemania a Ucrania busca terminar la guerra, no prolongarla,…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a San Andrés Apóstol, el primero entre los llamados por Jesús",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-30-de-noviembre-se-celebra-a-san-andres-apostol-el-primero-entre-los-llamados-por-jesus",
+   "d": "2026-11-30T11:48:17.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/SanAndresApostol_1_xlivnw.jpg",
+   "r": "Cada 30 de noviembre se celebra la fiesta de San Andrés Apóstol, hermano de San Pedro y patrono de la Iglesia Ortodoxa, el primero de los apóstoles en ser…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV: La acogida fraterna puede acercar al hombre a Dios",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-la-acogida-fraterna-puede-acercar-al-hombre-a-dios.html",
+   "d": "2026-11-30T11:15:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/30/2026-11-30-canonici-del-capitolo-di-san-pietro--e-personale-dell/1796036283348.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La humanidad que busca a Dios, incluso sin darse cuenta de ello, peregrina hasta la tumba de San Pedro; por este motivo, el Papa León XIV exhortó este lunes…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV: La unidad entre cristianos no se logra con concesiones doctrinales",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-mensaje-patriarca-bartolome-fiesta-de-san-andres.html",
+   "d": "2026-11-30T11:15:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2025/11/27/viaggio-apostolico-in-tuerkiye-e-libano/1764496613765.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa envía un mensaje al patriarca ecuménico Bartolomé I con motivo de la fiesta de san Andrés. El Pontífice pide reanudar la participación de todas las…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV alienta el esfuerzo por recuperar la fertilidad natural con la naprotecnología",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/leon-xiv-fertilidad-natural-naprotecnologia",
+   "d": "2026-11-30T10:18:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Naprotecnolog%C3%ADa_congrreso_ltddjo.jpg",
+   "r": "León XIV alentó los esfuerzos de la naprotecnología para recuperar la fertilidad natural según el magisterio de la Iglesia Católica, cuyos profesionales…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: Mantener viva y manifestar la centralidad del Misterio eucarístico",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-11/papa-leon-xiv-congreso-eucaristico-internacional.html",
+   "d": "2026-11-30T09:57:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/30/2026-11-30-partecipanti-alla-plenaria-del-pontificio-comitato-pe/1796033565045.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "“Al reunir en torno a la mesa del Señor a gentes de todas las lenguas y naciones”, el Congreso Eucarístico Internacional pretende manifestar que, “mediante la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Fernández: Francisco, un Papa que es uno de nosotros y todo de Dios",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/presentacion-diario-de-francisco-milan-28-noviembre-de-2026.html",
+   "d": "2026-11-30T09:57:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/28/whatsapp-image-2026-11-28-at-18-55-24aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Transcripción de algunas respuestas del cardenal prefecto del Dicasterio para la Doctrina de la Fe durante la presentación oficial del «Diario íntimo del Papa…"
+  },
+  {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
@@ -38,7 +188,7 @@
    "t": "Sor Alba Cediel Castillo: La vida consagrada debe ser un laboratorio de fraternidad",
    "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/sor-alba-castillo-la-vida-consagrada-laboratorio-de-fraternidad.html",
    "d": "2026-11-29T21:24:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/26/2026-11-26-partecipanti-all-assemblea-congiunta-dell-unione-supe/1795687393816.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/27/assemblea-jpg.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "A lo largo de tres días, las superioras y superiores generales se congregaron en Sacrofano, en la provincia de Roma, para hallar un camino factible hacia la…"
   },
   {
@@ -82,16 +232,6 @@
    "r": "Una comisión del Congreso de Perú aprobó una propuesta para que la Universidad Nacional Autónoma de Chiclayo lleve el nombre de León XIV, quien fue obispo de…"
   },
   {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV a los jóvenes: ayuden a la Iglesia a reconocer las nuevas soledades",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-a-los-jovenes-ayuden-a-la-iglesia.html",
-   "d": "2026-11-29T17:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/29/2026-11-29-visita-pastorale-alla-parrocchia-di-san-carlo-de-sezz/1795973258025.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la Misa celebrada esta tarde, primer domingo de Adviento, en la parroquia de San Carlo da Sezze, en el sector sur de la diócesis de Roma, que nació junto…"
-  },
-  {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
@@ -100,16 +240,6 @@
    "d": "2026-11-29T16:20:34.000Z",
    "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Disen%CC%83o_sin_ti%CC%81tulo_22_xhvuip.jpg",
    "r": "La Santa Sede participó en la Conferencia de Plenipotenciarios de la Unión Internacional de Telecomunicaciones (UIT PP-26), celebrada en Doha (Catar) del 9 al…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Líbano: en marcha Baladna, el plan europeo para la recuperación del sur",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-11/libano-en-marcha-baladna-el-plan-europeo-para-la-recuperacion.html",
-   "d": "2026-11-29T15:40:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/03/14/09/1773476211185.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Nace un proyecto que prevé, hasta 2030, prestar apoyo a las comunidades del país de Oriente Medio, con el fin de reconstruir oportunidades y ofrecer un…"
   },
   {
    "src": "aci",
@@ -122,26 +252,6 @@
    "r": "La FAP aclaró que el capitán Bruno Rivas Zegarra, fallecido en un accidente que dejó ocho militares muertos, apoyó la visita de León XIV, pero no fue el…"
   },
   {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "En la parroquia de San Carlo da Sezze los jóvenes son el motor de la comunidad",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/en-la-parroquia-de-san-carlo-da-sezze-los-jovenes-son-el-motor.html",
-   "d": "2026-11-29T14:51:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/27/screenshot-2026-11-27-alle-13-21-02aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La visita pastoral del Papa a Acilia, en el primer domingo de Adviento, es sentida como una bendición por los habitantes de la zona, que hace treinta años…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Papa León: Vigilar en calma para escuchar la voz de Dios",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-11/papa-leon-vigilar-en-calma-para-escuchar-la-voz-de-dios.html",
-   "d": "2026-11-29T12:02:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/29/2026-11-29-angelus/1795951058084.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Este primer domingo de Adviento, el Papa León XIV recordó a los más de 20 mil fieles congregados en la Plaza de San Pedro que es el momento de permanecer…"
-  },
-  {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
@@ -150,116 +260,6 @@
    "d": "2026-11-29T11:07:48.000Z",
    "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/_TEO7563_qaufnc.jpg",
    "r": "Aseguró que el Adviento representa una “ocasión preciosa” para “detenernos y reflexionar sobre el significado auténtico de lo que nos sucede”."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El huracán León pasó como una brisa suave",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/el-huracan-leon-paso-como-una-brisa-suave.html",
-   "d": "2026-11-29T08:55:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/10/2026-11-10-viaggio-apostolico-in-argentina---trasferimento-e-sal/1794327012951.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Leer todo"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "San Saturnino, obispo y mártir, asesinado por invocar el nombre del Dios verdadero",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-29-de-noviembre-se-celebra-a-san-saturnino-obispo-de-tolosa",
-   "d": "2026-11-29T06:11:04.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/SanSaturnino_yhgsv3.jpg",
-   "r": "Cada 29 de noviembre la Iglesia Católica celebra a San Saturnino, obispo de Tolosa (Toulouse), Galia (actual Francia) en el siglo III, fallecido alrededor del…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Con el Primer Domingo de Adviento se inicia el Año Litúrgico 2026-2027: “¡Velen y estén preparados!”",
-   "u": "https://www.ewtnnews.com/es/mundo/con-el-primer-domingo-de-adviento-inicia-el-nuevo-ano-liturgico-2022-2023",
-   "d": "2026-11-29T03:00:19.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/PrimerDomingoAdviento26_1_a3yhq7.jpg",
-   "r": "El Primer Domingo de Adviento da inicio a un Nuevo Año Litúrgico para la Iglesia Católica."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispos de Colombia llaman en Adviento a construir una “nación reconciliada” ante la violencia",
-   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-colombia-adviento-nacion-reconciliada",
-   "d": "2026-11-28T21:48:06.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Bandera-Colombia_Shutterstock_170125_tz4tkp.jpg",
-   "r": "En su mensaje de Adviento, el Episcopado colombiano advierte sobre la violencia, la corrupción y la polarización, y llama a construir una “nación reconciliada…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Estos son los nuevos beatos mártires españoles: 9 seminaristas, un sacerdote y un laico",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/nuevos-beatos-martires-espanoles-seminaristas",
-   "d": "2026-11-28T20:39:10.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Alaezycomp_Madrid_fmkjpg.jpg",
-   "r": "La Catedral de la Almudena de Madrid acogió este sábado la beatificación de nueve seminaristas, un sacerdote y un laico asesinados por odio a la fe durante la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Líderes pentecostales: rezamos con el Papa y por él",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/lideres-pentecostales-vaticano-audiencia-leon-xiv-oracion.html",
-   "d": "2026-11-28T18:15:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/28/tom5369aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Pontífice recibió en audiencia, este sábado 28 de noviembre, a William Wilson, presidente de la Fraternidad Mundial Pentecostal (Pentecostal World…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Este ese el tema elegido por el Papa León XIV para la Cuaresma 2027",
-   "u": "https://www.ewtnnews.com/es/vaticano/tema-leon-xiv-cuaresma-2027",
-   "d": "2026-11-28T17:47:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/_RBK2788_uzmwir.jpg",
-   "r": "El mensaje para Cuaresma 2027 se basa en 2 Corintios 12,9 y en Magnifica humanitas."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "“Velen y estén preparados”",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/velen-y-esten-preparados-adviento-primer-domingo.html",
-   "d": "2026-11-28T17:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2018/11/29/AdobeStock_73491647.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El primer domingo de Adviento nos alerta sobre la venida del Salvador y cómo nos estamos preparando con el Evangelio para ese encuentro. Leer todo"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV a los comisarios marítimos: construyan la paz sirviendo al bien común",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-a-los-comisarios-maritimos-construyan-la-paz-sirviendo.html",
-   "d": "2026-11-28T12:10:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/28/2026-11-28-ufficiali-del-corpo-di-commissariato-militare-maritti/1795866467452.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa recibe a los oficiales del Cuerpo de Comisariado Militar Marítimo con motivo del 150.º aniversario de su fundación y les recuerda que el servicio de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "En Madrid beatificado Ignacio Aláez Vaquero y diez compañeros mártires",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/madrid-celebra-beatificacion-ignacio-alaez-vaquero-martires.html",
-   "d": "2026-11-28T12:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/28/24.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Ignacio Aláez Vaquero y diez compañeros seminaristas y familiares mártires del siglo XX fueron beatificados este 28 de noviembre en Madrid. El prefecto del…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa impulsa a buscar con las otras religiones el bien que une",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-11/papa-leon-xiv-espiritualidad-conferencia-san-agustin.html",
-   "d": "2026-11-28T10:50:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/28/2026-11-28-partecipanti-alla-conferenza-internazionale-su-sant-a/1795864060944.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En medio de la complejidad de nuestro tiempo, el Santo Padre puntualiza que la espiritualidad de san Agustín puede ayudar a la Iglesia a acercarse a las…"
   },
   {
    "src": "diocesis",
