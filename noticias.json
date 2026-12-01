@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T14:21:47.110Z",
+ "actualizado": "2026-12-01T06:05:18.412Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -22,6 +22,226 @@
  },
  "items": [
   {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a San Carlos de Foucauld, quien dejó todo por la aventura de seguir a Cristo",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-1-de-diciembre-se-celebra-a-san-carlos-de-foucauld-que-dejo-todo-por-seguir-a-cristo",
+   "d": "2026-12-01T05:01:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/SanCarlosDeFoucauld1Diciembre_zcgxx0.jpg",
+   "r": "Cada 1 de diciembre la Iglesia Católica celebra a San Carlos de Foucauld (1858-1916), eremita y místico francés canonizado en el año 2022 por el Papa Francisco."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Jóvenes de Ecuador peregrinan a la tierra de Santa Narcisa de Jesús por la fiesta de Cristo Rey",
+   "u": "https://www.ewtnnews.com/es/mundo/america/ecuador-narcisa-jesus-cristo-rey",
+   "d": "2026-12-01T00:28:17.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Jovenes_caminan_28112026_wg390h.jpg",
+   "r": "El 28 de noviembre, por la fiesta de Cristo Rey, unos 1.700 jóvenes de la Diócesis de Daule en Ecuador peregrinaron a la tierra de Santa Narcisa de Jesús."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Arquidiócesis de México exige reconocer la dignidad de toda vida humana",
+   "u": "https://www.ewtnnews.com/es/vida-y-familia/arquidiocesis-mexico-dignidad-vida-humana",
+   "d": "2026-11-30T23:34:57.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Mano-bebe-Unsplash-091026_rlgxwe.jpg",
+   "r": "“¿Qué cultura estamos construyendo?”, cuestionó la Arquidiócesis Primada de México, al tiempo que subrayó que la vulnerabilidad de una persona “nos compromete…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Tradición, identidad y devoción: voluntarias bordan un gran manto para la Virgen del Carmen en Chile",
+   "u": "https://www.ewtnnews.com/es/mundo/manto-virgen-carmen-voluntarias-chile",
+   "d": "2026-11-30T22:37:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Bordado-Manto-Virgen-30112026_zggcqe.png",
+   "r": "Con gran compromiso y devoción, 18 voluntarias avanzan en el bordado de un enorme manto para la Virgen del Carmen, al cumplirse 100 años de su coronación como…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Experto impulsa en México una preparación para el matrimonio que no se limite a unas pocas charlas",
+   "u": "https://www.ewtnnews.com/es/vida-y-familia/experto-mexico-preparacion-matrimonio-charlas",
+   "d": "2026-11-30T20:49:16.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/WhatsApp_Image_2026-11-30_at_07.02.53_4_dmkaiq.jpg",
+   "r": "De visita en México, André Parreira promueve una catequesis matrimonial de doce encuentros para ayudar a los novios a comprender el sacramento y discernir su…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Mons. Silvio Báez de Nicaragua en Adviento: velar “es amar mientras el Señor llega”",
+   "u": "https://www.ewtnnews.com/es/mundo/america/obispo-baez-adviento-pasion-bien",
+   "d": "2026-11-30T18:54:30.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Silvio-Baez-30112026_w7o5hm.jpg",
+   "r": "“Que no se apague en nosotros la pasión por el bien, la verdad y el amor” a pesar de la oscuridad, es el deseo de un obispo exiliado de Nicaragua en este…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispos bolivianos exponen a León XIV la crisis económica y la falta de sacerdotes rurales",
+   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-bolivianos-preocupaciones-leon-xiv",
+   "d": "2026-11-30T18:02:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Visita-Ad-Limina-30112026_z973y6.png",
+   "r": "Los obispos de la Conferencia Episcopal Boliviana (CEB) culminaron en Roma su tradicional visita ad limina, ocasión en la que le presentaron al Papa León XIV…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La Arquidiócesis de Bogotá inicia el Adviento con ocho nuevos sacerdotes y cuatro diáconos",
+   "u": "https://www.ewtnnews.com/es/mundo/america/arquidiocesis-de-bogota-ordenacion-sacerdotes",
+   "d": "2026-11-30T17:35:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/WhatsApp_Image_2026-11-30_at_1.21.57_PM_iydpum.jpg",
+   "r": "El Cardenal Luis José Rueda Aparicio ordenó en la víspera del Primer Domingo de Adviento a ocho sacerdotes y cuatro diáconos para la Arquidiócesis de Bogotá."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Tanzania: un coro ecuménico promueve la unidad a través del canto",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/sisters-project-tanzania-africa-musica-conciertos-musica-tesha.html",
+   "d": "2026-11-30T16:51:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/settembre/26/sp208-foto-copertina.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Más de 450 personas asistieron a un concierto que brindó una oportunidad de renovación espiritual, armonía y encuentro entre fieles de diferentes confesiones…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Elecciones en España: Obispos felicitan a Alberto Núñez Feijóo y piden que gobierne para el bien común",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/obispos-elecciones-honestidad-eficacia-espana",
+   "d": "2026-11-30T16:47:12.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/shutterstock_2800536331_pkgaq7.jpg",
+   "r": "El secretario general de la Conferencia Episcopal Española, Mons. Francisco César García Magán, felicitó a Alberto Núñez Feijóo, ganador de las elecciones, y…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "ONU: Las tecnologías digitales agravan el fenómeno de la trata de personas",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-11/onu-sobre-la-trata-de-personas-tecnologias-digitales-agravan.html",
+   "d": "2026-11-30T16:27:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/03/14/AdobeStock_490370377.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Informe Mundial 2026 de la Oficina de las Naciones Unidas contra la Droga y el Delito (UNODC) alerta sobre el creciente uso de la inteligencia artificial…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Taizé en Polonia, Krajewski: «Haremos lío por la paz»",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/jovenes-taize-polonia-krajewski-paz.html",
+   "d": "2026-11-30T16:17:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/settembre/10/taize-lodz-2026-z-logo-lodz-pd.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Más de cuatro mil personas ya se han inscrito en la iniciativa que se llevará a cabo en Łódź, del 28 de diciembre de 2026 al 2 de enero de 2027. «Una…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Jueza de EE.UU. fija límites a mensajes religiosos de la secretaria de Agricultura, Brooke Rollins",
+   "u": "https://www.ewtnnews.com/es/mundo/america/disputa-por-correos-de-lider-federal-de-eeuu-plantea-preguntas-sobre-una-iglesia-estatal",
+   "d": "2026-11-30T16:08:42.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/shutterstock_1187197336_b9wnfh.jpg",
+   "r": "\"La idea de que una referencia a la creencia, o mencionar a Dios, sea per se inconstitucional es simplemente incorrecta\", dijo a EWTN News la analista legal…"
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Quirihue celebró la tradicional Misa de Las Espigas en el inicio del Adviento",
+   "u": "https://diocesisdechillan.cl/quirihue-celebro-la-tradicional-misa-de-las-espigas-en-el-inicio-del-adviento/",
+   "d": "2026-11-30T16:03:55.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-8.13.44-PM-150x150.jpeg",
+   "r": "En la mañana de este domingo 29 de noviembre, la comunidad de Quirihue celebró la tradicional Misa de Las Espigas, coincidiendo con el Primer Domingo de…"
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Padre Andrés Lacalle celebró sus 90 años de vida junto a comunidades que han marcado su trayectoria sacerdotal",
+   "u": "https://diocesisdechillan.cl/padre-andres-lacalle-celebro-sus-90-anos-de-vida-junto-a-comunidades-que-han-marcado-su-trayectoria-sacerdotal/",
+   "d": "2026-11-30T15:57:33.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-4.05.44-PM-1-150x150.jpeg",
+   "r": "Con muestras de cariño, gratitud y reconocimiento, el padre Andrés Lacalle celebró sus 90 años de vida durante el fin de semana, acompañado por exalumnos,…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "España: Partido de derecha gana elecciones anticipadas",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-11/espana-partido-de-derecha-gana-elecciones-anticipadas.html",
+   "d": "2026-11-30T15:33:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/11/30/12/1796037758264.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Un punto de inflexión histórico para la península ibérica en las elecciones al Congreso y al Senado. El Partido Popular (PP) se alzó con la victoria,…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El custodio de Tierra Santa: «Velar es vivir prestando atención al otro»",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/adviento-belen-tierra-santa-ielpo.html",
+   "d": "2026-11-30T15:19:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/11/28/10/1795858960052.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En el primer domingo de Adviento, el padre Francesco Ielpo presidió la concelebración eucarística en la iglesia de Santa Catalina en Belén. «Estamos esperando…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV anima a mantener vivas la adoración eucarística y las procesiones del Corpus Christi",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-adoracion-santisimo-corpus-christi",
+   "d": "2026-11-30T15:05:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/_MAR3686_peioqi.jpg",
+   "r": "El Papa destacó la importancia de la adoración al Santísimo y las procesiones del Corpus Christi para revitalizar la eficacia de la Misa."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Cardenal Repole ofrece 5 claves para el actuar sinodal de los sacerdotes",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/repole-claves-actuar-sinodal-sacerdotes",
+   "d": "2026-11-30T14:49:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/sacerdotes_CEE261130_c02hpb.jpg",
+   "r": "El Cardenal Roberto Repole expuso 5 claves de la corresponsabilidad diferenciada de los presbíteros en clave sinodal durante el Encuentro Nacional de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Universidades católicas de Latinoamérica unidas por los más vulnerables",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/celam-oducal-universidad-catolica-investigacion-pobreza.html",
+   "d": "2026-11-30T14:27:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/28/10.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En Río de Janeiro, al término de la asamblea de la Oducal, se firmó un protocolo de colaboración con el Celam para profundizar en algunas situaciones de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ormuz: Un estrecho de mercancías y misiones",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/ormuz-el-estrecho-de-mercancias-y-misiones-archivo-vaticano.html",
+   "d": "2026-11-30T14:22:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/26/img-20261126-092903.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El estrecho de Ormuz, un enclave geopolítico crucial, transporta el 20 % del comercio mundial de petróleo y gas licuado. Hace cuatro siglos, ya era un paso en…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Guatemala. Los campesinos son el “rostro humano” de la crisis climática",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-11/guatemala-sequia-clima-cop-papa-leon-xiv.html",
+   "d": "2026-11-30T14:15:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/27/zanja-santa-catarinaaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En este país centroamericano, la sequía está dejando en la ruina a los pequeños agricultores. Más de 3 millones de personas tendrán que enfrentar niveles de…"
+  },
+  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -30,16 +250,6 @@
    "d": "2026-11-30T13:54:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/11/27/07/1795759368304.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En el país de África Central aumentan las muertes y los casos confirmados de contagio por ébola. Se trata de la epidemia más grave en la historia de la…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Buscó sin descanso a Dios y vivió el cáncer con esperanza: el testimonio de Elena Calero",
-   "u": "https://www.ewtnnews.com/es/perfiles/elena-calero-dios-cancer-llamada",
-   "d": "2026-11-30T13:51:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Elena1_wk7qen.png",
-   "r": "Belén, postuladora de la causa de beatificación de su hermana Elena Calero, desvela los detalles de su vida, en la que no dejó de buscar a Dios con confianza…"
   },
   {
    "src": "vatican",
@@ -70,196 +280,6 @@
    "d": "2026-11-30T12:48:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/30/2026-11-30-s-e--il-signor-friedrich-merz--cancelliere-della-repu/1796029961087.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El encuentro tuvo lugar la mañana de este lunes en el Palacio Apostólico Vaticano. Durante las conversaciones en la Secretaría de Estado, se habló de política…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cárceles, el desafío pastoral del Celam: la dignidad no se pierde",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/carceles-el-desafio-pastoral-del-celam-la-dignidad-no-se-pierde.html",
-   "d": "2026-11-30T12:43:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/11/11/13/1794401117365.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Más de 21.000 personas privadas de libertad, una de cada cuatro sin condena definitiva y una prohibición en Costa Rica que impide a las madres llevar…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Camerún: asesinan a un sacerdote polaco dedicado a la asistencia humanitaria",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/camerun-asesinan-a-un-sacerdote-polaco-dedicado-a-la-asistencia.html",
-   "d": "2026-11-30T12:27:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/30/sacerdote.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El cuerpo del padre Przemysław Szewczyk fue encontrado en la habitación en la que se alojaba en Duala. El sacerdote, originario de la archidiócesis de Łódź,…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV convoca a un consistorio extraordinario de cardenales en febrero",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-convoca-consistorio-extraordinario-de-cardenales",
-   "d": "2026-11-30T12:17:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Papa-Leon-XIV-cardenales_VaticanMedia_301126_cdtemd.jpg",
-   "r": "El consistorio será el tercer encuentro de este tipo convocado por el pontífice."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Merz dice al Papa León XIV que el apoyo alemán a Ucrania busca terminar la guerra",
-   "u": "https://www.ewtnnews.com/es/vaticano/friedrich-merz-papa-leon-xiv-guerra-ucrania",
-   "d": "2026-11-30T11:59:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/WhatsApp_Image_2026-11-30_at_20.45.34_x97n1d.jpg",
-   "r": "El canciller alemán Friedrich Merz afirmó que comunicó al Papa León XIV que el respaldo de Alemania a Ucrania busca terminar la guerra, no prolongarla,…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy celebramos a San Andrés Apóstol, el primero entre los llamados por Jesús",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-30-de-noviembre-se-celebra-a-san-andres-apostol-el-primero-entre-los-llamados-por-jesus",
-   "d": "2026-11-30T11:48:17.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/SanAndresApostol_1_xlivnw.jpg",
-   "r": "Cada 30 de noviembre se celebra la fiesta de San Andrés Apóstol, hermano de San Pedro y patrono de la Iglesia Ortodoxa, el primero de los apóstoles en ser…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV: La acogida fraterna puede acercar al hombre a Dios",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-la-acogida-fraterna-puede-acercar-al-hombre-a-dios.html",
-   "d": "2026-11-30T11:15:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/30/2026-11-30-canonici-del-capitolo-di-san-pietro--e-personale-dell/1796036283348.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La humanidad que busca a Dios, incluso sin darse cuenta de ello, peregrina hasta la tumba de San Pedro; por este motivo, el Papa León XIV exhortó este lunes…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV: La unidad entre cristianos no se logra con concesiones doctrinales",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-mensaje-patriarca-bartolome-fiesta-de-san-andres.html",
-   "d": "2026-11-30T11:15:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2025/11/27/viaggio-apostolico-in-tuerkiye-e-libano/1764496613765.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa envía un mensaje al patriarca ecuménico Bartolomé I con motivo de la fiesta de san Andrés. El Pontífice pide reanudar la participación de todas las…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV alienta el esfuerzo por recuperar la fertilidad natural con la naprotecnología",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/leon-xiv-fertilidad-natural-naprotecnologia",
-   "d": "2026-11-30T10:18:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Naprotecnolog%C3%ADa_congrreso_ltddjo.jpg",
-   "r": "León XIV alentó los esfuerzos de la naprotecnología para recuperar la fertilidad natural según el magisterio de la Iglesia Católica, cuyos profesionales…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: Mantener viva y manifestar la centralidad del Misterio eucarístico",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-11/papa-leon-xiv-congreso-eucaristico-internacional.html",
-   "d": "2026-11-30T09:57:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/30/2026-11-30-partecipanti-alla-plenaria-del-pontificio-comitato-pe/1796033565045.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "“Al reunir en torno a la mesa del Señor a gentes de todas las lenguas y naciones”, el Congreso Eucarístico Internacional pretende manifestar que, “mediante la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Fernández: Francisco, un Papa que es uno de nosotros y todo de Dios",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-11/presentacion-diario-de-francisco-milan-28-noviembre-de-2026.html",
-   "d": "2026-11-30T09:57:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/28/whatsapp-image-2026-11-28-at-18-55-24aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Transcripción de algunas respuestas del cardenal prefecto del Dicasterio para la Doctrina de la Fe durante la presentación oficial del «Diario íntimo del Papa…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispos de México piden “un Congreso que represente a todos los mexicanos” en elecciones de 2027",
-   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-mexico-congreso-elecciones-2027",
-   "d": "2026-11-29T23:52:57.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Elecciones-Mexico_isxzar.jpg",
-   "r": "La Conferencia del Episcopado Mexicano pidió reglas que eviten una representación excesiva de los partidos en la Cámara de Diputados y respeten la voluntad de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Sor Alba Cediel Castillo: La vida consagrada debe ser un laboratorio de fraternidad",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-11/sor-alba-castillo-la-vida-consagrada-laboratorio-de-fraternidad.html",
-   "d": "2026-11-29T21:24:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/27/assemblea-jpg.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "A lo largo de tres días, las superioras y superiores generales se congregaron en Sacrofano, en la provincia de Roma, para hallar un camino factible hacia la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV anima a los jóvenes a ser misioneros de la amistad",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-san-carlo-sezze-ninos-adolescentes-consejo-pastoral.html",
-   "d": "2026-11-29T20:56:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/29/2026-11-29-visita-pastorale-alla-parrocchia-di-san-carlo-de-sezz/1795966060590.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Durante su encuentro con los jóvenes de la parroquia de San Carlo da Sezze, en el suroeste de Roma, el Papa recordó cómo, en algunos casos, han sido los…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Noche de los Templos: donde la belleza mostró el Templo vivo en una comunidad en Argentina",
-   "u": "https://www.ewtnnews.com/es/mundo/america/noche-templos-templo-vivo-argentina",
-   "d": "2026-11-29T20:30:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Foto_1_kegu0o.jpg",
-   "r": "Los dominicos propusieron a los jóvenes un encuentro con Cristo a través de la belleza durante la décima Noche de los Templos en Argentina."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV: \"En una comunidad que reza, el Señor cambia los corazones\"",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-comunidad-reza-corazones",
-   "d": "2026-11-29T19:02:08.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/WhatsApp_Image_2026-11-29_at_5.32.26_PM_w26qtc.jpg",
-   "r": "El Pontífice exhortó a los católicos a rezar y permanecer atentos durante el Adviento, cuidar de los necesitados y hacer de sus parroquias hogares acogedores…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Una universidad pública de Chiclayo, donde León XIV fue obispo, podría llevar el nombre del Papa",
-   "u": "https://www.ewtnnews.com/es/mundo/america/universidad-publica-chiclayo-leon-xiv",
-   "d": "2026-11-29T17:36:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/LeonUSAT_131126_rua6mq.jpg",
-   "r": "Una comisión del Congreso de Perú aprobó una propuesta para que la Universidad Nacional Autónoma de Chiclayo lleve el nombre de León XIV, quien fue obispo de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La Santa Sede pide un acceso más equitativo a los recursos satelitales en encuentro en Doha",
-   "u": "https://www.ewtnnews.com/es/vaticano/santa-sede-telecomunicaciones-dignidad-humana",
-   "d": "2026-11-29T16:20:34.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Disen%CC%83o_sin_ti%CC%81tulo_22_xhvuip.jpg",
-   "r": "La Santa Sede participó en la Conferencia de Plenipotenciarios de la Unión Internacional de Telecomunicaciones (UIT PP-26), celebrada en Doha (Catar) del 9 al…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Fuerza Aérea del Perú niega que capitán muerto en accidente fuera piloto del helicóptero de León XIV",
-   "u": "https://www.ewtnnews.com/es/mundo/america/peru-niega-capitan-pilotara-helicoptero-papa-leon-xiv",
-   "d": "2026-11-29T15:19:37.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/001327250W_a88z3h.jpg",
-   "r": "La FAP aclaró que el capitán Bruno Rivas Zegarra, fallecido en un accidente que dejó ocho militares muertos, apoyó la visita de León XIV, pero no fue el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa pide en Adviento acallar los “ruidos externos” para escuchar la voz de Dios",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-adviento-acallar-ruidos-externos",
-   "d": "2026-11-29T11:07:48.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/_TEO7563_qaufnc.jpg",
-   "r": "Aseguró que el Adviento representa una “ocasión preciosa” para “detenernos y reflexionar sobre el significado auténtico de lo que nos sucede”."
   },
   {
    "src": "diocesis",
@@ -340,26 +360,6 @@
    "d": "2026-11-23T16:00:01.000Z",
    "img": "",
    "r": "El Obispado de Chillán informó la reestructuración de los directorios de sus Fundaciones Educacionales, decisión adoptada por Mons. Andrés Ferrada, obispo…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Cardenal Fernando Chomali llamó a fortalecer la alianza entre familia y escuela ante la violencia escolar.",
-   "u": "https://diocesisdechillan.cl/fortalecer-la-alianza-entre-familia-y-escuela-ante-la-violencia-escolar/",
-   "d": "2026-11-17T12:23:46.000Z",
-   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/11/55656004662_1c38f7845b_o-150x150.jpg",
-   "r": "Con el centro cultural del Colegio Seminario Padre Alberto Hurtado lleno de estudiantes, educadores, directivos y apoderados de la red de colegios católicos,…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Obispos de Chile llaman a superar la polarización abogando por una cultura del encuentro y del diálogo",
-   "u": "https://diocesisdechillan.cl/obispos-de-chile-llaman-a-superar-la-polarizacion-abogando-por-una-cultura-del-encuentro-y-del-dialogo/",
-   "d": "2026-11-13T21:14:33.000Z",
-   "img": "",
-   "r": "Al concluir su 134ª Asamblea Plenaria, realizada entre los días 9 y 13 de noviembre, en el Centro de Espiritualidad Loyola, en Padre Hurtado, los Obispos de…"
   }
  ]
 }
