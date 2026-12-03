@@ -1,23 +1,18 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-01": {
-   "titulo": "Martes de la 1.ª semana de Adviento",
-   "cita": "Lc 10,21-24",
-   "frase": "¡Felices los ojos que ven lo que ustedes ven!",
-   "reflexion": "maMv1TZAudY",
-   "video": "k-OsbD0aL-c"
-  },
   "2026-12-02": {
    "titulo": "Miércoles de la 1.ª semana de Adviento",
    "cita": "Mt 15,29-37",
    "frase": "Me da pena esta multitud, porque hace tres días que están conmigo y no tienen qué comer.",
+   "reflexion": "kutevEwkTPY",
    "video": "ye890weqQhg"
   },
   "2026-12-03": {
    "titulo": "Jueves de la 1.ª semana de Adviento",
    "cita": "Mt 7,21.24-27",
-   "frase": "Todo el que escucha mis palabras y las pone en práctica puede compararse a un hombre sensato que edificó su casa sobre roca."
+   "frase": "Todo el que escucha mis palabras y las pone en práctica puede compararse a un hombre sensato que edificó su casa sobre roca.",
+   "video": "Az58Q-bV7Ok"
   },
   "2026-12-04": {
    "titulo": "Viernes de la 1.ª semana de Adviento",
@@ -58,6 +53,11 @@
    "titulo": "Viernes de la 2.ª semana de Adviento",
    "cita": "Mt 11,16-19",
    "frase": "La Sabiduría ha quedado justificada por sus obras."
+  },
+  "2026-12-12": {
+   "titulo": "Nuestra Señora de Guadalupe, Patrona de América y Filipinas",
+   "cita": "Lc 1,39-48",
+   "frase": "¡Tú eres bendita entre todas las mujeres y bendito es el fruto de tu vientre!"
   }
  }
 }
