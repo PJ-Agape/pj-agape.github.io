@@ -1,23 +1,18 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-02": {
-   "titulo": "Miércoles de la 1.ª semana de Adviento",
-   "cita": "Mt 15,29-37",
-   "frase": "Me da pena esta multitud, porque hace tres días que están conmigo y no tienen qué comer.",
-   "reflexion": "kutevEwkTPY",
-   "video": "ye890weqQhg"
-  },
   "2026-12-03": {
    "titulo": "Jueves de la 1.ª semana de Adviento",
    "cita": "Mt 7,21.24-27",
    "frase": "Todo el que escucha mis palabras y las pone en práctica puede compararse a un hombre sensato que edificó su casa sobre roca.",
+   "reflexion": "U-rUEfcfGvI",
    "video": "Az58Q-bV7Ok"
   },
   "2026-12-04": {
    "titulo": "Viernes de la 1.ª semana de Adviento",
    "cita": "Mt 9,27-31",
-   "frase": "Que suceda como ustedes han creído."
+   "frase": "Que suceda como ustedes han creído.",
+   "video": "loH15i1MgxQ"
   },
   "2026-12-05": {
    "titulo": "Sábado de la 1.ª semana de Adviento",
@@ -58,6 +53,11 @@
    "titulo": "Nuestra Señora de Guadalupe, Patrona de América y Filipinas",
    "cita": "Lc 1,39-48",
    "frase": "¡Tú eres bendita entre todas las mujeres y bendito es el fruto de tu vientre!"
+  },
+  "2026-12-13": {
+   "titulo": "3er domingo de Adviento",
+   "cita": "Jn 1,6-8.19-28",
+   "frase": "En medio de ustedes hay alguien al que ustedes no conocen."
   }
  }
 }
