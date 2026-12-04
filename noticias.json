@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T15:18:58.511Z",
+ "actualizado": "2026-12-04T22:42:48.606Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -22,6 +22,136 @@
  },
  "items": [
   {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Extorsionadores amenazan de muerte a sacerdote en Perú y él reza para que se conviertan",
+   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-andes-peru-denuncia-extorsion",
+   "d": "2026-12-04T20:00:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/8a90dffd-b347-4de0-8a08-e03655b6db9a",
+   "r": "El sacerdote informó que se ha visto obligado a detener la construcción de una escuela por su seguridad y la de los obreros."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Mons. García Cuerva, coordinador de la Pastoral Penitenciaria: \"Cristo está en los encarcelados\"",
+   "u": "https://www.ewtnnews.com/es/vaticano/cuerva-pastoral-penitenciaria-cristo-encarcelados",
+   "d": "2026-12-04T19:05:25.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/arzobipo-buenosaires",
+   "r": "Mons. Jorge García Cuerva dialogó con EWTN News Español sobre su nuevo cargo al frente del Servicio de Animación de la Pastoral Penitenciaria y los desafíos…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "“Amar es también una manera de morir”: 10 frases de la meditación de Adviento de Roberto Pasolini",
+   "u": "https://www.ewtnnews.com/es/vaticano/frases-meditacion-adviento-roberto-pasolini",
+   "d": "2026-12-04T18:29:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/viernes-santo-pasolini-daniel-ibanez-030426-1775238601",
+   "r": "null"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Mons. Gallagher señala que el enfrentamiento está desplazando la diplomacia para resolver conflictos",
+   "u": "https://www.ewtnnews.com/es/vaticano/arzobispo-gallagher-diplomacia-para-resolver-guerras",
+   "d": "2026-12-04T18:24:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/3d78e457-9c23-458c-98c2-f25c4a0423c2",
+   "r": "El representante vaticano dijo que \"cuando el enfrentamiento se presenta como inevitable, la diplomacia corre el riesgo de perder su credibilidad como…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Migración, narcotráfico y auge neopentecostal marcan diálogo entre León XIV y obispos guatemaltecos",
+   "u": "https://www.ewtnnews.com/es/vaticano/migracion-narcotrafico-neopentecostal-obispos-guatemaltecos",
+   "d": "2026-12-04T17:46:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/f76e8efd-ddf5-4022-b37b-09446a02a9d4",
+   "r": "Los obispos de Guatemala culminaron este viernes su visita ad limina apostolorum con una audiencia con el Papa León XIV en el Vaticano, que se extendió…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Jennifer Hudson llevará esperanza al Concierto con los Pobres",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/jennifer-hudson-entrevista-concierto-con-los-pobres-leon-xiv.html",
+   "d": "2026-12-04T17:17:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/04/12/1796384222575.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Vaticano acogerá la séptima edición del Concierto con los Pobres en el Aula Pablo VI. Este año, la artista y actriz Jennifer Hudson, ganadora de numerosos…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "\"Sin prisas digitales\": programa para que el móvil no impida a los niños conocer quiénes son",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/prisas-programa-educativo-movil-ninos",
+   "d": "2026-12-04T17:15:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/8d94d1f3-e2fb-4198-8bc0-e4049177b8e8",
+   "r": "Un colegio diocesano de la Archidiócesis de Granada lanzó un programa para retrasar el uso del teléfono móvil en los jóvenes y alentarles a descubrir quiénes…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV acepta la remoción de los patriarcas católicos sirio y armenio",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-remocion-patriarcas-sirio-armenio",
+   "d": "2026-12-04T16:33:13.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/9d0b5ab2-3e91-40af-8f31-7ff3ae0f5eba",
+   "r": "La decisión de remover a los líderes católicos orientales se tomaron de conformidad con los procedimientos establecidos por el Papa León en agosto de este año."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Reflexionar sobre Santo Toribio para responder a los desafíos de nuestro tiempo",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-telegrama-gregoriana-jornada-santo-toribio.html",
+   "d": "2026-12-04T16:15:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/14/2026-11-14-viaggio-apostolico-in-peru---incontro-di-preghiera-co/1794702607928.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Telegrama del Papa León XIV, firmado por el cardenal secretario de Estado Pietro Parolin, con motivo de la jornada de estudio sobre la figura del conocido…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "TEXTO COMPLETO: Predicación de Adviento al Papa León XIV y la Curia sobre las mujeres de la Biblia",
+   "u": "https://www.ewtnnews.com/es/vaticano/predicacion-adviento-curia-mujeres-biblia",
+   "d": "2026-12-04T15:58:26.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/19a712ca-f004-44e7-a1d2-0f7507f461c4",
+   "r": "La primera meditación dirigida a cardenales, arzobispos y obispos, prelados y laicos de la familia pontificia, empleados de la Curia Romana se ha centrado en…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Concierto con los Pobres: música que devuelve la dignidad",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/concierto-pobres-jennifer-hudson-papa-leon-conferencia-prensa.html",
+   "d": "2026-12-04T15:56:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/04/41.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Presentada en la Oficina de Prensa de la Santa Sede la séptima edición del evento, que tendrá lugar el sábado 5 de diciembre a las 17:30 horas, en el Aula…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Episcopado colombiano: Un llamado a la defensa y promoción de la vida humana",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/episcopado-colombiano-hacer-de-colombia-una-casa-para-todos.html",
+   "d": "2026-12-04T15:43:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/07/12/AdobeStock_247199871.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Vivir el tiempo de Adviento con respeto, conversión y vigilancia porque recuerda «que quien viene y a quien esperamos es Jesucristo», es el núcleo del mensaje…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La Virgen de Nagasaki en Los Álamos, una peregrinación por la paz",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/virgen-de-nagasaki-en-los-alamos-peregrinacion-por-la-paz.html",
+   "d": "2026-12-04T15:36:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/04/6c741fa1-68be-45cd-8ac3-c655112f40ad.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
+   "r": "Llevar la estatua de la Virgen, dañada por el bombardeo del 9 de agosto de 1945, al lugar donde se desarrolló la bomba nuclear: la iniciativa de las Iglesias…"
+  },
+  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -40,6 +170,16 @@
    "d": "2026-12-04T14:45:10.000Z",
    "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Virgen_Maria_ok_07102026_Shutterstock_hwkrli",
    "r": "El Adviento es un tiempo de espera y preparación para la llegada del Niño Jesús. Pero, ¿cómo podemos prepararnos correctamente sin perder de vista lo…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Acompañando a los jóvenes en el anuncio del Evangelio",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/acompanado-a-los-jovenes-en-el-anuncio-del-evangelio.html",
+   "d": "2026-12-04T14:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/11/2026-11-10-viaggio-apostolico-in-argentina---veglia-con-i-giovan/1794358499862.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La “Red Pastoral Juvenil”, una iniciativa que acompañan a los agentes de pastoral juvenil en la formación y el compartir de la experiencia de la fe. En el…"
   },
   {
    "src": "vatican",
@@ -102,16 +242,6 @@
    "r": "Alrededor del 60% de los adultos estadounidenses creen en la narración del nacimiento virginal, la historia de los tres reyes magos y otros relatos bíblicos."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Oración familiar para el Segundo Domingo de Adviento 2026",
-   "u": "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-el-segundo-domingo-de-adviento",
-   "d": "2026-12-04T12:19:03.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/030773b7-2ed3-490e-8f7a-19f94222d0a4",
-   "r": "Este domingo 6 de diciembre celebramos el Segundo Domingo de Adviento 2026. Vamos a encender la segunda vela de la Corona de Adviento como signo de que…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -130,136 +260,6 @@
    "d": "2026-12-04T11:51:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/dicembre/29/tent-of-nationsAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Ayudar a las nuevas generaciones a superar los traumas de la guerra y a imaginar un futuro de paz es el compromiso del agricultor cristiano palestino Daoud…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "7 respuestas a las preguntas más comunes sobre el Adviento 2026",
-   "u": "https://www.ewtnnews.com/es/mundo/7-respuestas-a-las-preguntas-mas-comunes-sobre-el-adviento-2022",
-   "d": "2026-12-04T11:50:04.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/Adviento2022_021222",
-   "r": "Estas son algunas de las preguntas y respuestas más comunes acerca del Adviento 2026, que este año comenzó el domingo 29 de noviembre."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy recordamos a Santa Bárbara, víctima de la insanía de su propio padre",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-4-de-diciembre-se-celebra-a-santa-barbara-martirizada-por-su-propio-padre",
-   "d": "2026-12-04T11:39:57.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/951afb72-30f2-46b6-99f1-e478b9f21125",
-   "r": "Cada 4 de diciembre la Iglesia Católica recuerda a Santa Bárbara, una joven convertida al cristianismo que vivió entre los siglos III y IV, y que murió por…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Destituidos por el Sínodo los Patriarcas de Antioquía de los Sirios y de los Armenios",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/destituidos-por-el-sinodo-los-patriarcas-de-antioquia-de-los-sir.html",
-   "d": "2026-12-04T11:04:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2021/11/21/258874798_1011858986325527_7541344195898968930_nAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa León XIV ha dado su asenso a las decisiones adoptadas por los respectivos Sínodos de los Obispos, de acuerdo con los procedimientos establecidos por…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El P. Faltas clama por la paz en Tierra Santa ante el Parlamento Europeo: ¡Basta de guerras!",
-   "u": "https://www.ewtnnews.com/es/mundo/sacerdote-faltas-paz-tierra-santa-guerras",
-   "d": "2026-12-04T10:56:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/NaplusaCisjordania-Wikipedia(CC-BY-SA-1.0)031218",
-   "r": "El P. Ibrahim Faltas,"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Los obispos españoles piden suscribirse a las parroquias igual que a Netflix o Spotify",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/obispos-suscribirse-parroquia-netflix-spotify",
-   "d": "2026-12-04T10:18:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/4e37f447-4a0c-481d-b21e-c85f9e8a537a",
-   "r": "Los obispos españoles inician una campaña para que los fieles realicen una donación recurrente a su parroquia, al igual que tienen suscripciones a plataformas…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El padre Pasolini: Acoger proyectos inesperados abre una fecundidad impredecible",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/adviento-meditaciones-pasolini-rut-maria.html",
-   "d": "2026-12-04T09:46:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/04/2026-12-04-predica-di-avvento-/1796371914754.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En presencia de León XIV, el predicador de la Casa Pontificia hizo la mañana de este viernes, 4 de diciembre, en el Aula Pablo VI, la primera de las tres…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Llamado de la Cumbre de los Premios Nobel para dar una guía ética a la IA",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/llamado-de-la-cumbre-de-los-premios-nobel-para-dar-una-guia-etic.html",
-   "d": "2026-12-04T07:40:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/02/40.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Este 2 de diciembre, en el Auditorio de la Conciliación, tuvo lugar el panel de debate sobre inteligencia artificial titulado \"IA, Cultura y Creatividad…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Ucrania: en Kiev continúan las oraciones entre los escombros",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/ucrania-en-kiev-continuan-las-oraciones-entre-los-escombros.html",
-   "d": "2026-12-04T07:15:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/03/17/1796315531907.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Al menos 24 personas han muerto y más de 90 han resultado heridas en la ola de bombardeos rusos que ha azotado la capital ucraniana y numerosas regiones del…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "“La vergüenza es la mejor amiga de la adicción”: católico cuenta su lucha contra la pornografía",
-   "u": "https://www.ewtnnews.com/es/vida-y-familia/verguenza-adiccion-catolico-lucha-pornografia",
-   "d": "2026-12-04T02:05:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/09d79aab-22c5-4809-bd79-8cd58cae3cb4",
-   "r": "Anderson Monsalve comparte cómo enfrentó años de adicción a la pornografía y por qué pedir ayuda fue clave para iniciar su camino de recuperación."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La sangre de San Francisco de Asís peregrina por Estados Unidos",
-   "u": "https://www.ewtnnews.com/es/mundo/america/sangre-francisco-asis-estados-unidos",
-   "d": "2026-12-04T00:37:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/stfrancisbloodrelic_ubjwfr",
-   "r": "Una reliquia de San Francisco, que salió de Italia por primera vez con motivo del 800 aniversario de la muerte del santo, viajará por Estados Unidos este…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "México y Francia hermanan espiritualmente dos localidades por su legado de mártires laicos",
-   "u": "https://www.ewtnnews.com/es/mundo/america/mexico-francia-legado-martires-laicos",
-   "d": "2026-12-04T00:30:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/28e0095d-bfaa-41ba-b5af-7e633b4c14d4",
-   "r": "Sahuayo (México) y La Chapelle-Basse-Mer (Francia) fueron hermanados espiritualmente con la intención de rescatar la memoria de quienes dieron la vida por su…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Gallagher ante la OSCE: la guerra no es inevitable; la negociación es el camino",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/gallagher-ante-la-osce-la-guerra-no-es-inevitable.html",
-   "d": "2026-12-03T16:55:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/03/senza-titolo-1-recuperato1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El secretario para las Relaciones con los Estados y las Organizaciones Internacionales denuncia la progresiva normalización de la guerra, la erosión del…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Arte y valores en la Cumbre Mundial de Premios Nobel de la Paz",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/cumbre-mundial-premios-nobel-de-la-paz-pistoletto-jovenes.html",
-   "d": "2026-12-03T15:53:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/02/img-7287.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la Cumbre Mundial de Premios Nobel de la Paz, la voz del arte y de los jóvenes, junto con el conmovedor llamado del expresidente de Costa Rica, Óscar…"
   },
   {
    "src": "diocesis",
