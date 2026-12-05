@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-03": {
-   "titulo": "Jueves de la 1.ª semana de Adviento",
-   "cita": "Mt 7,21.24-27",
-   "frase": "Todo el que escucha mis palabras y las pone en práctica puede compararse a un hombre sensato que edificó su casa sobre roca.",
-   "reflexion": "U-rUEfcfGvI",
-   "video": "Az58Q-bV7Ok"
-  },
   "2026-12-04": {
    "titulo": "Viernes de la 1.ª semana de Adviento",
    "cita": "Mt 9,27-31",
@@ -60,6 +53,11 @@
    "titulo": "3er domingo de Adviento",
    "cita": "Jn 1,6-8.19-28",
    "frase": "En medio de ustedes hay alguien al que ustedes no conocen."
+  },
+  "2026-12-14": {
+   "titulo": "Lunes de la 3.ª semana de Adviento",
+   "cita": "Mt 21,23-27",
+   "frase": "Yo también les haré una sola pregunta."
   }
  }
 }
