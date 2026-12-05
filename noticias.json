@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T22:42:48.606Z",
+ "actualizado": "2026-12-05T08:22:46.492Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,76 @@
   }
  },
  "items": [
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Jóvenes y acólitos de la Diócesis de Chillán se reúnen en Quillón para vivir encuentro de fe.",
+   "u": "https://diocesisdechillan.cl/jovenes-y-acolitos-de-la-diocesis-de-chillan-se-reunen-en-quillon-para-vivir-encuentro-de-fe/",
+   "d": "2026-12-05T03:52:54.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/EDJ-DIA1-00000001-150x150.jpg",
+   "r": "La jornada inaugural se desarrolló en la Plaza de Armas de Quillón, frente a la Parroquia Inmaculada Concepción, donde se realizó el acto inaugural y la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Los Ascoy presentan dos videoclips: una canción dedicada al Papa y otra que invita a confiar en Dios",
+   "u": "https://www.ewtnnews.com/es/mundo/america/ascoy-videoclips-papa-confiar-dios",
+   "d": "2026-12-05T02:05:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/4708484f-5243-4185-8859-26b29830a624",
+   "r": "El grupo lanzó “Por el Papa León”, una colaboración musical nacida en el contexto de la visita del Papa León al Perú, y “De lo demás se encarga Dios”, un tema…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hallan muerto a sacerdote malauí frente a una iglesia en Sudáfrica en un presunto ataque",
+   "u": "https://www.ewtnnews.com/es/mundo/muerto-sacerdote-malaui-sudafrica-ataque",
+   "d": "2026-12-05T01:30:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/af/images/aci-africa_nick_if20-south-africa-2026-12-01t185017_1796148108",
+   "r": "Las circunstancias que rodearon la muerte del sacerdote católico siguen siendo poco claras e investigaciones están en curso."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Profunda alegría en Argentina por la próxima beatificación de Enrique Shaw",
+   "u": "https://www.ewtnnews.com/es/mundo/america/alegria-argentina-beatificacion-enrique-shaw",
+   "d": "2026-12-05T01:05:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/Enrique-Shaw-07072023",
+   "r": "La Iglesia en Argentina expresó su alegría ante el anuncio de la fecha de beatificación de Enrique Shaw, que se celebrará el próximo 17 de abril de 2027 en la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Basílica de Guadalupe espera 13 millones de fieles: datos clave para la fiesta del 12 de diciembre",
+   "u": "https://www.ewtnnews.com/es/mundo/basilica-guadalupe-13-millones-fieles",
+   "d": "2026-12-04T23:30:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/basili291124",
+   "r": "Estos son algunos de los datos que debes saber si planeas visitar la Insigne y Nacional Basílica de Santa María de Guadalupe de la Ciudad de México, durante…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Vaticano retrasa la asamblea sinodal a principios de 2029",
+   "u": "https://www.ewtnnews.com/es/vaticano/vaticano-retrasa-asamblea-sinodal-2029",
+   "d": "2026-12-04T23:06:45.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/sinodo-sinodalidad-daniel-ibanez-ewtn-news-en-vivo-18102024_hm4hr4",
+   "r": "El breve aplazamiento dará a los líderes de la Iglesia local \"más tiempo para prepararse\" para el evento, informó la Santa Sede."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Grano de Mostaza: el juego católico diario que premia tu conocimiento sobre la fe",
+   "u": "https://www.ewtnnews.com/es/mundo/america/grano-mostaza-juego-catolico-diario",
+   "d": "2026-12-04T22:30:13.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/eb0bbab5-a466-4d99-b06e-8a41c559a2da",
+   "r": "Grano de Mostaza es un nuevo juego digital que busca acercar la Biblia, la vida de los santos y la enseñanza de la Iglesia a través de una dinámica cotidiana…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -92,16 +162,6 @@
    "r": "Un colegio diocesano de la Archidiócesis de Granada lanzó un programa para retrasar el uso del teléfono móvil en los jóvenes y alentarles a descubrir quiénes…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV acepta la remoción de los patriarcas católicos sirio y armenio",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-remocion-patriarcas-sirio-armenio",
-   "d": "2026-12-04T16:33:13.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/9d0b5ab2-3e91-40af-8f31-7ff3ae0f5eba",
-   "r": "La decisión de remover a los líderes católicos orientales se tomaron de conformidad con los procedimientos establecidos por el Papa León en agosto de este año."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -110,16 +170,6 @@
    "d": "2026-12-04T16:15:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/14/2026-11-14-viaggio-apostolico-in-peru---incontro-di-preghiera-co/1794702607928.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Telegrama del Papa León XIV, firmado por el cardenal secretario de Estado Pietro Parolin, con motivo de la jornada de estudio sobre la figura del conocido…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "TEXTO COMPLETO: Predicación de Adviento al Papa León XIV y la Curia sobre las mujeres de la Biblia",
-   "u": "https://www.ewtnnews.com/es/vaticano/predicacion-adviento-curia-mujeres-biblia",
-   "d": "2026-12-04T15:58:26.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/19a712ca-f004-44e7-a1d2-0f7507f461c4",
-   "r": "La primera meditación dirigida a cardenales, arzobispos y obispos, prelados y laicos de la familia pontificia, empleados de la Curia Romana se ha centrado en…"
   },
   {
    "src": "vatican",
@@ -162,16 +212,6 @@
    "r": "La noticia llega en un momento en que se reporta un recrudecimiento de la violencia en la región norteña de Cabo Delgado. Según la ONU, solo en la segunda…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "3 enseñanzas de la Virgen María para vivir el Adviento",
-   "u": "https://www.ewtnnews.com/es/eventos/ensenanzas-virgen-maria-vivir-adviento",
-   "d": "2026-12-04T14:45:10.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Virgen_Maria_ok_07102026_Shutterstock_hwkrli",
-   "r": "El Adviento es un tiempo de espera y preparación para la llegada del Niño Jesús. Pero, ¿cómo podemos prepararnos correctamente sin perder de vista lo…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -192,16 +232,6 @@
    "r": "Este viernes, 4 de diciembre, el Papa León XIV recibió en audiencia, en el Palacio Apostólico del Vaticano a los Obispos de Guatemala en visita Ad Limina…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Las leyes \"escudo\" abortistas violarían la Constitución de EE.UU., afirman legisladores provida",
-   "u": "https://www.ewtnnews.com/es/mundo/america/aborto-estados-unidos",
-   "d": "2026-12-04T13:57:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/shutterstock_2342942251_mnzutx",
-   "r": "Un escrito de amicus curiae pide a la Corte Suprema de EE.UU. que conozca el caso contra las políticas de los estados proaborto."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -220,26 +250,6 @@
    "d": "2026-12-04T13:28:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/04/djfhvh.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La Fundación Ramón Pané, en colaboración con YouVersion, pone a disposición del pueblo de Dios una serie de videos que constituye un itinerario para…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Predicación de Adviento ante el Papa: “Dios nos precede aunque no sepamos todavía reconocerlo”",
-   "u": "https://www.ewtnnews.com/es/vaticano/predicacion-adviento-papa-dios-precede",
-   "d": "2026-12-04T13:00:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/070af49b-fcc9-4777-b5c2-7c53023d1438",
-   "r": "El 11 y el 18 de diciembres, los otros dos viernes previos a la Navidad, el P. Pasolini reflexionará sobre las figuras de Judit y Ester, cuyas vidas, explicó,…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La mayoría de los estadounidenses creen en doctrinas cristianas clave de Navidad, señala encuesta",
-   "u": "https://www.ewtnnews.com/es/mundo/america/encuesta-navidad-estados-unidos",
-   "d": "2026-12-04T12:20:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/shutterstock_348740114-2_b6dmog.jpg",
-   "r": "Alrededor del 60% de los adultos estadounidenses creen en la narración del nacimiento virginal, la historia de los tres reyes magos y otros relatos bíblicos."
   },
   {
    "src": "vatican",
@@ -350,16 +360,6 @@
    "d": "2026-11-23T18:28:55.000Z",
    "img": "",
    "r": "La Vicaría para la Educación de la Diócesis de San Bartolomé de Chillán informó la renovación de los directorios de cinco Fundaciones Educacionales del…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Obispado de Chillán informa reestructuración de directorios de sus Fundaciones Educacionales",
-   "u": "https://diocesisdechillan.cl/obispado-de-chillan-informa-reestructuracion-de-directorios-de-sus-fundaciones-educacionales/",
-   "d": "2026-11-23T16:00:01.000Z",
-   "img": "",
-   "r": "El Obispado de Chillán informó la reestructuración de los directorios de sus Fundaciones Educacionales, decisión adoptada por Mons. Andrés Ferrada, obispo…"
   }
  ]
 }
