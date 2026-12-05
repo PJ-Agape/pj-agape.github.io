@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T08:22:46.492Z",
+ "actualizado": "2026-12-05T18:23:05.089Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,116 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Cardenal Ouellet habla tras ser absuelto de acusaciones de abuso: “Fue humillante”",
+   "u": "https://www.ewtnnews.com/es/mundo/cardenal-ouellet-absuelto-abuso-humillante",
+   "d": "2026-12-05T17:15:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/fd7fd856-bb3e-4dab-ad1d-4689f7d7ce25",
+   "r": "“No debe sorprender demasiado” que quien sigue a Cristo sea “invitado a compartir algo de su dolor”, señaló el prelado canadiense."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Desde el reverso de la historia, donde Dios ya está presente",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/desde-el-reverso-de-la-historia-cardenal-castillo-mattasoglio.html",
+   "d": "2026-12-05T17:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/05/2026-12-05-cardenal-carlos-castillo-mattasoglio-arzobispo-de-lima.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Las raíces latinoamericanas del pontificado de León XIV y el desafío de regenerar lo humano en una civilización que corre el riesgo de olvidar el sentido de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Gobernadora mexicana de Morelos pide a sacerdotes evitar temas políticos",
+   "u": "https://www.ewtnnews.com/es/mundo/america/gobernadora-morelos-sacerdotes-temas-politicos",
+   "d": "2026-12-05T16:30:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/d8716f9f-b75e-4c76-bed5-46bae5e57739",
+   "r": "La gobernadora de Morelos (México), Margarita González Saravia, afirmó que los sacerdotes no deberían involucrarse en política, tras las declaraciones del…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Jim Caviezel sobre su papel de Herodes en Zero A.D.: “Es la película más provida que se ha hecho”",
+   "u": "https://www.ewtnnews.com/es/mundo/america/caviezel-herodes-zero-ad-provida",
+   "d": "2026-12-05T15:45:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/1658cef7-b232-4638-aec6-10ae90b76a95",
+   "r": "El actor que interpretó a Jesús en “La Pasión de Cristo” encarna ahora al rey que ordenó perseguir al Niño Jesús."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV recibió a los artistas que se presentarán en el Concierto con los Pobres",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-artistas-concierto-pobres",
+   "d": "2026-12-05T14:35:45.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/72016529-49bc-40e2-bece-80ddbde07807",
+   "r": "El Papa destacó la música como camino de solidaridad y encuentro durante la Navidad, al recibir a los artistas del séptimo Concierto con los Pobres, que se…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "\"100 Pesebres\" se inaugura en la solemnidad de la Inmaculada Concepción",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/solemnidad-inmaculada-concepcion-vaticano-inauguran-100-pesebres.html",
+   "d": "2026-12-05T13:55:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2024/12/08/2024-12-08-inaugurazione-100-presepi-/1733677984493.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El 8 de diciembre a las 16:00 horas se encenderán las luces de la IX Exposición Internacional «100 Pesebres» en el Vaticano, que podrá visitarse gratuitamente…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy se celebra a San Sabas de Capadocia, el que hizo “brotar” santos en el desierto",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-5-de-diciembre-se-celebra-a-san-sabas-de-capadocia-el-que-hizo-brotar-santos-en-el-desierto",
+   "d": "2026-12-05T13:22:06.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/8203d441-2359-4757-a2a3-c67d04c62f39",
+   "r": "Como todos los años, hoy, 5 de diciembre, la Iglesia Católica recuerda la figura de San Sabas de Capadocia, célebre monje de la antigüedad, discípulo de San…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La Iglesia de Roma regala la Papa una cruz con la reliquia de San Felipe Neri",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/iglesia-roma-regala-al-papa-cruz-con-reliquia-de-san-felipe-neri.html",
+   "d": "2026-12-05T13:09:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-promotori-e-artisti-del-concerto-con-i-poveri-/1796470611868.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El cardenal vicario Reina se la ofreció a León XIV en nombre de la diócesis de la que es obispo, durante la audiencia vaticana con los promotores y artistas…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: Acercarse a los más necesitados es una forma concreta de vivir la Navidad",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-audiencia-participantes-concierto-para-los-pobres-navidad.html",
+   "d": "2026-12-05T11:36:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-promotori-e-artisti-del-concerto-con-i-poveri-/1796469423053.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La música «tiene el poder de unir a personas de distintos orígenes, idiomas y circunstancias, y de hacerlas sentir parte de una misma familia». Así lo afirmó…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Sant'Eligio, la parroquia \"en el centro del pueblo\" que espera de León XIV",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/sant-eligio-parroquia-romana-visita-pastoraln-papa-leon.html",
+   "d": "2026-12-05T10:49:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/05/6bztohqa.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El domingo 6 de diciembre, el Papa realizará su tercera visita pastoral a los suburbios orientales de Roma. Esta comunidad, es un punto de encuentro para…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Fidelidad y futuro: el Papa se reúne con los sacerdotes italianos",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-encuentro-san-pedro-12-diciembre-sacerdotes-italianos.html",
+   "d": "2026-12-05T10:28:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/02/19/2026-02-19-incontro-con-il-clero-della-diocesi-di-roma/1771500071781.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Como colofón de un encuentro de dos días, organizado por la Conferencia Episcopal Italiana (CEI) a partir de la tarde del 11 de diciembre en la Basílica Papal…"
+  },
   {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
@@ -55,7 +165,7 @@
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Profunda alegría en Argentina por la próxima beatificación de Enrique Shaw",
+   "t": "La Iglesia argentina celebra que el empresario Enrique Shaw será beatificado en abril de 2027",
    "u": "https://www.ewtnnews.com/es/mundo/america/alegria-argentina-beatificacion-enrique-shaw",
    "d": "2026-12-05T01:05:00.000Z",
    "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/Enrique-Shaw-07072023",
@@ -102,46 +212,6 @@
    "r": "El sacerdote informó que se ha visto obligado a detener la construcción de una escuela por su seguridad y la de los obreros."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Mons. García Cuerva, coordinador de la Pastoral Penitenciaria: \"Cristo está en los encarcelados\"",
-   "u": "https://www.ewtnnews.com/es/vaticano/cuerva-pastoral-penitenciaria-cristo-encarcelados",
-   "d": "2026-12-04T19:05:25.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/arzobipo-buenosaires",
-   "r": "Mons. Jorge García Cuerva dialogó con EWTN News Español sobre su nuevo cargo al frente del Servicio de Animación de la Pastoral Penitenciaria y los desafíos…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "“Amar es también una manera de morir”: 10 frases de la meditación de Adviento de Roberto Pasolini",
-   "u": "https://www.ewtnnews.com/es/vaticano/frases-meditacion-adviento-roberto-pasolini",
-   "d": "2026-12-04T18:29:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/viernes-santo-pasolini-daniel-ibanez-030426-1775238601",
-   "r": "null"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Mons. Gallagher señala que el enfrentamiento está desplazando la diplomacia para resolver conflictos",
-   "u": "https://www.ewtnnews.com/es/vaticano/arzobispo-gallagher-diplomacia-para-resolver-guerras",
-   "d": "2026-12-04T18:24:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/3d78e457-9c23-458c-98c2-f25c4a0423c2",
-   "r": "El representante vaticano dijo que \"cuando el enfrentamiento se presenta como inevitable, la diplomacia corre el riesgo de perder su credibilidad como…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Migración, narcotráfico y auge neopentecostal marcan diálogo entre León XIV y obispos guatemaltecos",
-   "u": "https://www.ewtnnews.com/es/vaticano/migracion-narcotrafico-neopentecostal-obispos-guatemaltecos",
-   "d": "2026-12-04T17:46:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/f76e8efd-ddf5-4022-b37b-09446a02a9d4",
-   "r": "Los obispos de Guatemala culminaron este viernes su visita ad limina apostolorum con una audiencia con el Papa León XIV en el Vaticano, que se extendió…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -150,16 +220,6 @@
    "d": "2026-12-04T17:17:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/04/12/1796384222575.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El Vaticano acogerá la séptima edición del Concierto con los Pobres en el Aula Pablo VI. Este año, la artista y actriz Jennifer Hudson, ganadora de numerosos…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "\"Sin prisas digitales\": programa para que el móvil no impida a los niños conocer quiénes son",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/prisas-programa-educativo-movil-ninos",
-   "d": "2026-12-04T17:15:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/8d94d1f3-e2fb-4198-8bc0-e4049177b8e8",
-   "r": "Un colegio diocesano de la Archidiócesis de Granada lanzó un programa para retrasar el uso del teléfono móvil en los jóvenes y alentarles a descubrir quiénes…"
   },
   {
    "src": "vatican",
@@ -210,66 +270,6 @@
    "d": "2026-12-04T14:52:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2025/11/13/09/1763021200264.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La noticia llega en un momento en que se reporta un recrudecimiento de la violencia en la región norteña de Cabo Delgado. Según la ONU, solo en la segunda…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Acompañando a los jóvenes en el anuncio del Evangelio",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/acompanado-a-los-jovenes-en-el-anuncio-del-evangelio.html",
-   "d": "2026-12-04T14:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/11/2026-11-10-viaggio-apostolico-in-argentina---veglia-con-i-giovan/1794358499862.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La “Red Pastoral Juvenil”, una iniciativa que acompañan a los agentes de pastoral juvenil en la formación y el compartir de la experiencia de la fe. En el…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Visita ad Limina: El Papa nos ha alentado a fortalecer la fe en Guatemala",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/monsenor-calvillo-el-papa-nos-ha-alentado-a-fortalecer-la-fe-en.html",
-   "d": "2026-12-04T14:15:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/04/13/1796388205151.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Este viernes, 4 de diciembre, el Papa León XIV recibió en audiencia, en el Palacio Apostólico del Vaticano a los Obispos de Guatemala en visita Ad Limina…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El nuncio en Perú: Gracias al Papa por su cercanía. Su viaje ha sido “pacificador”",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/entrevista-nuncio-en-peru-viaje-del-papa-leon-xiv.html",
-   "d": "2026-12-04T13:54:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/16/2026-11-16-viaggio-apostolico-in-peru---congedo-dalla-nunziatura/1794836410352.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El arzobispo Paolo Rocco Gualtieri expresa a los medios vaticanos el agradecimiento de la comunidad local por el apoyo manifestado por León XIV en la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Navidad en el Espíritu: Un itinerario audiovisual para pensar, orar y actuar",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/navidad-en-el-espiritu-itinerario-audiovisual-para-pensar-orar.html",
-   "d": "2026-12-04T13:28:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/04/djfhvh.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La Fundación Ramón Pané, en colaboración con YouVersion, pone a disposición del pueblo de Dios una serie de videos que constituye un itinerario para…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Sínodo: nuevas fechas para la Asamblea Eclesial, se celebrará en 2029",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/sinodo-nuevas-fechas-para-la-asamblea-eclesial.html",
-   "d": "2026-12-04T12:19:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2024/10/02/16/1727879057449.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Nuevas fechas para el evento, que será una ocasión para releer el camino recorrido por el Sínodo y reconocer y celebrar los frutos madurados durante estos…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cisjordania. En la Tienda de las Naciones se cultiva la esperanza de los niños",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/oriente-medio-paz-palestina-israel-cristianos-violencia-colonos.html",
-   "d": "2026-12-04T11:51:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/dicembre/29/tent-of-nationsAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Ayudar a las nuevas generaciones a superar los traumas de la guerra y a imaginar un futuro de paz es el compromiso del agricultor cristiano palestino Daoud…"
   },
   {
    "src": "diocesis",
