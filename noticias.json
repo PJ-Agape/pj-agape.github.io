@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T08:06:08.431Z",
+ "actualizado": "2026-12-06T18:11:30.973Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,106 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León a los niños: Todos tenemos que aprender a trabajar por la paz",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-san-eligio-adviento-jovenes-consejo-ancianos.html",
+   "d": "2026-12-06T17:38:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-visita-pastorale-alla-parrocchia-di-sant-eligio-a-ovi/1796572314837.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En el marco de sus visitas pastorales a las parroquias de la Diócesis de Roma durante el Adviento, el Papa visita la parroquia de Sant’Eligio, en el este de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa llama a caminar juntos para hacer florecer los desiertos de la ciudad",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/homilia-leon-xiv-visita-pastoral-sant-eligio-santa-misa-6-dic-26.html",
+   "d": "2026-12-06T16:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-visita-pastorale-alla-parrocchia-di-sant-eligio-a-ovi/1796573518500.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En su tercera visita pastoral a una parroquia de la Diócesis de Roma durante el Adviento, León XIV se encuentra con la comunidad de Sant’Eligio, entre…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV pide proteger a los civiles en Ucrania y una respuesta urgente para Gaza",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-civiles-ucrania-gaza",
+   "d": "2026-12-06T14:12:56.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/b8cdb502-1267-4508-8d7d-c3d247bba0d6",
+   "r": "El Papa volvió a pedir el fin de la violencia contra la población civil en Ucrania y reclamó una respuesta humanitaria urgente para los habitantes de la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Belén se prepara para la Navidad para de seguir \"llevando esperanza al mundo\"",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/belen-se-prepara-para-la-navidad.html",
+   "d": "2026-12-06T14:06:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/05/21/1796501029676.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La ceremonia de encendido del árbol de Navidad en la Plaza del Pesebre, celebrada ayer, 5 de diciembre, dio inicio a las festividades navideñas en la ciudad…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Papa León XIV: \"Preparar el camino del Señor significa reconocernos por lo que somos\"",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-camino-senor",
+   "d": "2026-12-06T13:17:36.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/85be4ecf-06b6-42b2-ae35-7fa0e25bd7d9",
+   "r": "En el Ángelus de este domingo, el Pontífice invitó a vivir el Adviento desde la humildad y a reconocer cuánto necesitamos a Cristo."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: Ningún motivo puede justificar la violencia contra la población civil",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/llamamientos-leon-xiv-angelus-6-dic-26-ucrania-gaza-guerra-paz.html",
+   "d": "2026-12-06T11:47:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-angelus-/1796555514164.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Tras concluir la oración mariana del Ángelus, León XIV pronuncia un llamamiento para que se depongan las armas en los frentes de ambos países, y pide que se…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV en el Ángelus: Jesucristo es el comienzo de una nueva historia",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-angelus-6-dic-26-segundo-domingo-adviento.html",
+   "d": "2026-12-06T11:20:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-angelus-/1796555517602.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En el Ángelus del segundo domingo de Adviento, el Papa recuerda la espera de paz, justicia y amor que habita en el corazón de cada persona. La invitación es a…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La misericordia de la mirada, el arte que se convierte en caridad",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/parolin-muestra-americo-ciani-palazzo-cancelleria-roma.html",
+   "d": "2026-12-06T08:56:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/06/mostra-ciani-palazzo-della-cancelleria-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El cardenal secretario de Estado, Pietro Parolin, visitó ayer, 5 de diciembre, en el Palacio de la Cancillería, en Roma, la exposición \"La misericordia de la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cumbre de los Nobel de la Paz: detener el uso militar de la inteligencia artificial",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/cumbre-premios-nobel-roma-inteligencia-artificial.html",
+   "d": "2026-12-06T08:43:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/05/1000272886.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Concluyó el 4 de diciembre, en el Auditorio de la Conciliación de Roma, la vigésima edición del \"World Summit of Nobel Peace Laureates\". En su declaración…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Preparemos el camino del Señor",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/preparemos-el-camino-del-senor-adviento.html",
+   "d": "2026-12-06T08:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/12/04/Seconda-domenica.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "\"Yo los he bautizado a ustedes con agua, pero él los bautizará con el Espíritu Santo\" (Marcos 1, 8) Leer todo"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -95,7 +195,7 @@
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
-   "t": "El Papa: La belleza y la música no tiene jerarquías, se ofrece a todos por igual",
+   "t": "El Papa: La belleza y la música no tienen jerarquías, se ofrece a todos por igual",
    "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-concierto-de-navidad-con-los-pobres-aula-pablo-sexto.html",
    "d": "2026-12-05T18:29:18.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-concerto-con-i-poveri/1796491922949.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
@@ -152,16 +252,6 @@
    "r": "El actor que interpretó a Jesús en “La Pasión de Cristo” encarna ahora al rey que ordenó perseguir al Niño Jesús."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV recibió a los artistas que se presentarán en el Concierto con los Pobres",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-artistas-concierto-pobres",
-   "d": "2026-12-05T14:35:45.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/72016529-49bc-40e2-bece-80ddbde07807",
-   "r": "El Papa destacó la música como camino de solidaridad y encuentro durante la Navidad, al recibir a los artistas del séptimo Concierto con los Pobres, que se…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -172,56 +262,6 @@
    "r": "El 8 de diciembre a las 16:00 horas se encenderán las luces de la IX Exposición Internacional «100 Pesebres» en el Vaticano, que podrá visitarse gratuitamente…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy se celebra a San Sabas de Capadocia, el que hizo “brotar” santos en el desierto",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-5-de-diciembre-se-celebra-a-san-sabas-de-capadocia-el-que-hizo-brotar-santos-en-el-desierto",
-   "d": "2026-12-05T13:22:06.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/8203d441-2359-4757-a2a3-c67d04c62f39",
-   "r": "Como todos los años, hoy, 5 de diciembre, la Iglesia Católica recuerda la figura de San Sabas de Capadocia, célebre monje de la antigüedad, discípulo de San…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La Iglesia de Roma regala la Papa una cruz con la reliquia de San Felipe Neri",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/iglesia-roma-regala-al-papa-cruz-con-reliquia-de-san-felipe-neri.html",
-   "d": "2026-12-05T13:09:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-promotori-e-artisti-del-concerto-con-i-poveri-/1796470611868.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El cardenal vicario Reina se la ofreció a León XIV en nombre de la diócesis de la que es obispo, durante la audiencia vaticana con los promotores y artistas…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: Acercarse a los más necesitados es una forma concreta de vivir la Navidad",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-audiencia-participantes-concierto-para-los-pobres-navidad.html",
-   "d": "2026-12-05T11:36:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-promotori-e-artisti-del-concerto-con-i-poveri-/1796469423053.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La música «tiene el poder de unir a personas de distintos orígenes, idiomas y circunstancias, y de hacerlas sentir parte de una misma familia». Así lo afirmó…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Sant'Eligio, la parroquia \"en el centro del pueblo\" que espera de León XIV",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/sant-eligio-parroquia-romana-visita-pastoraln-papa-leon.html",
-   "d": "2026-12-05T10:49:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/05/6bztohqa.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El domingo 6 de diciembre, el Papa realizará su tercera visita pastoral a los suburbios orientales de Roma. Esta comunidad, es un punto de encuentro para…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Fidelidad y futuro: el Papa se reúne con los sacerdotes italianos",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-encuentro-san-pedro-12-diciembre-sacerdotes-italianos.html",
-   "d": "2026-12-05T10:28:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/02/19/2026-02-19-incontro-con-il-clero-della-diocesi-di-roma/1771500071781.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Como colofón de un encuentro de dos días, organizado por la Conferencia Episcopal Italiana (CEI) a partir de la tarde del 11 de diciembre en la Basílica Papal…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -230,46 +270,6 @@
    "d": "2026-12-05T03:52:54.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/EDJ-DIA1-00000001-150x150.jpg",
    "r": "La jornada inaugural se desarrolló en la Plaza de Armas de Quillón, frente a la Parroquia Inmaculada Concepción, donde se realizó el acto inaugural y la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Jennifer Hudson llevará esperanza al Concierto con los Pobres",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/jennifer-hudson-entrevista-concierto-con-los-pobres-leon-xiv.html",
-   "d": "2026-12-04T17:17:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/04/12/1796384222575.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Vaticano acogerá la séptima edición del Concierto con los Pobres en el Aula Pablo VI. Este año, la artista y actriz Jennifer Hudson, ganadora de numerosos…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Reflexionar sobre Santo Toribio para responder a los desafíos de nuestro tiempo",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-telegrama-gregoriana-jornada-santo-toribio.html",
-   "d": "2026-12-04T16:15:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/14/2026-11-14-viaggio-apostolico-in-peru---incontro-di-preghiera-co/1794702607928.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Telegrama del Papa León XIV, firmado por el cardenal secretario de Estado Pietro Parolin, con motivo de la jornada de estudio sobre la figura del conocido…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Concierto con los Pobres: música que devuelve la dignidad",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/concierto-pobres-jennifer-hudson-papa-leon-conferencia-prensa.html",
-   "d": "2026-12-04T15:56:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/04/41.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Presentada en la Oficina de Prensa de la Santa Sede la séptima edición del evento, que tendrá lugar el sábado 5 de diciembre a las 17:30 horas, en el Aula…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Episcopado colombiano: Un llamado a la defensa y promoción de la vida humana",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/episcopado-colombiano-hacer-de-colombia-una-casa-para-todos.html",
-   "d": "2026-12-04T15:43:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/07/12/AdobeStock_247199871.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Vivir el tiempo de Adviento con respeto, conversión y vigilancia porque recuerda «que quien viene y a quien esperamos es Jesucristo», es el núcleo del mensaje…"
   },
   {
    "src": "diocesis",
