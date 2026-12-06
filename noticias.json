@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T00:31:11.571Z",
+ "actualizado": "2026-12-06T08:06:08.431Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,36 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy se celebra a San Nicolás, patrono de los niños y ejemplo de generosidad",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-6-de-diciembre-se-celebra-a-san-nicolas-patrono-de-los-ninos-y-ejemplo-de-generosidad",
+   "d": "2026-12-06T05:03:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/c046b6c4-548a-4dd6-b0c1-332d351186b0",
+   "r": "Cada 6 de diciembre, la Iglesia celebra a San Nicolás de Bari, conocido también como ‘San Nicolás de Mira’ o simplemente ‘San Nicolás’, obispo del siglo IV,…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos el Segundo Domingo de Adviento 2026: “Él los bautizará con el Espíritu Santo”",
+   "u": "https://www.ewtnnews.com/es/mundo/segundo-domingo-de-adviento-y-todos-veran-la-salvacion-de-dios",
+   "d": "2026-12-06T05:01:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/3f1cdeeb-c8db-4b36-8da6-7d25e7b89939",
+   "r": "En este Segundo Domingo de Adviento, el Evangelio nos interpela radicalmente a través de la figura de Juan el Bautista: «A él acudían de toda la comarca de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Incidentes empañan la Peregrinación de la Esperanza en el Santuario de Coromoto, en Venezuela",
+   "u": "https://www.ewtnnews.com/es/mundo/america/peregrinacion-esperanza-caos-enfrentamientos-coromoto",
+   "d": "2026-12-06T00:23:09.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/21bf655a-93b4-45ea-b90e-6c18e647af16",
+   "r": "La peregrinación a Coromoto en Guanare estuvo marcada por denuncias de agresiones de grupos chavistas. El obispo Mons. Owaldo Araque pidió una renovación…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -200,36 +230,6 @@
    "d": "2026-12-05T03:52:54.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/EDJ-DIA1-00000001-150x150.jpg",
    "r": "La jornada inaugural se desarrolló en la Plaza de Armas de Quillón, frente a la Parroquia Inmaculada Concepción, donde se realizó el acto inaugural y la…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Los Ascoy presentan dos videoclips: una canción dedicada al Papa y otra que invita a confiar en Dios",
-   "u": "https://www.ewtnnews.com/es/mundo/america/ascoy-videoclips-papa-confiar-dios",
-   "d": "2026-12-05T02:05:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/4708484f-5243-4185-8859-26b29830a624",
-   "r": "El grupo lanzó “Por el Papa León”, una colaboración musical nacida en el contexto de la visita del Papa León al Perú, y “De lo demás se encarga Dios”, un tema…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hallan muerto a sacerdote malauí frente a una iglesia en Sudáfrica en un presunto ataque",
-   "u": "https://www.ewtnnews.com/es/mundo/muerto-sacerdote-malaui-sudafrica-ataque",
-   "d": "2026-12-05T01:30:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/af/images/aci-africa_nick_if20-south-africa-2026-12-01t185017_1796148108",
-   "r": "Las circunstancias que rodearon la muerte del sacerdote católico siguen siendo poco claras e investigaciones están en curso."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La Iglesia argentina celebra que el empresario Enrique Shaw será beatificado en abril de 2027",
-   "u": "https://www.ewtnnews.com/es/mundo/america/alegria-argentina-beatificacion-enrique-shaw",
-   "d": "2026-12-05T01:05:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/Enrique-Shaw-07072023",
-   "r": "La Iglesia en Argentina expresó su alegría ante el anuncio de la fecha de beatificación de Enrique Shaw, que se celebrará el próximo 17 de abril de 2027 en la…"
   },
   {
    "src": "vatican",
