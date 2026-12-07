@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T00:36:22.374Z",
+ "actualizado": "2026-12-07T08:53:31.137Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,26 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a San Ambrosio de Milán, modelo de predicador y quien bautizó a San Agustín",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-7-de-diciembre-se-celebra-a-san-ambrosio-de-milan-mentor-de-san-agustin-y-modelo-de-predicador",
+   "d": "2026-12-07T05:01:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/32c66f19-ec0c-4e86-a0d8-676689229d95",
+   "r": "Cada 7 de diciembre, la Iglesia universal celebra a San Ambrosio (ca.340-397), obispo de Milán, teólogo, Padre y Doctor de la Iglesia. Ambrosio fue hermano de…"
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Tres días de fe, servicio y fraternidad marcaron el Encuentro Diocesano de Jóvenes y Acólitos en Quillón",
+   "u": "https://diocesisdechillan.cl/tres-dias-de-fe-servicio-y-fraternidad-marcaron-el-encuentro-diocesano-de-jovenes-y-acolitos-en-quillon/",
+   "d": "2026-12-07T01:52:19.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-12.53.03-PM-150x150.jpeg",
+   "r": "La comuna de Quillón fue el punto de encuentro de jóvenes y acólitos de distintas comunidades de la Diócesis de Chillán, quienes participaron en el Encuentro…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -242,16 +262,6 @@
    "r": "La Fraternidad San Pío X ha rechazado una declaración de la Santa Sede que revoca las facultades sacerdotales de la sociedad para los sacramentos de la…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Cardenal Ouellet habla tras ser absuelto de acusaciones de abuso: “Fue humillante”",
-   "u": "https://www.ewtnnews.com/es/mundo/cardenal-ouellet-absuelto-abuso-humillante",
-   "d": "2026-12-05T17:15:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/fd7fd856-bb3e-4dab-ad1d-4689f7d7ce25",
-   "r": "“No debe sorprender demasiado” que quien sigue a Cristo sea “invitado a compartir algo de su dolor”, señaló el prelado canadiense."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -350,16 +360,6 @@
    "d": "2026-11-26T13:11:00.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/11/parroquia-cristo-rey-san-nicolas_fiesta-patronal-de-cristo-rey_02-225x300.jpg",
    "r": "Con multitudinaria peregrinación, concierto, confirmaciones y nueve días de encuentros comunitarios, la Parroquia Cristo Rey de San Nicolás celebró su Fiesta…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Parroquia Virgen del Carmen comparte un tiempo de encuentro, fe y vida comunitaria",
-   "u": "https://diocesisdechillan.cl/parroquia-virgen-del-carmen-comparte-un-tiempo-de-encuentro-fe-y-vida-comunitaria/",
-   "d": "2026-11-26T13:08:50.000Z",
-   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/11/parroquia-virgen-del-carmen-chillan_parroquia-virgen-del-carmen-comparte-un_02-300x300.jpg",
-   "r": "La comunidad parroquial recibió la visita de su obispo, celebró los sacramentos y participó en diversas actividades de oración y encuentro fraterno. The post…"
   }
  ]
 }
