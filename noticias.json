@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T08:53:31.137Z",
+ "actualizado": "2026-12-07T23:14:05.461Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -25,11 +25,241 @@
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Hoy celebramos a San Ambrosio de Milán, modelo de predicador y quien bautizó a San Agustín",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-7-de-diciembre-se-celebra-a-san-ambrosio-de-milan-mentor-de-san-agustin-y-modelo-de-predicador",
-   "d": "2026-12-07T05:01:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/32c66f19-ec0c-4e86-a0d8-676689229d95",
-   "r": "Cada 7 de diciembre, la Iglesia universal celebra a San Ambrosio (ca.340-397), obispo de Milán, teólogo, Padre y Doctor de la Iglesia. Ambrosio fue hermano de…"
+   "t": "Sacerdote mexicano detalla cómo fue el ataque que sufrió con drones cargados de explosivos",
+   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-mexicano-ataque-drones-explosivos",
+   "d": "2026-12-07T22:35:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/476f75fd-f89a-4537-9393-0a733433e803",
+   "r": "El sacerdote mexicano Filiberto Velázquez sobrevivió a un ataque con drones cargados de explosivos mientras se encontraba con una familia en la sierra del…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "7 datos que deberías saber sobre la Inmaculada Concepción",
+   "u": "https://www.ewtnnews.com/es/mundo/7-datos-interesantes-sobre-la-inmaculada-concepcion",
+   "d": "2026-12-07T22:11:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/inmaculada-concepcion-06122023",
+   "r": "Cada 8 de diciembre la Iglesia Católica celebra la Solemnidad de la Inmaculada Concepción, doctrina de origen apostólico que fue proclamada como dogma en 1854…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Un signo de fe y esperanza: la Virgen del Carmen será entronizada en la Antártida",
+   "u": "https://www.ewtnnews.com/es/mundo/america/fe-esperanza-virgen-carmen-antartida",
+   "d": "2026-12-07T21:30:15.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/4c5cd333-cbe6-4ad9-bfb1-0e1b9ac5fb46",
+   "r": "La artista chilena Francisca Claro realizó el mosaico de la Virgen del Carmen que será entronizado en la Antártida. La imagen ayudará “a sentirse más cerca” a…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "FOTOS: El Vaticano enciende su árbol de Navidad e inaugura su pesebre",
+   "u": "https://www.ewtnnews.com/es/vaticano/encienden-arbol-navidad-pesebre-vaticano",
+   "d": "2026-12-07T20:34:42.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/e08307cd-f943-4b64-b015-1cd1494cca86",
+   "r": "La ceremonia comenzó a oscuras y fue presidida por la hermana Raffaella Petrini, presidenta de la Gobernación del Estado de la Ciudad del Vaticano."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Una multitud participa en la procesión de las antorchas en el Santuario de Lourdes por la Inmaculada",
+   "u": "https://www.ewtnnews.com/es/mundo/procesion-antorchas-santuario-lourdes-inmaculada",
+   "d": "2026-12-07T20:00:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/virgen-de-lourdes-daniel-ibanez-ewtn-news-17052025-1747534974",
+   "r": "En una de las apariciones, la Virgen dijo: “Yo soy la Inmaculada Concepción”."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Notre Dame inaugura seis vidrieras sobre Pentecostés en medio de la polémica por su estilo moderno",
+   "u": "https://www.ewtnnews.com/es/mundo/notre-dame-vidrieras-pentecostes-polemica",
+   "d": "2026-12-07T18:30:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Notre-Dame-Shutterstock-070726_guqufg",
+   "r": "Aunque el Arzobispado de París respaldó las nuevas vidrieras cuando se dio a conocer el proyecto en 2024, estos nuevos diseños de estilo contemporáneo han…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV agradeció a Argentina por el esfuerzo en la realización de su visita apostólica",
+   "u": "https://www.ewtnnews.com/es/mundo/papa-leon-xiv-carta-visita-apostolica-argentina",
+   "d": "2026-12-07T18:17:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/WhatsApp_Image_2026-11-11_at_07.34.22_ukhuhb",
+   "r": "A un mes de su visita apostólica, la Iglesia en Argentina y las autoridades de gobierno recibieron cartas del Papa León XIV, quien les agradeció por el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV recibe al nuevo embajador de Austria con sus cartas credenciales",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-embajador-austria-credenciales",
+   "d": "2026-12-07T17:42:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/00f183fa-2375-496c-97ba-dd3bf327ea1a",
+   "r": "Los nuevos embajadores presentan sus credenciales al Papa que, como jefe de Estado, las recibe para que puedan dar inicio a su misión diplomática."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV crea la primera diócesis católica en Nepal",
+   "u": "https://www.ewtnnews.com/es/mundo/asia/papa-leon-xiv-crea-primera-diocesis-catolica-en-nepal",
+   "d": "2026-12-07T17:10:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/86716d06-9fb3-48cd-8843-8ed28469c2d6",
+   "r": "El país sin litoral del sur de Asia tiene aproximadamente 8.000 católicos, alrededor del 0,02% de la población."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Inaugurados el pesebre y el árbol de Navidad en la Plaza de San Pedro",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/inaugurados-pesebre-y-arbol-de-navidad-en-el-vaticano.html",
+   "d": "2026-12-07T16:54:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/07/inaugurazione-del-presepe-e-illuminazione-dell-albero-di-natale-17.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La tradicional ceremonia se transmitió en directo desde el Vaticano en conexión con Gubbio para el encendido simultáneo del árbol de Navidad más grande del…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Diócesis colombianas de Apartadó y Sincelejo niegan que sus obispos hayan sido arrestados",
+   "u": "https://www.ewtnnews.com/es/mundo/america/diocesis-colombianas-de-apartado-y-sincelejo-niegan-arresto-de-sus-obispos",
+   "d": "2026-12-07T16:15:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/af0f2075-502d-4875-b798-a47b5892ac7a",
+   "r": "Ambas diócesis emitieron sus comunicados luego que el periodista Juan Pablo Barrientos informara que los obispos habían sido sancionados por incumplir una…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "De Zagreb a Liubliana, gran expectación y alegría por la visita del Papa",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/papa-leon-viaje-croacia-eslovenia-alegria-iglesia.html",
+   "d": "2026-12-07T16:04:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/18/2026-11-18-udienza-generale/1794994959456.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Tras el anuncio del séptimo viaje apostólico de León XIV a Croacia y Eslovenia, los obispos de ambos países expresaron su gratitud al Pontífice, cuya llegada…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Mauritania, la Iglesia es semilla de paz y diálogo",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/mauritania-nuncio-aniversario-santa-sede-iglesia-dialogo-homilia.html",
+   "d": "2026-12-07T15:16:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/03/23.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En la catedral de la capital, Nuakchot, tuvo lugar este domingo 6 de diciembre una celebración con motivo de tres importantes acontecimientos: los 60 años de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: Se viola el derecho humanitario y los civiles pagan el precio más alto",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/mensaje-papa-conferencia-la-humanidad-en-la-guerra-aman.html",
+   "d": "2026-12-07T15:10:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/07/09/1796631416156.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En un mensaje dirigido a los participantes de la conferencia de alto nivel «Preservar la humanidad en la guerra», celebrada en Amán, el cardenal secretario de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispo confirma que dos cristianos fueron decapitados en Mozambique",
+   "u": "https://www.ewtnnews.com/es/mundo/africa/obispo-confirma-cristianos-decapitados-mozambique",
+   "d": "2026-12-07T14:52:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/0efdd00e-de2b-42c6-a49d-fcaca0872a4a",
+   "r": "El Obispo de Pemba (Mozambique), Mons. António Juliasse, confirmó a Ayuda a la Iglesia Necesitada que al menos dos cristianos fueron decapitados en Mozambique…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Artesanos del Silencio: Concierto de Navidad el 14 de diciembre con el Papa",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/artesanos-del-silencio-concierto-de-navidad-con-el-papa-14-dic.html",
+   "d": "2026-12-07T14:49:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2025/12/12/2025-12-12-concerto-di-natale-diretto-dal-maestro-riccardo-muti/1765560405449.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El lunes 14 de diciembre, a las 18:00 horas, en el Aula Pablo VI, tendrá lugar un concierto en honor a León XIV, ofrecido por la Academia Nacional de Santa…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Sudán del Sur: Obispo exhorta a proteger a los civiles y detener la violencia",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/sudan-del-sur-obispo-proteger-civiles-violencia-paz.html",
+   "d": "2026-12-07T14:43:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/07/bfss2.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En una serie de mensajes publicados con motivo del Adviento, monseñor Edward Hiiboro Kussala pide que se mantengan los combates alejados de las aldeas, las…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Uruguay en \"Modo León\": un encuentro para seguir contagiando la gran alegría por la visita del Papa",
+   "u": "https://www.ewtnnews.com/es/mundo/america/uruguay-modo-leon-visita-papa",
+   "d": "2026-12-07T14:33:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/261106_URU05_CELEBRATION_OF_VESPERS_WITH_BISHOPS_PRIESTS_DEACONS_CONSECRATED_MEN_AND_WOMEN_AND_SEMINARIANS_AT_THE_METROPOLITAN_CATHEDRAL_OF_THE_IMMACULATE_CONCEPTION_AND_SAINTS_PHILIP_AND_JAMES_Daniel_Iba%CC%81n%CC%83ez_21_zjbmcc",
+   "r": "Uruguay sigue en \"Modo León\": tras la visita del Papa, la Iglesia Católica invita a los fieles a compartir una jornada para \"agradecer a Dios por todo lo…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Toribio de Mogrovejo: un pastor visionario",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/toribio-de-mogrovejo-un-pastor-visionario.html",
+   "d": "2026-12-07T13:05:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/04/toribio-de-mogrovejo.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Defendió los derechos de las poblaciones indígenas, supo aprovechar las oportunidades tecnológicas de su tiempo para la evangelización y logró conjugar el…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Premio Zayed, Ravasi: la fraternidad es construir armonía en la diversidad",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/premio-zayed-vaticano-ravasi-fraternidad-humana.html",
+   "d": "2026-12-07T12:44:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-comitato-del-premio-zayed-per-la-fraternita--umana/1796468511899.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Son 380, provenientes de más de 92 países, las candidaturas al Premio Zayed a la Fraternidad Humana 2027, cuyo jurado se encuentra reunido en Roma. El…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: El pesebre y el árbol de Navidad, memoria de fe que guía a la sociedad",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-el-pesebre-y-el-arbol-de-navidad-memoria-de-fe-que-gui.html",
+   "d": "2026-12-07T12:10:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-delegazione-dei-donatori-dell-albero-di-natale-e-del-/1796642221182.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa recibe en audiencia a los donantes de los símbolos navideños de la Plaza de San Pedro, que se inauguran hoy, 7 de diciembre, y del pesebre ubicado en…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Sudamérica: una alianza entre pueblos indígenas para defender la naturaleza",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/sudamerica-una-alianza-entre-pueblos-indigenas-para-defender.html",
+   "d": "2026-12-07T11:23:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/03/23/1796335944496.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Cinco pueblos indígenas de la región latinoamericana unen sus fuerzas para defender los bosques, la biodiversidad y los territorios ancestrales. Un desafío…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV a tres colegios pontificios: Con oración y estudio, la misión es fecunda",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-a-tres-colegios-pontificios-con-oracion-y-estudio.html",
+   "d": "2026-12-07T11:05:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-comunita--dei-pontifici-collegi-irlandese--scozzese-e/1796639810742.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Esta mañana el Santo Padre se reunió en la Sala Clementina con la Comunidad de los Colegios Pontificios de Irlanda, Escocia y Beda, a cuyos miembros les…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa León XIV visitará Croacia y Eslovenia en mayo de 2027",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-leon-xiv-visitara-croacia-y-eslovenia-en-mayo-de-2027.html",
+   "d": "2026-12-07T11:05:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/06/2026-11-06-viaggio-apostolico-in-uruguay--argentina-e-peru---par/1793945698288.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La Oficina de Prensa de la Santa Sede dio a conocer que, “aceptando la invitación de los Jefes de Estado y las Autoridades eclesiásticas de los respectivos…"
   },
   {
    "src": "diocesis",
@@ -42,16 +272,6 @@
    "r": "La comuna de Quillón fue el punto de encuentro de jóvenes y acólitos de distintas comunidades de la Diócesis de Chillán, quienes participaron en el Encuentro…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hombres armados matan a al menos 80 personas, la mayoría cristianos, en el estado de Plateau, Nigeria",
-   "u": "https://www.ewtnnews.com/es/mundo/africa/armados-matan-cristianos-plateau-nigeria",
-   "d": "2026-12-07T00:16:16.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/NigeriaAttacks083126_vhdjuq",
-   "r": "Líderes locales aseguran que al menos 80 personas, la mayoría de ellas cristianas, fueron asesinadas durante tres días de ataques contra aldeas del pueblo…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -60,226 +280,6 @@
    "d": "2026-12-06T20:31:24.000Z",
    "img": "",
    "r": "Con el propósito de preparar a la comunidad para celebrar la solemnidad de la Inmaculada Concepción, la Parroquia Nuestra Señora del Tránsito de Pinto…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Papa León XIV visita una parroquia de Roma: “La conversión es ante todo un don que nos da esperanza”",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-conversion-esperanza",
-   "d": "2026-12-06T19:55:02.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/c6261bf4-9522-4c31-8806-c474789a8dca",
-   "r": "Durante su visita a la parroquia de San Eligio, en Roma, el Papa reflexionó sobre la conversión, la esperanza y la misión de la Iglesia de acompañar a quienes…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León a los niños: Todos tenemos que aprender a trabajar por la paz",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-san-eligio-adviento-jovenes-consejo-ancianos.html",
-   "d": "2026-12-06T17:38:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-visita-pastorale-alla-parrocchia-di-sant-eligio-a-ovi/1796572314837.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En el marco de sus visitas pastorales a las parroquias de la Diócesis de Roma durante el Adviento, el Papa visita la parroquia de Sant’Eligio, en el este de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa llama a caminar juntos para hacer florecer los desiertos de la ciudad",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/homilia-leon-xiv-visita-pastoral-sant-eligio-santa-misa-6-dic-26.html",
-   "d": "2026-12-06T16:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-visita-pastorale-alla-parrocchia-di-sant-eligio-a-ovi/1796573518500.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En su tercera visita pastoral a una parroquia de la Diócesis de Roma durante el Adviento, León XIV se encuentra con la comunidad de Sant’Eligio, entre…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV pide proteger a los civiles en Ucrania y una respuesta urgente para Gaza",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-civiles-ucrania-gaza",
-   "d": "2026-12-06T14:12:56.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/b8cdb502-1267-4508-8d7d-c3d247bba0d6",
-   "r": "El Papa volvió a pedir el fin de la violencia contra la población civil en Ucrania y reclamó una respuesta humanitaria urgente para los habitantes de la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Belén se prepara para seguir llevando esperanza al mundo en Navidad",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/belen-se-prepara-para-la-navidad.html",
-   "d": "2026-12-06T14:06:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/05/21/1796501029676.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La ceremonia de encendido del árbol de Navidad en la Plaza del Pesebre, celebrada ayer, 5 de diciembre, dio inicio a las festividades navideñas en la ciudad…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Papa León XIV: \"Preparar el camino del Señor significa reconocernos por lo que somos\"",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-camino-senor",
-   "d": "2026-12-06T13:17:36.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/85be4ecf-06b6-42b2-ae35-7fa0e25bd7d9",
-   "r": "En el Ángelus de este domingo, el Pontífice invitó a vivir el Adviento desde la humildad y a reconocer cuánto necesitamos a Cristo."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: Ningún motivo puede justificar la violencia contra la población civil",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/llamamientos-leon-xiv-angelus-6-dic-26-ucrania-gaza-guerra-paz.html",
-   "d": "2026-12-06T11:47:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-angelus-/1796555514164.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Tras concluir la oración mariana del Ángelus, León XIV pronuncia un llamamiento para que se depongan las armas en los frentes de ambos países, y pide que se…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV en el Ángelus: Jesucristo es el comienzo de una nueva historia",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-angelus-6-dic-26-segundo-domingo-adviento.html",
-   "d": "2026-12-06T11:20:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-angelus-/1796555517602.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En el Ángelus del segundo domingo de Adviento, el Papa recuerda la espera de paz, justicia y amor que habita en el corazón de cada persona. La invitación es a…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La misericordia de la mirada, el arte que se convierte en caridad",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/parolin-muestra-americo-ciani-palazzo-cancelleria-roma.html",
-   "d": "2026-12-06T08:56:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/06/mostra-ciani-palazzo-della-cancelleria-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El cardenal secretario de Estado, Pietro Parolin, visitó ayer, 5 de diciembre, en el Palacio de la Cancillería, en Roma, la exposición \"La misericordia de la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cumbre de los Nobel de la Paz: detener el uso militar de la inteligencia artificial",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/cumbre-premios-nobel-roma-inteligencia-artificial.html",
-   "d": "2026-12-06T08:43:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/05/1000272886.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Concluyó el 4 de diciembre, en el Auditorio de la Conciliación de Roma, la vigésima edición del \"World Summit of Nobel Peace Laureates\". En su declaración…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Preparemos el camino del Señor",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/preparemos-el-camino-del-senor-adviento.html",
-   "d": "2026-12-06T08:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/12/04/Seconda-domenica.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "\"Yo los he bautizado a ustedes con agua, pero él los bautizará con el Espíritu Santo\" (Marcos 1, 8) Leer todo"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy se celebra a San Nicolás, patrono de los niños y ejemplo de generosidad",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-6-de-diciembre-se-celebra-a-san-nicolas-patrono-de-los-ninos-y-ejemplo-de-generosidad",
-   "d": "2026-12-06T05:03:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/c046b6c4-548a-4dd6-b0c1-332d351186b0",
-   "r": "Cada 6 de diciembre, la Iglesia celebra a San Nicolás de Bari, conocido también como ‘San Nicolás de Mira’ o simplemente ‘San Nicolás’, obispo del siglo IV,…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy celebramos el Segundo Domingo de Adviento 2026: “Él los bautizará con el Espíritu Santo”",
-   "u": "https://www.ewtnnews.com/es/mundo/segundo-domingo-de-adviento-y-todos-veran-la-salvacion-de-dios",
-   "d": "2026-12-06T05:01:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/3f1cdeeb-c8db-4b36-8da6-7d25e7b89939",
-   "r": "En este Segundo Domingo de Adviento, el Evangelio nos interpela radicalmente a través de la figura de Juan el Bautista: «A él acudían de toda la comarca de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Incidentes empañan la Peregrinación de la Esperanza en el Santuario de Coromoto, en Venezuela",
-   "u": "https://www.ewtnnews.com/es/mundo/america/peregrinacion-esperanza-caos-enfrentamientos-coromoto",
-   "d": "2026-12-06T00:23:09.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/21bf655a-93b4-45ea-b90e-6c18e647af16",
-   "r": "La peregrinación a Coromoto en Guanare estuvo marcada por denuncias de agresiones de grupos chavistas. El obispo Mons. Owaldo Araque pidió una renovación…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "8 formas de vivir el Adviento como un tiempo de gracia",
-   "u": "https://www.ewtnnews.com/es/mundo/america/8-formas-de-vivir-el-adviento-2023-como-un-tiempo-de-gracia",
-   "d": "2026-12-05T22:22:47.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/8-formas-de-vivir-el-adviento-30112023",
-   "r": "Te traemos ocho claves para vivir un Adviento con los ojos y el corazón puestos en el verdadero centro de este tiempo de preparación: Jesús."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La belleza de la Navidad y de la música: el Papa León disfruta del Concierto con los Pobres",
-   "u": "https://www.ewtnnews.com/es/vaticano/navidad-papa-leon-concierto-pobres",
-   "d": "2026-12-05T21:00:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/cc64cd59-d3c9-49bc-a1d6-aaf3de9e5b9d",
-   "r": "Al dirigirse a la audiencia presente, el Pontífice expresó su alegría por volver a asistir al concierto, que este año llegó a su séptima edición."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Fallece víctima del dengue el P. Simeón Gonzales Cruzado, sacerdote y amigo del Papa León XIV",
-   "u": "https://www.ewtnnews.com/es/mundo/fallece-dengue-simeon-gonzales-cruzado",
-   "d": "2026-12-05T20:46:39.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ae74c23b-87a2-490f-bd93-a50a64af60f2",
-   "r": "El vicario de Lambayeque murió el 4 de diciembre. Compartió años de trabajo pastoral con Robert Prevost en Chiclayo y dedicó buena parte de su ministerio a la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La Santa Sede ante la OEA: La libertad religiosa, fundamento de la democracia",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/oea-santa-sede-libertad-religiosa-democracia-derechos-humanos.html",
-   "d": "2026-12-05T18:47:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2022/08/16/22/1660682252313.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En su intervención en Washington, durante la sesión del Consejo Permanente de la Organización de los Estados Americanos, monseñor Juan Antonio Cruz Serrano ha…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: La belleza y la música no tienen jerarquías, se ofrece a todos por igual",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-concierto-de-navidad-con-los-pobres-aula-pablo-sexto.html",
-   "d": "2026-12-05T18:29:18.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-concerto-con-i-poveri/1796491922949.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Al finalizar el \"Concierto con los Pobres\", León XIV recordó el valor de la música, que \"no se compra ni se conquista\", no hace distinciones y, a menudo,…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Fraternidad San Pío X rechaza la decisión que declara inválidos sus confesiones y matrimonios",
-   "u": "https://www.ewtnnews.com/es/vaticano/fraternidad-rechaza-confesiones-matrimonios-invalidos",
-   "d": "2026-12-05T18:00:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/obispos-1783343714_cut1ss",
-   "r": "La Fraternidad San Pío X ha rechazado una declaración de la Santa Sede que revoca las facultades sacerdotales de la sociedad para los sacramentos de la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Desde el reverso de la historia, donde Dios ya está presente",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/desde-el-reverso-de-la-historia-cardenal-castillo-mattasoglio.html",
-   "d": "2026-12-05T17:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/05/2026-12-05-cardenal-carlos-castillo-mattasoglio-arzobispo-de-lima.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Las raíces latinoamericanas del pontificado de León XIV y el desafío de regenerar lo humano en una civilización que corre el riesgo de olvidar el sentido de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "\"100 Pesebres\" se inaugura en la solemnidad de la Inmaculada Concepción",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/solemnidad-inmaculada-concepcion-vaticano-inauguran-100-pesebres.html",
-   "d": "2026-12-05T13:55:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2024/12/08/2024-12-08-inaugurazione-100-presepi-/1733677984493.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El 8 de diciembre a las 16:00 horas se encenderán las luces de la IX Exposición Internacional «100 Pesebres» en el Vaticano, que podrá visitarse gratuitamente…"
   },
   {
    "src": "diocesis",
