@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T18:11:30.973Z",
+ "actualizado": "2026-12-07T00:36:22.374Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,36 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hombres armados matan a al menos 80 personas, la mayoría cristianos, en el estado de Plateau, Nigeria",
+   "u": "https://www.ewtnnews.com/es/mundo/africa/armados-matan-cristianos-plateau-nigeria",
+   "d": "2026-12-07T00:16:16.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/NigeriaAttacks083126_vhdjuq",
+   "r": "Líderes locales aseguran que al menos 80 personas, la mayoría de ellas cristianas, fueron asesinadas durante tres días de ataques contra aldeas del pueblo…"
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Parroquia Nuestra Señora del Tránsito de Pinto invita a concierto dedicado a la Virgen María",
+   "u": "https://diocesisdechillan.cl/la-comunidad-de-pinto-esta-invitado-a-vivir-un-hermoso-momento-de-oracion-y-musica-en-honor-a-la-virgen-maria/",
+   "d": "2026-12-06T20:31:24.000Z",
+   "img": "",
+   "r": "Con el propósito de preparar a la comunidad para celebrar la solemnidad de la Inmaculada Concepción, la Parroquia Nuestra Señora del Tránsito de Pinto…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Papa León XIV visita una parroquia de Roma: “La conversión es ante todo un don que nos da esperanza”",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-conversion-esperanza",
+   "d": "2026-12-06T19:55:02.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/c6261bf4-9522-4c31-8806-c474789a8dca",
+   "r": "Durante su visita a la parroquia de San Eligio, en Roma, el Papa reflexionó sobre la conversión, la esperanza y la misión de la Iglesia de acompañar a quienes…"
+  },
   {
    "src": "vatican",
    "fuente": "Vatican News",
@@ -55,7 +85,7 @@
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
-   "t": "Belén se prepara para la Navidad para de seguir \"llevando esperanza al mundo\"",
+   "t": "Belén se prepara para seguir llevando esperanza al mundo en Navidad",
    "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/belen-se-prepara-para-la-navidad.html",
    "d": "2026-12-06T14:06:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/05/21/1796501029676.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
@@ -232,26 +262,6 @@
    "r": "Las raíces latinoamericanas del pontificado de León XIV y el desafío de regenerar lo humano en una civilización que corre el riesgo de olvidar el sentido de…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Gobernadora mexicana de Morelos pide a sacerdotes evitar temas políticos",
-   "u": "https://www.ewtnnews.com/es/mundo/america/gobernadora-morelos-sacerdotes-temas-politicos",
-   "d": "2026-12-05T16:30:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/d8716f9f-b75e-4c76-bed5-46bae5e57739",
-   "r": "La gobernadora de Morelos (México), Margarita González Saravia, afirmó que los sacerdotes no deberían involucrarse en política, tras las declaraciones del…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Jim Caviezel sobre su papel de Herodes en Zero A.D.: “Es la película más provida que se ha hecho”",
-   "u": "https://www.ewtnnews.com/es/mundo/america/caviezel-herodes-zero-ad-provida",
-   "d": "2026-12-05T15:45:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/1658cef7-b232-4638-aec6-10ae90b76a95",
-   "r": "El actor que interpretó a Jesús en “La Pasión de Cristo” encarna ahora al rey que ordenó perseguir al Niño Jesús."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -350,16 +360,6 @@
    "d": "2026-11-26T13:08:50.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/11/parroquia-virgen-del-carmen-chillan_parroquia-virgen-del-carmen-comparte-un_02-300x300.jpg",
    "r": "La comunidad parroquial recibió la visita de su obispo, celebró los sacramentos y participó en diversas actividades de oración y encuentro fraterno. The post…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Diócesis de Chillán informa nuevos nombramientos en las Fundaciones Educacionales del Obispado",
-   "u": "https://diocesisdechillan.cl/diocesis-de-chillan-informa-nuevos-nombramientos-en-las-fundaciones-educacionales-del-obispado/",
-   "d": "2026-11-23T18:28:55.000Z",
-   "img": "",
-   "r": "La Vicaría para la Educación de la Diócesis de San Bartolomé de Chillán informó la renovación de los directorios de cinco Fundaciones Educacionales del…"
   }
  ]
 }
