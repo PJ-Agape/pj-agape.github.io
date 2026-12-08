@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-06": {
-   "titulo": "2.º domingo de Adviento",
-   "cita": "Mc 1,1-8",
-   "frase": "Preparen el camino del Señor, allanen sus senderos.",
-   "reflexion": "pe-YqYsHfwU",
-   "video": "7IbGGsmstws"
-  },
   "2026-12-07": {
    "titulo": "Lunes de la 2.ª semana de Adviento",
    "cita": "Lc 5,17-26",
@@ -18,7 +11,8 @@
   "2026-12-08": {
    "titulo": "La Inmaculada Concepción de la Virgen María",
    "cita": "Lc 1,26-38",
-   "frase": "Alégrate, llena de gracia, el Señor está contigo."
+   "frase": "Alégrate, llena de gracia, el Señor está contigo.",
+   "video": "osTlB82mEAg"
   },
   "2026-12-09": {
    "titulo": "Miércoles de la 2.ª semana de Adviento",
@@ -59,6 +53,11 @@
    "titulo": "Miércoles de la 3.ª semana de Adviento",
    "cita": "Lc 7,19-23",
    "frase": "¡Y feliz aquel para quien yo no sea motivo de tropiezo!"
+  },
+  "2026-12-17": {
+   "titulo": "Feria de Adviento: Semana antes de Navidad (17 dic.)",
+   "cita": "Mt 1,1-17",
+   "frase": "Jacob fue padre de José, el esposo de María, de la cual nació Jesús, que es llamado Cristo."
   }
  }
 }
