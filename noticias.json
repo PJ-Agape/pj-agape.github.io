@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T11:13:44.055Z",
+ "actualizado": "2026-12-08T23:45:34.405Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -25,11 +25,171 @@
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Este es el milagro por el que la Inmaculada es patrona de España y su Infantería",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/este-es-el-milagro-por-el-que-la-inmaculada-es-patrona-de-espana-y-su-infanteria",
-   "d": "2026-12-08T09:42:50.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/bartolome-esteban-perez-murillo-021-1765204227",
-   "r": "En 1585 un milagro atribuido a la Inmaculada Concepción permitió la victoria de las tropas españolas en Empel. Si bien fue antes de la proclamación del dogma,…"
+   "t": "Uruguay evaluó el impacto de la visita de León XIV: \"¿Qué nos dejó como sociedad?\"",
+   "u": "https://www.ewtnnews.com/es/mundo/america/uruguay-impacto-visita-leon-xiv",
+   "d": "2026-12-08T22:06:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/8f922a0a-c21c-4a78-a5fe-f6bd1c2f73e6",
+   "r": "Este lunes se realizó en Montevideo el panel \"El paso de León XIV por Uruguay: ¿Qué nos dejó como sociedad?\", dedicado a reflexionar sobre la reciente visita…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Iglesia histórica de Río de Janeiro reabre después de diez años en el día de la Inmaculada Concepción",
+   "u": "https://www.ewtnnews.com/es/mundo/america/iglesia-historica-reabre-inmaculada-concepcion",
+   "d": "2026-12-08T21:21:38.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/2f397867-5fdf-4e0e-8766-404f814abae7",
+   "r": "La iglesia de la Venerable Orden Tercera de Nuestra Señora de la Concepción y Buena Muerte, en el centro de Río de Janeiro, vuelve a recibir a los fieles este…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispos franceses solicitan reconocer la dimensión religiosa del ataque terrorista de Niza de 2020",
+   "u": "https://www.ewtnnews.com/es/mundo/europa/obispos-franceses-piden-reconocer-la-dimension-religiosa-del-ataque-terrorista-de-niza-de-2020",
+   "d": "2026-12-08T20:17:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/7f1f38f7-fffc-46c7-9486-63057acc475a",
+   "r": "El atacante musulmán, condenado a cadena perpetua, ahora calificó su asesinato de fieles en la basílica católica como \"un error\". La Iglesia pidió que se…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispo pide que las guerras y ataques no marquen la Navidad de los colombianos",
+   "u": "https://www.ewtnnews.com/es/mundo/america/obispo-pide-que-guerras-no-marquen-navidad-de-colombia",
+   "d": "2026-12-08T18:48:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/7d8a4908-1a21-4a3d-82a6-905128822b1f",
+   "r": "El obispo pidió que la desescalada de los enfrentamientos permita a los habitantes \"gozar del derecho inalienable a la vida\", en especial los niños y…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV: hay odio y división, pero con Dios el mundo puede cambiar de verdad",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-100-pesebres-en-el-vaticano-plaza-san-pedro-belen.html",
+   "d": "2026-12-08T17:21:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/08/2026-12-08-mostra-100-presepi-in-vaticano/1796748742251.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Tras el acto de veneración a la Inmaculada en la Piazza di Spagna, el Papa regresó al Vaticano, deteniéndose primero bajo el Colonnato de San Pedro para…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Lourdes celebra la Inmaculada: María nos acompaña en el sufrimiento",
+   "u": "https://www.ewtnnews.com/es/mundo/lourdes-inmaculada-maria-acompana-sufrimiento",
+   "d": "2026-12-08T17:05:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/0c9f4ee7-fc84-4658-8a65-d3d34bca645e",
+   "r": "Este 8 de diciembre, Solemnidad de la Inmaculada Concepción, se celebró una Santa Misa internacional en la basílica de San Pío X, en el Santuario de Nuestra…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Concierto \"Entre la tierra y el cielo\" une a Athenas, Patricia Sosa y el Coro Polifónico Nacional",
+   "u": "https://www.ewtnnews.com/es/mundo/america/concierto-athenas-patricia-sosa-coro",
+   "d": "2026-12-08T16:44:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/92581c1b-48d1-4fb6-bd69-6ff104c1e80e",
+   "r": "El Palacio Libertad de la ciudad de Buenos Aires (Argentina) acogerá un concierto del Coro Polifónico Nacional titulado \"Entre la tierra y el cielo\", con…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV rinde homenaje a la Inmaculada y reza por la paz y los niños por nacer",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-inmaculada-paz-ninos",
+   "d": "2026-12-08T16:29:49.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/5f694795-29f5-4eec-8fc5-9647c88dcf95",
+   "r": "El Pontífice, recibido por el Cardenal vicario Baldo Reina y el alcalde de Roma, Roberto Gualtieri, depositó una corona de flores al pie del monumento de 12…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Gobernantes y políticos de España, Italia y América Latina celebran en redes la Inmaculada Concepción",
+   "u": "https://www.ewtnnews.com/es/mundo/politicos-felicitan-redes-inmaculada-concepcion",
+   "d": "2026-12-08T16:24:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/f9ae6a0e-6eca-42de-94b0-1ccad0092302",
+   "r": "Las felicitaciones de dirigentes españoles a la patrona de España y de la Infantería, el saludo de Giorgia Meloni y el mensaje de la Casa Rosada destacan…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Gaza, el padre Romanelli: el agua sucia lo destruye todo, ahora la emergencia es doble",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/gaza-el-padre-romanelli-el-agua-sucia-lo-destruye-todo.html",
+   "d": "2026-12-08T16:12:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/08/gaza.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La llegada del mal tiempo agrava la crisis humanitaria que se vive en la Franja. El párroco de la Sagrada Familia reitera el llamamiento del Papa del domingo…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa pide a la Virgen Inmaculada \"por el mundo que tanto necesita paz\"",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-pide-a-la-inmaculada-concepcion-por-el-mundo-igleisa.html",
+   "d": "2026-12-08T15:20:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/08/2026-12-08-piazza-di-spagna--omaggio-all-immacolata/1796744514758.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Santo Padre lleva ofrenda floral a la imagen de la Virgen Inmaculada en la Piazza di Spagna, de Roma, y suplica por la paz en el mundo: \"Acudimos a ti,…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "20.000 fieles celebran a la Virgen de Guadalupe con una procesión en Los Ángeles, Estados Unidos",
+   "u": "https://www.ewtnnews.com/es/mundo/america/fieles-celebran-virgen-guadalupe-procesion",
+   "d": "2026-12-08T14:50:58.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/a5730927-fe12-46c6-88e5-52fbb33d415c",
+   "r": "Alrededor de 20.000 fieles recorrieron las calles de Los Ángeles, en Estados Unidos, en una multitudinaria procesión para honrar a la Virgen de Guadalupe y a…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Deva Cassel, la Virgen María de Zero A.D., sigue los pasos de su madre Monica Bellucci, María Magdalena en La Pasión de Cristo",
+   "u": "https://www.ewtnnews.com/es/mundo/deva-cassel-maria-zero-ad-monica-bellucci",
+   "d": "2026-12-08T14:17:20.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/fd220623-48af-40df-9885-62ebfca93642",
+   "r": "Deva Cassel se preparó con lecturas, clases de teología y un retiro en silencio para interpretar a María en Zero A.D."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "P. Valentín Aparicio: \"Me gusta la palabra cruzada porque significa pelear por la cruz\"",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/valentin-aparicio-cruzada-pelear-cruz",
+   "d": "2026-12-08T14:01:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/e038a934-d723-47e4-9417-b830bef67ef2",
+   "r": "El P. Valentín Aparicio, vicerrector del Seminario de Toledo y misionero digital acaba de publicar La última cruzada, sobre el libro del profeta Daniel, el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "8 cosas que debes saber sobre la nueva película Zero A.D.: El Nacimiento de Cristo",
+   "u": "https://www.ewtnnews.com/es/mundo/america/pelicula-zero-ad-nacimiento-cristo",
+   "d": "2026-12-08T13:16:44.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/53136de3-ec87-4304-a96d-a2c17382eeb7",
+   "r": "La nueva película de Angel Studios explora los eventos dramáticos que rodearon el nacimiento de Jesús y el intento del Rey Herodes por eliminarlo."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ecuador: un deslizamiento de tierra causado por una inundación mata a cinco niños",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/ecuador-deslizamiento-tierra-inundacion-muerte-cinco-ninos.html",
+   "d": "2026-12-08T13:11:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/05/14/1796478740823.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Los niños quedaron sepultados dentro de su casa a raíz de la tragedia provocada por el fenómeno atmosférico «El Niño». Una situación que también ha sido…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ángelus del Papa: Que María nos ayude a liberarnos de lo que nos deshumaniza",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-angelus-8-diciembre-imnaculada-concepcion.html",
+   "d": "2026-12-08T11:15:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/08/2026-12-08-angelus/1796728311425.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "A la hora del Ángelus de hoy, 8 de diciembre, solemnidad de la Inmaculada Concepción de la Virgen María, León XIV instó a los fieles a plantearse que es lo…"
   },
   {
    "src": "vatican",
@@ -40,116 +200,6 @@
    "d": "2026-12-08T08:22:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/08/04/1796700738539.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Ante la emergencia provocada por las intensas lluvias e inundaciones en diversas regiones del Perú, el cardenal Carlos Castillo hizo un llamado a la…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El ADN del nicaragüense es mariano, dice el Cardenal Brenes en la Gritería a la Inmaculada",
-   "u": "https://www.ewtnnews.com/es/mundo/america/adn-nicaraguense-mariano-brenes-griteria",
-   "d": "2026-12-08T00:49:12.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/cardenal-leopoldo-jose-brenes-solorzano-1745331954",
-   "r": "La Gritería a la Purísima es una tradicional celebración en Nicaragua en honor a la Inmaculada que se realiza en la víspera del 8 de diciembre."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Dios no se cansa de consolarnos, afirma el obispo Báez de Nicaragua",
-   "u": "https://www.ewtnnews.com/es/mundo/america/dios-consolarnos-obispo-baez-nicaragua",
-   "d": "2026-12-07T23:17:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/9ef1d2d3-cc2e-4b1d-b35c-bea21295932b",
-   "r": "El obispo, exiliado desde 2019, recuerda la fiesta de la Gritería en Nicaragua: “¿Quién causa tanta alegría? La concepción de María”."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Sacerdote mexicano detalla cómo fue el ataque que sufrió con drones cargados de explosivos",
-   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-mexicano-ataque-drones-explosivos",
-   "d": "2026-12-07T22:35:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/476f75fd-f89a-4537-9393-0a733433e803",
-   "r": "El sacerdote mexicano Filiberto Velázquez sobrevivió a un ataque con drones cargados de explosivos mientras se encontraba con una familia en la sierra del…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "7 datos que deberías saber sobre la Inmaculada Concepción",
-   "u": "https://www.ewtnnews.com/es/mundo/7-datos-interesantes-sobre-la-inmaculada-concepcion",
-   "d": "2026-12-07T22:11:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/inmaculada-concepcion-06122023",
-   "r": "Cada 8 de diciembre la Iglesia Católica celebra la Solemnidad de la Inmaculada Concepción, doctrina de origen apostólico que fue proclamada como dogma en 1854…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Un signo de fe y esperanza: la Virgen del Carmen será entronizada en la Antártida",
-   "u": "https://www.ewtnnews.com/es/mundo/america/fe-esperanza-virgen-carmen-antartida",
-   "d": "2026-12-07T21:30:15.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/4c5cd333-cbe6-4ad9-bfb1-0e1b9ac5fb46",
-   "r": "La artista chilena Francisca Claro realizó el mosaico de la Virgen del Carmen que será entronizado en la Antártida. La imagen ayudará “a sentirse más cerca” a…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "FOTOS: El Vaticano enciende su árbol de Navidad e inaugura su pesebre",
-   "u": "https://www.ewtnnews.com/es/vaticano/encienden-arbol-navidad-pesebre-vaticano",
-   "d": "2026-12-07T20:34:42.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/e08307cd-f943-4b64-b015-1cd1494cca86",
-   "r": "La ceremonia comenzó a oscuras y fue presidida por la hermana Raffaella Petrini, presidenta de la Gobernación del Estado de la Ciudad del Vaticano."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Una multitud participa en la procesión de las antorchas en el Santuario de Lourdes por la Inmaculada",
-   "u": "https://www.ewtnnews.com/es/mundo/procesion-antorchas-santuario-lourdes-inmaculada",
-   "d": "2026-12-07T20:00:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/virgen-de-lourdes-daniel-ibanez-ewtn-news-17052025-1747534974",
-   "r": "En una de las apariciones, la Virgen dijo: “Yo soy la Inmaculada Concepción”."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Notre Dame inaugura seis vidrieras sobre Pentecostés en medio de la polémica por su estilo moderno",
-   "u": "https://www.ewtnnews.com/es/mundo/notre-dame-vidrieras-pentecostes-polemica",
-   "d": "2026-12-07T18:30:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/Notre-Dame-Shutterstock-070726_guqufg",
-   "r": "Aunque el Arzobispado de París respaldó las nuevas vidrieras cuando se dio a conocer el proyecto en 2024, estos nuevos diseños de estilo contemporáneo han…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV agradeció a Argentina por el esfuerzo en la realización de su visita apostólica",
-   "u": "https://www.ewtnnews.com/es/mundo/papa-leon-xiv-carta-visita-apostolica-argentina",
-   "d": "2026-12-07T18:17:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/WhatsApp_Image_2026-11-11_at_07.34.22_ukhuhb",
-   "r": "A un mes de su visita apostólica, la Iglesia en Argentina y las autoridades de gobierno recibieron cartas del Papa León XIV, quien les agradeció por el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV recibe al nuevo embajador de Austria con sus cartas credenciales",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-embajador-austria-credenciales",
-   "d": "2026-12-07T17:42:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/00f183fa-2375-496c-97ba-dd3bf327ea1a",
-   "r": "Los nuevos embajadores presentan sus credenciales al Papa que, como jefe de Estado, las recibe para que puedan dar inicio a su misión diplomática."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV crea la primera diócesis católica en Nepal",
-   "u": "https://www.ewtnnews.com/es/mundo/asia/papa-leon-xiv-crea-primera-diocesis-catolica-en-nepal",
-   "d": "2026-12-07T17:10:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/86716d06-9fb3-48cd-8843-8ed28469c2d6",
-   "r": "El país sin litoral del sur de Asia tiene aproximadamente 8.000 católicos, alrededor del 0,02% de la población."
   },
   {
    "src": "vatican",
@@ -210,56 +260,6 @@
    "d": "2026-12-07T14:43:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/07/bfss2.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En una serie de mensajes publicados con motivo del Adviento, monseñor Edward Hiiboro Kussala pide que se mantengan los combates alejados de las aldeas, las…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Toribio de Mogrovejo: un pastor visionario",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/toribio-de-mogrovejo-un-pastor-visionario.html",
-   "d": "2026-12-07T13:05:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/04/toribio-de-mogrovejo.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Defendió los derechos de las poblaciones indígenas, supo aprovechar las oportunidades tecnológicas de su tiempo para la evangelización y logró conjugar el…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Premio Zayed, Ravasi: la fraternidad es construir armonía en la diversidad",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/premio-zayed-vaticano-ravasi-fraternidad-humana.html",
-   "d": "2026-12-07T12:44:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-comitato-del-premio-zayed-per-la-fraternita--umana/1796468511899.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Son 380, provenientes de más de 92 países, las candidaturas al Premio Zayed a la Fraternidad Humana 2027, cuyo jurado se encuentra reunido en Roma. El…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: El pesebre y el árbol de Navidad, memoria de fe que guía a la sociedad",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-el-pesebre-y-el-arbol-de-navidad-memoria-de-fe-que-gui.html",
-   "d": "2026-12-07T12:10:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-delegazione-dei-donatori-dell-albero-di-natale-e-del-/1796642221182.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa recibe en audiencia a los donantes de los símbolos navideños de la Plaza de San Pedro, que se inauguran hoy, 7 de diciembre, y del pesebre ubicado en…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Sudamérica: una alianza entre pueblos indígenas para defender la naturaleza",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/sudamerica-una-alianza-entre-pueblos-indigenas-para-defender.html",
-   "d": "2026-12-07T11:23:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/03/23/1796335944496.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Cinco pueblos indígenas de la región latinoamericana unen sus fuerzas para defender los bosques, la biodiversidad y los territorios ancestrales. Un desafío…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV a tres colegios pontificios: Con oración y estudio, la misión es fecunda",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-a-tres-colegios-pontificios-con-oracion-y-estudio.html",
-   "d": "2026-12-07T11:05:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-comunita--dei-pontifici-collegi-irlandese--scozzese-e/1796639810742.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Esta mañana el Santo Padre se reunió en la Sala Clementina con la Comunidad de los Colegios Pontificios de Irlanda, Escocia y Beda, a cuyos miembros les…"
   },
   {
    "src": "diocesis",
