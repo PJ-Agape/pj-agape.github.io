@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T23:14:05.461Z",
+ "actualizado": "2026-12-08T11:13:44.055Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Este es el milagro por el que la Inmaculada es patrona de España y su Infantería",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/este-es-el-milagro-por-el-que-la-inmaculada-es-patrona-de-espana-y-su-infanteria",
+   "d": "2026-12-08T09:42:50.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/bartolome-esteban-perez-murillo-021-1765204227",
+   "r": "En 1585 un milagro atribuido a la Inmaculada Concepción permitió la victoria de las tropas españolas en Empel. Si bien fue antes de la proclamación del dogma,…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cardenal Castillo convoca campaña solidaria para familias afectadas por El Niño",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/cardenal-castillo-convoca-campana-solidaria-apoyar-damnificados.html",
+   "d": "2026-12-08T08:22:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/08/04/1796700738539.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Ante la emergencia provocada por las intensas lluvias e inundaciones en diversas regiones del Perú, el cardenal Carlos Castillo hizo un llamado a la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El ADN del nicaragüense es mariano, dice el Cardenal Brenes en la Gritería a la Inmaculada",
+   "u": "https://www.ewtnnews.com/es/mundo/america/adn-nicaraguense-mariano-brenes-griteria",
+   "d": "2026-12-08T00:49:12.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/cardenal-leopoldo-jose-brenes-solorzano-1745331954",
+   "r": "La Gritería a la Purísima es una tradicional celebración en Nicaragua en honor a la Inmaculada que se realiza en la víspera del 8 de diciembre."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Dios no se cansa de consolarnos, afirma el obispo Báez de Nicaragua",
+   "u": "https://www.ewtnnews.com/es/mundo/america/dios-consolarnos-obispo-baez-nicaragua",
+   "d": "2026-12-07T23:17:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/9ef1d2d3-cc2e-4b1d-b35c-bea21295932b",
+   "r": "El obispo, exiliado desde 2019, recuerda la fiesta de la Gritería en Nicaragua: “¿Quién causa tanta alegría? La concepción de María”."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -122,16 +162,6 @@
    "r": "La tradicional ceremonia se transmitió en directo desde el Vaticano en conexión con Gubbio para el encendido simultáneo del árbol de Navidad más grande del…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Diócesis colombianas de Apartadó y Sincelejo niegan que sus obispos hayan sido arrestados",
-   "u": "https://www.ewtnnews.com/es/mundo/america/diocesis-colombianas-de-apartado-y-sincelejo-niegan-arresto-de-sus-obispos",
-   "d": "2026-12-07T16:15:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/af0f2075-502d-4875-b798-a47b5892ac7a",
-   "r": "Ambas diócesis emitieron sus comunicados luego que el periodista Juan Pablo Barrientos informara que los obispos habían sido sancionados por incumplir una…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -162,16 +192,6 @@
    "r": "En un mensaje dirigido a los participantes de la conferencia de alto nivel «Preservar la humanidad en la guerra», celebrada en Amán, el cardenal secretario de…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispo confirma que dos cristianos fueron decapitados en Mozambique",
-   "u": "https://www.ewtnnews.com/es/mundo/africa/obispo-confirma-cristianos-decapitados-mozambique",
-   "d": "2026-12-07T14:52:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/0efdd00e-de2b-42c6-a49d-fcaca0872a4a",
-   "r": "El Obispo de Pemba (Mozambique), Mons. António Juliasse, confirmó a Ayuda a la Iglesia Necesitada que al menos dos cristianos fueron decapitados en Mozambique…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -190,16 +210,6 @@
    "d": "2026-12-07T14:43:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/07/bfss2.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En una serie de mensajes publicados con motivo del Adviento, monseñor Edward Hiiboro Kussala pide que se mantengan los combates alejados de las aldeas, las…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Uruguay en \"Modo León\": un encuentro para seguir contagiando la gran alegría por la visita del Papa",
-   "u": "https://www.ewtnnews.com/es/mundo/america/uruguay-modo-leon-visita-papa",
-   "d": "2026-12-07T14:33:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/261106_URU05_CELEBRATION_OF_VESPERS_WITH_BISHOPS_PRIESTS_DEACONS_CONSECRATED_MEN_AND_WOMEN_AND_SEMINARIANS_AT_THE_METROPOLITAN_CATHEDRAL_OF_THE_IMMACULATE_CONCEPTION_AND_SAINTS_PHILIP_AND_JAMES_Daniel_Iba%CC%81n%CC%83ez_21_zjbmcc",
-   "r": "Uruguay sigue en \"Modo León\": tras la visita del Papa, la Iglesia Católica invita a los fieles a compartir una jornada para \"agradecer a Dios por todo lo…"
   },
   {
    "src": "vatican",
@@ -250,16 +260,6 @@
    "d": "2026-12-07T11:05:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-comunita--dei-pontifici-collegi-irlandese--scozzese-e/1796639810742.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Esta mañana el Santo Padre se reunió en la Sala Clementina con la Comunidad de los Colegios Pontificios de Irlanda, Escocia y Beda, a cuyos miembros les…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa León XIV visitará Croacia y Eslovenia en mayo de 2027",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-leon-xiv-visitara-croacia-y-eslovenia-en-mayo-de-2027.html",
-   "d": "2026-12-07T11:05:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/06/2026-11-06-viaggio-apostolico-in-uruguay--argentina-e-peru---par/1793945698288.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La Oficina de Prensa de la Santa Sede dio a conocer que, “aceptando la invitación de los Jefes de Estado y las Autoridades eclesiásticas de los respectivos…"
   },
   {
    "src": "diocesis",
