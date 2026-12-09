@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T23:45:34.405Z",
+ "actualizado": "2026-12-09T11:56:22.266Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,156 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "A cena con los campeones, velada solidaria de Athletica Vaticana",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/cena-campeones-velada-solidaria-athletica-vaticana.html",
+   "d": "2026-12-09T11:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/09/athletica-vaticana-cena-palazzo-migliori-2.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Por iniciativa de la asociación deportiva pontificia, el día de la Inmaculada se renovó la experiencia de compartir entre las personas huéspedes de la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Arzobispos y líderes católicos firman una carta contra el reconocimiento de la IA como persona",
+   "u": "https://www.ewtnnews.com/es/mundo/america/arzobispos-carta-reconocimiento-ia-persona",
+   "d": "2026-12-09T11:20:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/2bff0db4-917b-4bb0-bc0f-151e4929af76",
+   "r": "Se han presentado recientemente propuestas para posiblemente otorgar personería legal a empresas dirigidas por IA, señala la declaración."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "«Aquí estoy», un modelo para todos los creyentes",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/aqui-estoy-un-modelo-para-todos-los-creyentes.html",
+   "d": "2026-12-09T11:19:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/03/06.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En colaboración con la Biblioteca Apostólica Vaticana, para vivir el tiempo de Adviento y de Navidad, Vatican News propone cada semana una obra maestra de las…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Sor Smerilli a los obispos de la CERNA: que la Iglesia sea semilla en el desierto",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/smerilli-a-los-obispos-de-la-cerna-que-la-iglesia-sea-semilla.html",
+   "d": "2026-12-09T10:48:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/07/whatsapp-image-2026-12-07-at-15-28-01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La prefecta del Dicasterio para el Servicio del Desarrollo Humano Integral participó en la clausura de la Asamblea del Episcopado Norteafricano, celebrada en…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispos irlandeses apoyan periodo de espera de tres días antes de un aborto: “Se han salvado vidas”",
+   "u": "https://www.ewtnnews.com/es/vida-y-familia/obispos-irlandeses-espera-aborto-vidas",
+   "d": "2026-12-09T10:35:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/imagespp/BebeAbortoInglaterra_130620",
+   "r": "Ante el propósito de modificar la ley y eliminar el periodo de reflexión, los prelados recordaron que esta disposición ha permitidoque muchas mujeres terminen…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Informe del Sipri: la carrera armamentística mueve 766.000 millones de dólares",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/carrera-armamentistica-mueve-766-millones-de-dolares.html",
+   "d": "2026-12-09T10:32:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2025/03/17/14/1742219589305.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Según el último informe, en 2025 los ingresos de las cien mayores empresas productoras de armamento alcanzaron la cifra récord de 766.000 millones de dólares,…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV consolidará en su segunda Navidad en el Vaticano tradiciones que habían caído en desuso",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-navidad-vaticano-tradiciones",
+   "d": "2026-12-09T10:16:06.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/a155f33e-e95d-47a0-9e0b-571a80016cc7",
+   "r": "Como el año pasado, el Papa celebrará Misa el día de Navidad, una ceremonia que los Papas habían dejado de presidir hace más de treinta años."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Papa León: El episcopado debe estar abierto con solicitud a la Iglesia Universal",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-el-episcopado-debe-estar-abierto-con-solicitud.html",
+   "d": "2026-12-09T10:12:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/09/2026-12-09-udienza-generale/1796810526041.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Santo Padre dedicó su catequesis de este miércoles al ministerio episcopal a partir del Decreto Christus Dominus, aprobado durante el Concilio Vaticano II.…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Argentina. Eduardo Eurnekian recibió el primer Premio Fratelium del mundo",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/eduardo-eurnekian-primer-premio-fratelium-del-mundo-fraternidad.html",
+   "d": "2026-12-09T10:07:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/09/jira-03.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La Pontificia Universidad Antonianum distinguió al fundador argentino de Corporación América con su máxima categoría, Grand Cru, en una ceremonia celebrada en…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: “Promover una humanidad mejor y alcanzar la paz universal”",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-derecho-paz-justicia.html",
+   "d": "2026-12-09T09:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/09/2026-12-09-delegazione-dell-istituto-internazionale-per-l-unific/1796806314806.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "“Un orden internacional justo y estable no puede surgir del mero equilibrio de poder ni de una lógica puramente tecnocrática”, reiteró León XIV durante la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a San Juan Diego, el vidente de la Virgen de Guadalupe",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-9-de-diciembre-se-celebra-a-san-juan-diego-el-vidente-de-la-virgen-de-guadalupe",
+   "d": "2026-12-09T05:22:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/4a489eca-da65-4e1b-a3c1-17b9f1c50623",
+   "r": "Cada 9 de diciembre, pocos días antes de celebrar la fiesta de Nuestra Señora de Guadalupe, recordamos a San Juan Diego Cuauhtlatoatzin (1474-1548), en cuyos…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy se celebra a Santa Narcisa de Jesús, la santa dedicada a la costura y la oración",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-9-de-diciembre-se-celebra-a-santa-narcisa-de-jesus-dedicada-a-la-costura-y-a-la-oracion",
+   "d": "2026-12-09T05:01:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/0de19f5f-1fb6-4544-9010-ba341bb71830",
+   "r": "Cada 9 de diciembre la Iglesia celebra la memoria de Santa Narcisa de Jesús, “Narcisita”, joven ecuatoriana, laica y catequista, integrante de la familia…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Comisión católica apela por ayuda urgente tras ataques que dejan 134 muertos en Nigeria",
+   "u": "https://www.ewtnnews.com/es/mundo/africa/comision-catolica-ayuda-nigeria",
+   "d": "2026-12-09T02:08:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/f3389eb3-1a39-4e7a-aeec-39c7d1efc34a",
+   "r": "Un nuevo informe emitido por la Iglesia Católica y otras agencias de emergencia y ayuda señaló que el impacto humanitario de los ataques es \"considerablemente…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Diócesis colombiana condena el asesinato cometido en el atrio de santuario de María Auxiliadora",
+   "u": "https://www.ewtnnews.com/es/mundo/america/colombia-diocesis-sonsonrionegro-asesinato-atrio-santuario-maria-auxiliadora",
+   "d": "2026-12-09T00:39:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/cruz-james-unsplash_230125_oklujf",
+   "r": "La Diócesis de Sonsón-Rionegro recordó que a nadie le es lícito acabar con la vida humana y exigió respetar los lugares de culto, adonde la gente acude para…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Soledad Pastorutti presentó una versión de \"Alma misionera\" con fines solidarios",
+   "u": "https://www.ewtnnews.com/es/mundo/america/soledad-pastorutti-alma-misionera-solidarios",
+   "d": "2026-12-08T23:27:00.000Z",
+   "img": "https://cdn1.ewtn.com/image/upload/db3457fe-a21b-40b2-858a-1988452a0bb1",
+   "r": "Argentina comienza a saborear los frutos de la visita apostólica del Papa León XIV: la reconocida cantante Soledad Pastorutti presentó una versión de la…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -72,46 +222,6 @@
    "r": "Tras el acto de veneración a la Inmaculada en la Piazza di Spagna, el Papa regresó al Vaticano, deteniéndose primero bajo el Colonnato de San Pedro para…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Lourdes celebra la Inmaculada: María nos acompaña en el sufrimiento",
-   "u": "https://www.ewtnnews.com/es/mundo/lourdes-inmaculada-maria-acompana-sufrimiento",
-   "d": "2026-12-08T17:05:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/0c9f4ee7-fc84-4658-8a65-d3d34bca645e",
-   "r": "Este 8 de diciembre, Solemnidad de la Inmaculada Concepción, se celebró una Santa Misa internacional en la basílica de San Pío X, en el Santuario de Nuestra…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Concierto \"Entre la tierra y el cielo\" une a Athenas, Patricia Sosa y el Coro Polifónico Nacional",
-   "u": "https://www.ewtnnews.com/es/mundo/america/concierto-athenas-patricia-sosa-coro",
-   "d": "2026-12-08T16:44:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/92581c1b-48d1-4fb6-bd69-6ff104c1e80e",
-   "r": "El Palacio Libertad de la ciudad de Buenos Aires (Argentina) acogerá un concierto del Coro Polifónico Nacional titulado \"Entre la tierra y el cielo\", con…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV rinde homenaje a la Inmaculada y reza por la paz y los niños por nacer",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-inmaculada-paz-ninos",
-   "d": "2026-12-08T16:29:49.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/5f694795-29f5-4eec-8fc5-9647c88dcf95",
-   "r": "El Pontífice, recibido por el Cardenal vicario Baldo Reina y el alcalde de Roma, Roberto Gualtieri, depositó una corona de flores al pie del monumento de 12…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Gobernantes y políticos de España, Italia y América Latina celebran en redes la Inmaculada Concepción",
-   "u": "https://www.ewtnnews.com/es/mundo/politicos-felicitan-redes-inmaculada-concepcion",
-   "d": "2026-12-08T16:24:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/f9ae6a0e-6eca-42de-94b0-1ccad0092302",
-   "r": "Las felicitaciones de dirigentes españoles a la patrona de España y de la Infantería, el saludo de Giorgia Meloni y el mensaje de la Casa Rosada destacan…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -132,46 +242,6 @@
    "r": "El Santo Padre lleva ofrenda floral a la imagen de la Virgen Inmaculada en la Piazza di Spagna, de Roma, y suplica por la paz en el mundo: \"Acudimos a ti,…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "20.000 fieles celebran a la Virgen de Guadalupe con una procesión en Los Ángeles, Estados Unidos",
-   "u": "https://www.ewtnnews.com/es/mundo/america/fieles-celebran-virgen-guadalupe-procesion",
-   "d": "2026-12-08T14:50:58.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/a5730927-fe12-46c6-88e5-52fbb33d415c",
-   "r": "Alrededor de 20.000 fieles recorrieron las calles de Los Ángeles, en Estados Unidos, en una multitudinaria procesión para honrar a la Virgen de Guadalupe y a…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Deva Cassel, la Virgen María de Zero A.D., sigue los pasos de su madre Monica Bellucci, María Magdalena en La Pasión de Cristo",
-   "u": "https://www.ewtnnews.com/es/mundo/deva-cassel-maria-zero-ad-monica-bellucci",
-   "d": "2026-12-08T14:17:20.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/fd220623-48af-40df-9885-62ebfca93642",
-   "r": "Deva Cassel se preparó con lecturas, clases de teología y un retiro en silencio para interpretar a María en Zero A.D."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "P. Valentín Aparicio: \"Me gusta la palabra cruzada porque significa pelear por la cruz\"",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/valentin-aparicio-cruzada-pelear-cruz",
-   "d": "2026-12-08T14:01:00.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/e038a934-d723-47e4-9417-b830bef67ef2",
-   "r": "El P. Valentín Aparicio, vicerrector del Seminario de Toledo y misionero digital acaba de publicar La última cruzada, sobre el libro del profeta Daniel, el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "8 cosas que debes saber sobre la nueva película Zero A.D.: El Nacimiento de Cristo",
-   "u": "https://www.ewtnnews.com/es/mundo/america/pelicula-zero-ad-nacimiento-cristo",
-   "d": "2026-12-08T13:16:44.000Z",
-   "img": "https://cdn1.ewtn.com/image/upload/53136de3-ec87-4304-a96d-a2c17382eeb7",
-   "r": "La nueva película de Angel Studios explora los eventos dramáticos que rodearon el nacimiento de Jesús y el intento del Rey Herodes por eliminarlo."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -190,76 +260,6 @@
    "d": "2026-12-08T11:15:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/08/2026-12-08-angelus/1796728311425.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "A la hora del Ángelus de hoy, 8 de diciembre, solemnidad de la Inmaculada Concepción de la Virgen María, León XIV instó a los fieles a plantearse que es lo…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cardenal Castillo convoca campaña solidaria para familias afectadas por El Niño",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/cardenal-castillo-convoca-campana-solidaria-apoyar-damnificados.html",
-   "d": "2026-12-08T08:22:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/08/04/1796700738539.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Ante la emergencia provocada por las intensas lluvias e inundaciones en diversas regiones del Perú, el cardenal Carlos Castillo hizo un llamado a la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Inaugurados el pesebre y el árbol de Navidad en la Plaza de San Pedro",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/inaugurados-pesebre-y-arbol-de-navidad-en-el-vaticano.html",
-   "d": "2026-12-07T16:54:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/07/inaugurazione-del-presepe-e-illuminazione-dell-albero-di-natale-17.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La tradicional ceremonia se transmitió en directo desde el Vaticano en conexión con Gubbio para el encendido simultáneo del árbol de Navidad más grande del…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "De Zagreb a Liubliana, gran expectación y alegría por la visita del Papa",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/papa-leon-viaje-croacia-eslovenia-alegria-iglesia.html",
-   "d": "2026-12-07T16:04:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/18/2026-11-18-udienza-generale/1794994959456.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Tras el anuncio del séptimo viaje apostólico de León XIV a Croacia y Eslovenia, los obispos de ambos países expresaron su gratitud al Pontífice, cuya llegada…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Mauritania, la Iglesia es semilla de paz y diálogo",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/mauritania-nuncio-aniversario-santa-sede-iglesia-dialogo-homilia.html",
-   "d": "2026-12-07T15:16:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/03/23.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la catedral de la capital, Nuakchot, tuvo lugar este domingo 6 de diciembre una celebración con motivo de tres importantes acontecimientos: los 60 años de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: Se viola el derecho humanitario y los civiles pagan el precio más alto",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/mensaje-papa-conferencia-la-humanidad-en-la-guerra-aman.html",
-   "d": "2026-12-07T15:10:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/07/09/1796631416156.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En un mensaje dirigido a los participantes de la conferencia de alto nivel «Preservar la humanidad en la guerra», celebrada en Amán, el cardenal secretario de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Artesanos del Silencio: Concierto de Navidad el 14 de diciembre con el Papa",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/artesanos-del-silencio-concierto-de-navidad-con-el-papa-14-dic.html",
-   "d": "2026-12-07T14:49:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2025/12/12/2025-12-12-concerto-di-natale-diretto-dal-maestro-riccardo-muti/1765560405449.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El lunes 14 de diciembre, a las 18:00 horas, en el Aula Pablo VI, tendrá lugar un concierto en honor a León XIV, ofrecido por la Academia Nacional de Santa…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Sudán del Sur: Obispo exhorta a proteger a los civiles y detener la violencia",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/sudan-del-sur-obispo-proteger-civiles-violencia-paz.html",
-   "d": "2026-12-07T14:43:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/07/bfss2.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En una serie de mensajes publicados con motivo del Adviento, monseñor Edward Hiiboro Kussala pide que se mantengan los combates alejados de las aldeas, las…"
   },
   {
    "src": "diocesis",
