@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-08": {
-   "titulo": "La Inmaculada Concepción de la Virgen María",
-   "cita": "Lc 1,26-38",
-   "frase": "Alégrate, llena de gracia, el Señor está contigo.",
-   "reflexion": "806v3X5yMsg",
-   "video": "osTlB82mEAg"
-  },
   "2026-12-09": {
    "titulo": "Miércoles de la 2.ª semana de Adviento",
    "cita": "Mt 11,28-30",
@@ -18,7 +11,8 @@
   "2026-12-10": {
    "titulo": "Jueves de la 2.ª semana de Adviento",
    "cita": "Mt 11,11-15",
-   "frase": "Entre los nacidos de mujer no ha surgido nadie más grande que Juan el Bautista."
+   "frase": "Entre los nacidos de mujer no ha surgido nadie más grande que Juan el Bautista.",
+   "video": "-H7RMTEklmM"
   },
   "2026-12-11": {
    "titulo": "Viernes de la 2.ª semana de Adviento",
@@ -59,6 +53,11 @@
    "titulo": "Feria de Adviento: Semana antes de Navidad (18 dic.)",
    "cita": "Mt 1,18-24",
    "frase": "Le pondrás el nombre de Jesús, porque él salvará a su Pueblo de todos sus pecados."
+  },
+  "2026-12-19": {
+   "titulo": "Feria de Adviento: Semana antes de Navidad (19 dic.)",
+   "cita": "Lc 1,5-25",
+   "frase": "No temas, Zacarías; tu súplica ha sido escuchada."
   }
  }
 }
