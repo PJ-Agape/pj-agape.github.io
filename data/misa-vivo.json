@@ -3,17 +3,21 @@
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
  "via": "rss",
  "vistos": [
+  "\"Adviento no es Quedarse en Pausa: a Dios no se le Aplaza\" | Homilía, de Hoy | P. Santiago Martín FM",
+  "Santa Misa de Hoy | Viernes II Semana de Adviento (11-12-2026) | Pbro. Santiago Martín, FM",
   "Homilía│ Jueves, II Semana de Adviento 10.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
   "La Santa Misa de Hoy | Jueves, II semana de Adviento (10-12-2026) | Pbro. Javier Martín, FM",
   "\"No Pongas Excusas a la Voluntad de Dios\" | Homilía, Jueves, II Semana de Adviento | P. Santiago M",
   "CISMA LEFEBVRIANO: ¿La defensa de la tradición es una justificación para la soberbia? | Más Noticias",
   "Homilía│ Inmaculada Concepción de la Virgen María 08.12.2026│ Pbro. Javier Martín │www.magnificat.tv",
-  "Santa Misa de Hoy | San Juan Diego Cuauhtlatoatzain, Memoria (09-12-2026) |Pbro. Santiago Martín, FM",
-  "\"No te Rindas ante los Obstáculos\" | Homilía, San Juan Diego Cuauhtlatoatzain | P. Santiago M",
-  "Homilía│ San Ambrosio, obispo y doctor 07.12.2026│ Pbro. Alberto Hernandez FM│ www.magnificat.tv│"
+  "Santa Misa de Hoy | San Juan Diego Cuauhtlatoatzain, Memoria (09-12-2026) |Pbro. Santiago Martín, FM"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
+  "2026-12-11": {
+   "id": "frfWorszsvI",
+   "title": "Santa Misa de Hoy | Viernes II Semana de Adviento (11-12-2026) | Pbro. Santiago Martín, FM"
+  },
   "2026-12-10": {
    "id": "GNH3HkBJO8w",
    "title": "La Santa Misa de Hoy | Jueves, II semana de Adviento (10-12-2026) | Pbro. Javier Martín, FM"

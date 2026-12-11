@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-09": {
-   "titulo": "Miércoles de la 2.ª semana de Adviento",
-   "cita": "Mt 11,28-30",
-   "frase": "Vengan a mí todos los que están afligidos y agobiados, y yo los aliviaré.",
-   "reflexion": "hushqilcvv8",
-   "video": "TeJ6zJk-1dY"
-  },
   "2026-12-10": {
    "titulo": "Jueves de la 2.ª semana de Adviento",
    "cita": "Mt 11,11-15",
@@ -19,6 +12,7 @@
    "titulo": "Viernes de la 2.ª semana de Adviento",
    "cita": "Mt 11,16-19",
    "frase": "La Sabiduría ha quedado justificada por sus obras.",
+   "reflexion": "ZwR_f3kVOgA",
    "video": "Hs83Ja-T1T0"
   },
   "2026-12-12": {
@@ -60,6 +54,11 @@
    "titulo": "Feria de Adviento: Semana antes de Navidad (19 dic.)",
    "cita": "Lc 1,5-25",
    "frase": "No temas, Zacarías; tu súplica ha sido escuchada."
+  },
+  "2026-12-20": {
+   "titulo": "4.º domingo de Adviento",
+   "cita": "Lc 1,26-38",
+   "frase": "Yo soy la servidora del Señor, que se cumpla en mí lo que has dicho."
   }
  }
 }
