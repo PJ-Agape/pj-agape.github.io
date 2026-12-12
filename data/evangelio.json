@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-10": {
-   "titulo": "Jueves de la 2.ª semana de Adviento",
-   "cita": "Mt 11,11-15",
-   "frase": "Entre los nacidos de mujer no ha surgido nadie más grande que Juan el Bautista.",
-   "reflexion": "c3lvWYnvVeg",
-   "video": "-H7RMTEklmM"
-  },
   "2026-12-11": {
    "titulo": "Viernes de la 2.ª semana de Adviento",
    "cita": "Mt 11,16-19",
@@ -18,7 +11,8 @@
   "2026-12-12": {
    "titulo": "Nuestra Señora de Guadalupe, Patrona de América y Filipinas",
    "cita": "Lc 1,39-48",
-   "frase": "¡Tú eres bendita entre todas las mujeres y bendito es el fruto de tu vientre!"
+   "frase": "¡Tú eres bendita entre todas las mujeres y bendito es el fruto de tu vientre!",
+   "video": "My6tUiccN-k"
   },
   "2026-12-13": {
    "titulo": "3er domingo de Adviento",
@@ -59,6 +53,11 @@
    "titulo": "4.º domingo de Adviento",
    "cita": "Lc 1,26-38",
    "frase": "Yo soy la servidora del Señor, que se cumpla en mí lo que has dicho."
+  },
+  "2026-12-21": {
+   "titulo": "Feria de Adviento: Semana antes de Navidad (21 dic.)",
+   "cita": "Lc 1,39-45",
+   "frase": "¡Feliz de ti por haber creído que se cumplirá lo que te fue anunciado de parte del Señor!"
   }
  }
 }
