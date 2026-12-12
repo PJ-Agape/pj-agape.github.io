@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T11:07:26.657Z",
+ "actualizado": "2026-12-12T06:07:01.884Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -25,11 +25,221 @@
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Ya puedes ver en streaming Nican Mopohua, sobre las apariciones de la Virgen de Guadalupe",
-   "u": "https://www.ewtnnews.com/es/mundo/america/streaming-nican-mopohua-virgen-guadalupe",
-   "d": "2026-12-11T10:34:20.000Z",
-   "img": "https://cdn.ewtn.com/v1/2154c882-bdbd-4966-8670-5eafc24af4bc?f=auto",
-   "r": "El cortometraje Nican Mopohua reúne las recreaciones de las apariciones de la Virgen a San Juan Diego del documental Guadalupe, Madre de la Humanidad, con…"
+   "t": "Hoy recordamos a la Virgen de Guadalupe, Emperatriz de América y Patrona de México",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-12-de-diciembre-recordamos-a-la-virgen-de-guadalupe-emperatriz-de-america-y-patrona-de-mexico",
+   "d": "2026-12-12T05:33:38.000Z",
+   "img": "https://cdn.ewtn.com/v1/b5104509-0cb2-4957-a5de-470440e618bb?f=auto",
+   "r": "Cada 12 de diciembre la Iglesia Católica celebra a María, la Madre de Dios, bajo una de las advocaciones más populares y queridas en el mundo: la Virgen de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Sacerdote irlandés que formó a generaciones de misioneros en Kenia muere a los 90 años",
+   "u": "https://www.ewtnnews.com/es/mundo/sacerdote-irlandes-misioneros-kenia-muere",
+   "d": "2026-12-12T01:35:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/f45fe096-6231-4baf-8f9e-09e7f5ad7e37?f=auto",
+   "r": "Fallece sacerdote irlandés dedicado a las misiones en Kenia; obispos de Filipinas prohíben usar teléfonos en Misa; estatua mariana vandalizada nuevamente en…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Peregrinan de rodillas a la Basílica de Guadalupe para agradecerle a la Virgen sus bendiciones",
+   "u": "https://www.ewtnnews.com/es/mundo/america/peregrinan-rodillas-basilica-guadalupe-bendiciones",
+   "d": "2026-12-12T01:13:54.000Z",
+   "img": "https://cdn.ewtn.com/v1/4194d006-6538-4a93-8b9c-9d60f2d6d1ff?f=auto",
+   "r": "Llegan de rodillas peregrinos a la Basílica de Santa María de Guadalupe, en Ciudad de México, para agradecerle las bendiciones recibidas durante el año."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Esta es la única reliquia de la tilma original de la Virgen de Guadalupe fuera de México",
+   "u": "https://www.ewtnnews.com/es/mundo/america/esta-es-la-unica-reliquia-de-la-imagen-original-de-la-virgen-de-guadalupe-fuera-de-mexico",
+   "d": "2026-12-11T23:35:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/reliquia-guadalupe-catedral-los-angeles-061223?f=auto",
+   "r": "Desde 1941, Estados Unidos conserva un pequeño fragmento de la tilma de San Juan Diego, en la que apareció milagrosamente la imagen de la Virgen de Guadalupe…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Zero A.D.: El Nacimiento de Cristo lidera las proyecciones de taquilla en EE.UU. en su estreno",
+   "u": "https://www.ewtnnews.com/es/mundo/america/pelicula-nacimiento-jesus-lidera-taquilla",
+   "d": "2026-12-11T23:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/6f288ca8-9993-4449-930c-c0e5edee5267?f=auto",
+   "r": "Zero A.D.: El Nacimiento de Cristo, dirigida por Alejandro Monteverde, llegó este viernes a los cines de Estados Unidos con buenas expectativas."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV y el milagro eucarístico de Eten: libro reúne documentos inéditos sobre casi 400 años de devoción",
+   "u": "https://www.ewtnnews.com/es/mundo/america/leon-xiv-milagro-eucaristico-eten",
+   "d": "2026-12-11T21:15:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/fdcbb02e-8e55-4e65-97cb-a639a57cc4ed?f=auto",
+   "r": "La investigación reconstruye los acontecimientos de 1649, recoge documentos y documenta las gestiones que Robert Prevost impulsó como Obispo de Chiclayo para…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV nombra obispos auxiliares de Detroit a dos sacerdotes de la arquidiócesis",
+   "u": "https://www.ewtnnews.com/es/mundo/america/leon-xiv-obispos-auxiliares-detroit",
+   "d": "2026-12-11T20:18:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/73465a30-e9fa-4f7f-9458-6eaebdc3cd81?f=auto",
+   "r": "El Vaticano anunció la designación del Padre Timothy Birney y el Padre Timothy Laboe este viernes."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Abren causa de beatificación de Carlo Casini, referente provida italiano",
+   "u": "https://www.ewtnnews.com/es/mundo/causa-beatificacion-carlo-casini-provida",
+   "d": "2026-12-11T20:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/378fba89-e982-4913-8594-cbd735d40b57?f=auto",
+   "r": "Casini fue un arduo defensor de la vida humana y uno de los fundadores del Movimiento Italiano por la Vida."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV envía su pésame tras el temporal que dejó al menos 12 muertos en Paraguay",
+   "u": "https://www.ewtnnews.com/es/mundo/america/condolencias-papa-temporal-muertos-paraguay",
+   "d": "2026-12-11T19:10:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/b793ad15-216c-4848-8b47-78ab3de180a4?f=auto",
+   "r": "El Papa León XIV envió su sentido pésame, expresiones de consuelo y deseos de cercanía y solidaridad al pueblo de Paraguay tras el grave temporal que afectó…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "De Libia y Afganistán a la JMJ en Corea: la imagen de la Virgen de Guadalupe que va a “todos lados”",
+   "u": "https://www.ewtnnews.com/es/mundo/america/libia-afganistan-jmj-corea-guadalupe",
+   "d": "2026-12-11T18:26:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/1dbc2031-d874-4674-8160-4c888bd461df?f=auto",
+   "r": "Presente en 125 países, el proyecto mexicano “La Virgen en todos lados” busca llegar a otros 25 en 2027 y aprovechar la JMJ de Seúl para llevar imágenes de la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Opositores lanzan centro para preparar lo que necesitará \"un gobierno de transición\" en Cuba",
+   "u": "https://www.ewtnnews.com/es/mundo/america/opositores-cubanos-preparan-planes-gobierno-de-transicion",
+   "d": "2026-12-11T17:53:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cuba-shutterstock-290126-1783000426?f=auto",
+   "r": "Se informó que “los grupos de trabajo del Centro están preparando los planes, los procedimientos y los diseños institucionales que necesitaría una nueva…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Conmoción en Argentina por la trágica muerte de una religiosa y una niña",
+   "u": "https://www.ewtnnews.com/es/mundo/america/conmocion-argentina-muerte-religiosa-nina",
+   "d": "2026-12-11T16:20:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/504d696f-fba7-4fe6-be3d-de62f22f8d58?f=auto",
+   "r": "La Iglesia Católica en Córdoba lamentó la trágica muerte de la hermana María Jenibeth Ancalagua, religiosa chilena de 44 años, y de Umma Callo, de 9 años, que…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Abusos, 350 expertos en Roma: escuchar a las víctimas, procesos con plazos ciertos",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/abusos-350-expertos-roma-victimas-procesos-vida-consagrada.html",
+   "d": "2026-12-11T14:46:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/11/whatsapp-image-2026-12-11-at-13-25-17.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
+   "r": "Obispos, miembros de la vida consagrada y responsables de la salvaguardia se reunieron para el II Encuentro Anual sobre la prevención de los abusos en la Vida…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Los pueblos de la Amazonía en el camino sinodal hacia la Asamblea Eclesial",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/amazonia-camino-sinodal-asamblea-eclesial.html",
+   "d": "2026-12-11T14:43:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/15/2026-11-15-viaggio-apostolico-in-peru---incontro-con-i-missionar/1794776702767.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Las voces de los pueblos indígenas, las comunidades ribereñas y quienes sostienen la fe en la selva tendrán un lugar en el camino hacia la Asamblea de la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Fundación Bambino Gesù: nombrados los nuevos consejeros",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/fundacion-bambino-gesu-nombrados-nuevos-consejeros.html",
+   "d": "2026-12-11T14:15:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2019/10/30/000197_13032019.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El cardenal Secretario de Estado Pietro Parolin nombró ayer, 10 de diciembre, a los nuevos miembros del Consejo Directivo y del Órgano de Control que…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "495 años con la Virgen de Guadalupe: Impulso de amor y valentía para los mexicanos",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/495-con-la-virgen-de-guadalupe-impulso-de-amor-y-valentia.html",
+   "d": "2026-12-11T14:09:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2024/12/12/2024-12-12-santa-messa-nella-memoria-della-beata-vergine-maria-d/1734026703076.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Este 12 de diciembre se conmemorarán los 495 años de las apariciones de la Virgen de Guadalupe, en el marco de esta celebración, monseñor Héctor Pérez…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Celebrar el Adviento camino a la Navidad",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/estudio-9-navidad-adviento-san-francisco-asis-virgen-guadalupe.html",
+   "d": "2026-12-11T12:28:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/11/patri.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En el camino hacia la Navidad y al concluir el aniversario de los 800 años del tránsito de San Francisco de Asís, fray Ignacio Ceja, Vicario General de la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV: Los apicultores, \"guardianes silenciosos de un equilibrio vital\"",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-los-apicultores-guardianes-silenciosos-de-un-equilib.html",
+   "d": "2026-12-11T11:45:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/11/2026-12-11-membri-dell-associazione-europea-degli-apicoltori/1796986334574.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Si las abejas desaparecieran, \"la vida humana misma se empobrecería\". Esto fue lo que destacó el Papa León XIV en su saludo a los representantes de la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa ofrece sufragios por los fallecidos a causa del temporal en Paraguay",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-sufragios-fallecidos-temporal-paraguay.html",
+   "d": "2026-12-11T11:31:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/10/02/1796865111303.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "León XIV expresa su “cercania y solidaridad a cuantos trabajan para restablecer la situación con prontitud”, se lee en el telegrama enviado por el cardenal…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Empleados del Vaticano: El Papa reduce el tiempo para obtener ascensos por mérito",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/empleados-del-vaticano-el-papa-reduce-el-tiempo-para-obtener-as.html",
+   "d": "2026-12-11T11:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/marzo/31/Cupolone-San-Pietro-Vaticano-Petersplatz-Petersdom-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "León XIV, aprobando la resolución del Consejo de la Oficina de Trabajo de la Sede Apostólica (ULSA), emitió un rescripto que establece que este tipo de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Sudán del Sur: casi nueve millones de personas en riesgo de hambruna",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/sudan-del-sur-guerra-onu-hambruna-riesgo-economia.html",
+   "d": "2026-12-11T11:27:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/09/16/1796829413933.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Según los expertos, en el peor escenario razonablemente posible —una intensificación de los combates— las inundaciones y la interrupción de la ayuda…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Frente a los abusos, el Papa exige servir con caridad y acompañar a las víctimas",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/frente-a-los-abusos-el-papa-exige-servir-con-caridad-y-acompanar.html",
+   "d": "2026-12-11T10:48:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/11/2026-12-11-incontro-promosso-dalla-pontificia-commissione-per-la/1796985117068.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Constituyen un pecado gravísimo tres tipos de abuso: sexual, de poder y de conciencia, advirtió hoy el Papa León XIV en la Sala Clementina del Vaticano a los…"
   },
   {
    "src": "vatican",
@@ -50,216 +260,6 @@
    "d": "2026-12-11T09:00:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/11/2026-12-11-predica-di-avvento/1796981223023.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El predicador de la Casa Pontificia impartió esta mañana, 11 de diciembre, en el Aula Pablo VI, en presencia de León XIV, la segunda de las tres meditaciones…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy recordamos al Papa San Dámaso, a quien le debemos el “Gloria” en la liturgia",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-11-de-diciembre-se-celebra-a-san-damaso-a-quien-le-debemos-el-gloria-en-la-liturgia",
-   "d": "2026-12-11T05:01:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/a5fa8b6c-b1a3-48de-83aa-be7f031aec7f?f=auto",
-   "r": "Cada 11 de diciembre recordamos a San Dámaso I, trigésimo séptimo Papa de la Iglesia Católica. Su pontificado duró 18 años, desde el 1 de octubre de 366 al 11…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Piden oraciones por la salud del Cardenal mexicano Felipe Arizmendi",
-   "u": "https://www.ewtnnews.com/es/mundo/america/oraciones-salud-cardenal-felipe-arizmendi",
-   "d": "2026-12-10T23:49:13.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/arizmendi14224?f=auto",
-   "r": "El Cardenal Felipe Arizmendi, de 86 años, está intubado en cuidados intensivos tras una recaída por falta de oxígeno. La diócesis pide orar por su recuperación."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Llegan desde Italia reliquias de San Antonio de Padua para una diócesis mexicana",
-   "u": "https://www.ewtnnews.com/es/mundo/america/reliquias-san-antonio-padua-mexicana",
-   "d": "2026-12-10T23:14:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/b6a2f8a0-506b-49c9-a89a-92cee5dc0135?f=auto",
-   "r": "Una reliquia ósea de San Antonio de Padua llegará desde Italia a la Catedral de la Diócesis de Cuauhtémoc-Madera, en México, para ser entronizada el 15 de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "En el Día de los Derechos Humanos, el MCL pide no olvidar a los que luchan por la libertad de Cuba",
-   "u": "https://www.ewtnnews.com/es/mundo/america/movimiento-cristiano-liberacion-derechos-humanos-cuba",
-   "d": "2026-12-10T22:12:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/mapa-de-cuba-tom-korcak-shutterstock-020226-1778866516?f=auto",
-   "r": "El vocero del MCL señaló que ser fiel a la causa de la libertad de Cuba exige sacrificios, como “la prisión política, las golpizas, la vigilancia constante y…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Médicos de Belén y Tel Aviv se coordinan para salvar la vida a un recién nacido en un “milagro ecumenico”",
-   "u": "https://www.ewtnnews.com/es/mundo/medio-oriente/medicos-salvar-recien-nacido-milagro",
-   "d": "2026-12-10T21:54:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/images/holy_family_hospital_bethlehem?f=auto",
-   "r": "Casi el 70 por ciento de todos los bebés nacidos en la zona nacen en el hospital, que es el segundo empleador más grande de Belén."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Sacerdote enfrenta cargos tras admitir que inventó al ganador de la rifa de un Corvette",
-   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-pensilvania-rifa-falsa-corvette",
-   "d": "2026-12-10T20:12:54.000Z",
-   "img": "https://cdn.ewtn.com/v1/82a16e36-61bd-430f-b4a0-4788d25879f2?f=auto",
-   "r": "El Obispo de Erie, Lawrence Persico, informó que la parroquia realizó un \"proceso de reembolso\" a raíz de la controversia de 2025."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Gobierno de EE.UU. extiende la Comisión de Libertad Religiosa por un año más",
-   "u": "https://www.ewtnnews.com/es/mundo/america/gobierno-estados-unidos-extiende-comision-de-libertad-religiosa",
-   "d": "2026-12-10T19:54:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/6007b472-9bb3-4492-8a6f-0a28edb25be0_dhgumj?f=auto",
-   "r": "La comisión continuará su trabajo hasta 2027, según indicó el presidente Dan Patrick."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV a los futbolistas de Roma y Lazio : \"Ganen sin humillar, pierdan sin rendirse\"",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-futbolistas-roma-lazio",
-   "d": "2026-12-10T19:48:42.000Z",
-   "img": "https://cdn.ewtn.com/v1/73ee69c2-7040-40ca-9e90-6d6ff9767a6d?f=auto",
-   "r": "El Papa se reunió con los dos equipos de fútbol más importantes de Roma este jueves antes de su derbi del domingo."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "10 mitos y verdades sobre la Virgen de Guadalupe",
-   "u": "https://www.ewtnnews.com/es/mundo/america/verdad-o-mito-10-historias-populares-sobre-la-virgen-de-guadalupe",
-   "d": "2026-12-10T17:10:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/virgen-guadalupe-david-ramos-ewtn-121225-1765564066?f=auto",
-   "r": "¿Los ojos de la Virgen de Guadalupe se mueven? ¿Su imagen tiene temperatura humana? Un experto aclara 10 mitos y verdades sobre la imagen y las apariciones…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispo rechaza atentado cuyo objetivo era el presidente De la Espriella y que causó dos muertos",
-   "u": "https://www.ewtnnews.com/es/mundo/america/obispo-atentado-presidente-colombiano-abelardo-de-la-espriella",
-   "d": "2026-12-10T16:58:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Abelardo-de-la-Espriella_ESTEBAN-VEGA-LA-ROTTA-AFP-via-Getty-Images_240926_vhtmmc?f=auto",
-   "r": "El obispo manifestó su cercanía a la familia de las víctimas y reiteró su llamado \"a la sensatez y al respeto por la vida\"."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Informe de Migrantes: Más personas huyen, menos solicitantes de asilo",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/informe-migrantes-episcopado-italiano-universidad-gregoriana.html",
-   "d": "2026-12-10T16:28:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/10/img-4649aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Informe 2026 de la Fundación Migrantes de la CEI fue presentado en la Pontificia Universidad Gregoriana. En los últimos diez años, la migración forzada se…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La UE busca unificar el reconocimiento de la filiación de parejas del mismo sexo",
-   "u": "https://www.ewtnnews.com/es/mundo/ue-unificar-filiacion-parejas-sexo",
-   "d": "2026-12-10T16:23:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/europe-pixabay?f=auto",
-   "r": "La iniciativa pretende que la paternidad establecida legalmente en un país de la UE sea reconocida también en aquellos donde esta práctica no esté permitida."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Jornada Mundial de los Derechos Humanos, «una brújula» para la justicia",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/jornada-mundial-de-los-derechos-humanos-brujula-para-la-justicia.html",
-   "d": "2026-12-10T14:55:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/06/18/20/1781807470094.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la conmemoración de hoy, instituida por las Naciones Unidas, se hace un llamado a defender las libertades inviolables de cada persona, actualmente…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Bienal de Arquitectura 2027: la Santa Sede presenta «Ancora qui»",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/bienal-de-arquitectura-2027-la-santa-sede-presenta-ancora-qui.html",
-   "d": "2026-12-10T14:38:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/10/jira-10.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Se ha anunciado en la Galería Nacional de Arte Moderno y Contemporáneo de Roma el proyecto para el pabellón de la Santa Sede en la Bienal de Arquitectura de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "SECAM: Una mayor colaboración para afrontar los desafíos de África",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/secam-seychelles-congreso-desafios-iglesia-africa.html",
-   "d": "2026-12-10T14:33:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/10/jira-14.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En el Congreso de la Comisión para la Justicia, la Paz y el Desarrollo, que se celebra en Seychelles, el obispo responsable hace un llamamiento a los…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Myanmar. La ONU lanza un plan humanitario para 11 millones de personas",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/myanmar-onu-plan-humanitario-asia-guerra-rohingyas.html",
-   "d": "2026-12-10T14:29:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/07/10/1796634128569.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Según estimaciones de las Naciones Unidas, un total de 14,8 millones de personas necesitarán asistencia humanitaria el próximo año en el país asiático, donde…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Vatican Media y AF Films amplían su colaboración con «Investigating Jesus»",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/vatican-media-y-af-films-amplian-su-colaboracion.html",
-   "d": "2026-12-10T13:11:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2020/05/29/20200614_SPC_DG_Roma_Santa-Prassede_pantocratore_corpus-domini.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Tras el estreno de «Pétros Ení» en el Festival de Cine de Roma, se anuncia una segunda coproducción, escrita por Andrea Tornielli y concebida como un viaje a…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El abrazo de la Iglesia a los pobres: cena bajo la columnata de San Pedro",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/cena-pobres-parroquia-san-pedro-basilica.html",
-   "d": "2026-12-10T12:12:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/09/6-12-09-at-18-38-41-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Alrededor de 120 personas en situación de indigencia participaron en la iniciativa promovida ayer por la noche, 9 de diciembre, por la Limosnería Apostólica,…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV a los juristas italianos: La caridad, principio de la acción jurídica",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-a-juristas-italianos-la-caridad-principio-de-la-accion.html",
-   "d": "2026-12-10T11:48:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/10/2026-12-10-soci-dell-unione-giuristi-cattolici-italiani/1796902311300.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa León XIV promovió este 10 de diciembre la justicia arraigada en la caridad durante una audiencia privada en el Aula de las Bendiciones del Vaticano,…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa pide revitalizar la pastoral familiar a la luz de Amoris laetitia",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-pide-revitalizar-la-pastoral-familiar-amoris-laetitia.html",
-   "d": "2026-12-10T11:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-delegazione-dei-donatori-dell-albero-di-natale-e-del-/1796642513314.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En una carta de presentación del “Informe de síntesis” del Encuentro con motivo del 10.º aniversario de Amoris laetitia, León XIV reflexiona sobre la familia,…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Encuentro sobre «Amoris Laetitia»: nuevos métodos para acompañar",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/encuentro-sobre-amoris-laetitia-nuevos-metodos-para-acompanar.html",
-   "d": "2026-12-10T11:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/10/07/2026-10-07-incontro-con-i-presidenti-delle-conferenze-episcopali/1791384621708.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Se ha publicado el documento de síntesis del encuentro convocado en octubre por León XIV, sobre la exhortación apostólica de Francisco. Se ha puesto de…"
   },
   {
    "src": "diocesis",
