@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T22:41:59.430Z",
+ "actualizado": "2026-12-13T13:49:35.886Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,96 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa expresa su preocupación por las inundaciones en América Latina",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-expresa-su-preocupacion-inundaciones-en-america-latina.html",
+   "d": "2026-12-13T12:26:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/06/05/1796533011483.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Al finalizar el Ángelus, el Papa ha manifestado su preocupación por las graves inundaciones que afectan a Ecuador y Perú y por el riesgo de nuevos…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa León XIV creará sus primeros siete cardenales el próximo 22 de febrero",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-creara-primeros-siete-cardenales-el-proximo-22-febrero.html",
+   "d": "2026-12-13T11:44:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/13/12/1797162447270.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Santo Padre anunció la creación de siete nuevos cardenales durante el consistorio previsto para el 22 de febrero de 2027. Entre los designados figuran…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa anima a llevar “una vida honesta y buena” para iluminar las ciudades con la luz de Dios",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-vida-honesta-buena-ciudades",
+   "d": "2026-12-13T11:37:33.000Z",
+   "img": "https://cdn.ewtn.com/v1/85be4ecf-06b6-42b2-ae35-7fa0e25bd7d9?f=auto",
+   "r": "León XIV pidió que la Navidad no se reduzca a decoraciones luminosas en las ciudades, sino que se difunda la “alegría del amor” por el mundo."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Lo último: El Papa León XIV creará en febrero sus primeros 7 cardenales",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-creara-febrero-7-cardenales",
+   "d": "2026-12-13T11:25:29.000Z",
+   "img": "https://cdn.ewtn.com/v1/b8cdb502-1267-4508-8d7d-c3d247bba0d6?f=auto",
+   "r": "El Papa León XIV creará sus primeros siete cardenales durante el consistorio previsto para el 22 de febrero de 2027."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a Santa Lucía, intercesora de aquellos que sufren problemas de visión",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-13-de-diciembre-celebramos-a-santa-lucia-intercesora-de-quienes-sufren-problemas-de-vision",
+   "d": "2026-12-13T11:20:28.000Z",
+   "img": "https://cdn.ewtn.com/v1/94aacd5e-ddfa-442f-834d-6989ae698b40?f=auto",
+   "r": "Cada 13 de diciembre, la Iglesia celebra la fiesta de Santa Lucía de Siracusa, mártir cristiana que vivió entre finales del siglo III e inicios del siglo IV."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos el Tercer Domingo de Adviento, “Domingo de Gaudete” 20256",
+   "u": "https://www.ewtnnews.com/es/mundo/tercer-domingo-de-adviento-el-domingo-de-la-alegria-o-de-gaudete",
+   "d": "2026-12-13T11:07:53.000Z",
+   "img": "https://cdn.ewtn.com/v1/c5846514-7672-4ca3-8461-dfaef10dd1cc?f=auto",
+   "r": "El Tercer Domingo de Adviento lleva el nombre de ‘Domingo de Gaudete’, o ‘Domingo de la Alegría’. Se denomina así porque se ha ingresado al segundo y último…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ángelus: el Papa invita a compartir la alegría de la Navidad con quienes sufren",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/angelus-el-papa-invita-a-compartir-la-alegria-de-la-navidad.html",
+   "d": "2026-12-13T11:06:59.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/08/17/1796745754358.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En el III domingo de Adviento, en el que la Iglesia celebra el domingo Gaudete, el Papa León XIV recuerda en el Ángelus que la verdadera alegría cristiana…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Politico considera al Papa León XIV el segundo líder más importante de Europa",
+   "u": "https://www.ewtnnews.com/es/mundo/america/papa-leon-xiv-lider-europa",
+   "d": "2026-12-13T00:22:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/en/WhatsApp_Image_2026-11-17_at_17.38.37_lphfto?f=auto",
+   "r": "El Santo Padre demuestra “el poder perdurable de la autoridad moral” en medio de un continente en turbulencia, según el medio estadounidense."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Falleció Wilson Tamayo, subdirector general de Lazos de Amor Mariano",
+   "u": "https://www.ewtnnews.com/es/mundo/america/fallecio-wilson-tamayo-lazos-amor-mariano",
+   "d": "2026-12-12T23:30:12.000Z",
+   "img": "https://cdn.ewtn.com/v1/ad179de8-4183-4d34-87a1-c0652b55efd1?f=auto",
+   "r": "A través de las redes sociales de Tamayo, cientos de personas han expresado su pesar y asegurado sus oraciones por el eterno descanso de su alma y por la…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -82,16 +172,6 @@
    "r": "El Cardenal Raymond Burke ha propuesto un plan de 5 años de devoción mariana para ayudar a los católicos a prepararse espiritualmente para el 500 aniversario…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Caballeros de Colón publican nueva edición del relato de las apariciones de la Virgen de Guadalupe",
-   "u": "https://www.ewtnnews.com/es/mundo/america/caballeros-colon-apariciones-virgen-guadalupe",
-   "d": "2026-12-12T17:33:01.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/juan-diego-guadalupe-david-ramos-310725-1753984909?f=auto",
-   "r": "Con miras a los 500 años de las apariciones de la Virgen de Guadalupe, en 2031, los Caballeros de Colón publicaron una nueva edición del Nican Mopohua,…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -112,16 +192,6 @@
    "r": "La Oficina de Prensa de la Santa Sede ha comunicado que el Papa sostuvo este 12 de diciembre una conversación telefónica con la presidenta de México con…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Ocho países europeos se solidarizan con sacerdote mexicano atacado con drones cargados de explosivos",
-   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-mexicano-atacado-drones-explosivos",
-   "d": "2026-12-12T16:18:43.000Z",
-   "img": "https://cdn.ewtn.com/v1/476f75fd-f89a-4537-9393-0a733433e803?f=auto",
-   "r": "La Comisión Interamericana de Derechos Humanos también condenó el ataque contra el P. Filiberto Velázquez e instó al Estado mexicano a “investigar los hechos…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -130,16 +200,6 @@
    "d": "2026-12-12T16:15:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/11/22/1797025917090.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En un telegrama, el Papa León XIV expresa su cercanía al pueblo ecuatoriano, afectado por el fenómeno de El Niño. Leer todo"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Oración familiar para el Tercer Domingo de Adviento 2026",
-   "u": "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-el-tercer-domingo-de-adviento",
-   "d": "2026-12-12T15:10:41.000Z",
-   "img": "https://cdn.ewtn.com/v1/4420b01d-5771-468a-956c-2ee9b3132c81?f=auto",
-   "r": "Este 13 de diciembre, Tercer Domingo de Adviento, es el llamado domingo de Gaudete, que en latín quiere decir “¡alegraos!”, “¡alégrense!” o “¡estad alegres!”.…"
   },
   {
    "src": "vatican",
@@ -162,20 +222,10 @@
    "r": "En su reflexión difundida con motivo de la festividad de la Virgen patrona de las Américas, que se celebra hoy, 12 de diciembre, el arzobispo presidente de la…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV: La unidad de la Iglesia es “más valiosa que nunca” para un mundo dividido",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-unidad-iglesia-division",
-   "d": "2026-12-12T13:19:15.000Z",
-   "img": "https://cdn.ewtn.com/v1/a22f37ef-5e17-485f-a02b-f6a0ab991688?f=auto",
-   "r": "Ante sacerdotes de toda Italia reunidos en la Basílica de San Pedro, León XIV pidió renovar el impulso misionero, cuidar la fraternidad sacerdotal y afrontar…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
-   "t": "Serbia: al menos un muerto y 700 heridos por explosiones en una fábrica de explosivos",
+   "t": "Serbia: fallecidos y heridos por explosiones en una fábrica de explosivos",
    "u": "https://www.vaticannews.va/es/mundo/news/2026-12/serbia-al-menos-un-muerto-y-700-heridos-por-explosiones-fabrica.html",
    "d": "2026-12-12T13:15:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/12/08/1797059815922.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
@@ -190,16 +240,6 @@
    "d": "2026-12-12T12:26:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/12/jira-15.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El cardenal participó en Mestre en el evento «El tiempo del don: ciencia, fe y solidaridad para devolver la vista», promovido por la Fundación Banco de Ojos…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV en la basílica de la Virgen de Guadalupe de Roma: Dios nos llama a ser sus mensajeros",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-guadalupe-roma-mensajeros",
-   "d": "2026-12-12T12:14:28.000Z",
-   "img": "https://cdn.ewtn.com/v1/ece9349a-87df-4a80-b4b6-749efe2e826f?f=auto",
-   "r": "El Pontífice afirmó que Dios no espera que los cristianos sean perfectos, sino que los llama a abrazar su misión, confiando en su gracia."
   },
   {
    "src": "vatican",
@@ -220,46 +260,6 @@
    "d": "2026-12-12T10:00:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/12/2026-12-12-incontro-con-il-clero-italiano/1797067914944.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "León XIV se reúne en San Pedro con miles de sacerdotes de Italia, congregados en Roma con motivo del encuentro «Una fidelidad que genera futuro», promovido…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cardenal Tagle: el don de mi comunión con los tres últimos Sucesores de Pedro",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/cardenal-tagle-el-don-de-mi-comunion-con-los-tres-ultimos-papas.html",
-   "d": "2026-12-12T09:55:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2025/10/12/2025-10-11-presa-di-possesso-del-card--luis-antonio-g--tagle-/1760254604881.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Con motivo del 25.º aniversario de la ordenación episcopal del cardenal Luis Antonio Gokim Tagle, la Agencia Fides publica el testimonio que compartió con la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Vaticano: la música de Bach para celebrar y meditar la Navidad",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/vaticano-la-musica-de-bach-para-celebrar-y-meditar-la-navidad.html",
-   "d": "2026-12-12T08:42:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/giugno/11/Coro-e-orchestra-dellAccademia-di-S.-CeciliaAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La Orquesta y el Coro de la Academia Nacional de Santa Cecilia regresan al Aula Pablo VI la tarde del 14 de diciembre con un concierto en honor al Papa León…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy recordamos a la Virgen de Guadalupe, Emperatriz de América y Patrona de México",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-12-de-diciembre-recordamos-a-la-virgen-de-guadalupe-emperatriz-de-america-y-patrona-de-mexico",
-   "d": "2026-12-12T05:33:38.000Z",
-   "img": "https://cdn.ewtn.com/v1/b5104509-0cb2-4957-a5de-470440e618bb?f=auto",
-   "r": "Cada 12 de diciembre la Iglesia Católica celebra a María, la Madre de Dios, bajo una de las advocaciones más populares y queridas en el mundo: la Virgen de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Abusos, 350 expertos en Roma: escuchar a las víctimas, procesos con plazos ciertos",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/abusos-350-expertos-roma-victimas-procesos-vida-consagrada.html",
-   "d": "2026-12-11T14:46:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/11/whatsapp-image-2026-12-11-at-13-25-17.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
-   "r": "Obispos, miembros de la vida consagrada y responsables de la salvaguardia se reunieron para el II Encuentro Anual sobre la prevención de los abusos en la Vida…"
   },
   {
    "src": "diocesis",
