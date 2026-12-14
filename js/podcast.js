@@ -19,7 +19,7 @@ const DEF = {
   intro: "Conversamos con matrimonios católicos sobre cómo se vive la fe en el día a día de una familia: sus historias, sus tradiciones y lo que han aprendido en el camino.",
   channel: "https://open.spotify.com/show/4pQMl0dFJcSu8wU8EsKrM8", cover: "img/podcast/programa.webp",
   episodes: [
-    { id: "ep2", title: "Adviento: preparar la Navidad en familia, con Sofía y Óscar", url: "https://open.spotify.com/episode/1JTCQOA7TrFqX2BTDiIkuJ", date: "2026-12-14", cover: "img/podcast/ep2-adviento.webp",
+    { id: "ep2", hidden: true, title: "Adviento: preparar la Navidad en familia, con Sofía y Óscar", url: "https://open.spotify.com/episode/1JTCQOA7TrFqX2BTDiIkuJ", date: "2026-12-14", cover: "img/podcast/ep2-adviento.webp",
       desc: "¿Cómo se prepara una familia para la Navidad sin que se la lleve el apuro de diciembre? Sofía y Óscar nos cuentan qué significa para ellos esperar al Señor." },
     { id: "ep1", title: "Mes de María en familia, con Manuel y María Elena", url: "https://open.spotify.com/episode/5B8fuRAbjzkXrCSgBAWbMW", date: "2026-12-13", cover: "img/podcast/ep1-mes-de-maria.webp",
       desc: "Manuel y María Elena nos cuentan la historia de su familia, sus recuerdos del Mes de María desde niños y cómo lo viven hoy en su casa." },
@@ -28,7 +28,8 @@ const DEF = {
 // Sin documento en la nube, getPodcast devuelve {}: en ese caso (o sin episodios ni programa) se usa DEF.
 const vacio = (d) => !d || (!(d.episodes || []).length && !d.channel);
 const D = () => ({ name: "", intro: "", channel: "", episodes: [], ...(vacio(data) ? DEF : data) });
-const episodes = () => (D().episodes || []).filter((e) => e && e.title && okUrl(e.url)).sort((a, b) => String(a.date || "").localeCompare(String(b.date || ""))); // del más antiguo al más reciente
+// Los episodios ocultos solo los ven los administradores (marcados «Oculto»).
+const episodes = () => (D().episodes || []).filter((e) => e && e.title && okUrl(e.url) && (!e.hidden || st().isAdmin)).sort((a, b) => String(a.date || "").localeCompare(String(b.date || ""))); // del más antiguo al más reciente
 // Spotify: open.spotify.com/show/ID o /episode/ID → { t, id } para el reproductor incrustado.
 function sp(u) {
   try { const x = new URL(u); if (!/(^|\.)spotify\.com$/.test(x.hostname)) return null;
@@ -93,7 +94,7 @@ function epHTML(e, latest, admin, first) {
   if (s) return `<article class="pod-ep is-sp${latest ? " is-new" : ""}" id="pod-${esc(e.id)}">
     <button class="pod-thumb is-sq" data-action="podPlay" data-id="${esc(e.id)}" aria-label="Escuchar ${esc(e.title)}">${cover ? `<img src="${esc(cover)}" alt="" loading="lazy">` : MIC}<i class="car-link-play" aria-hidden="true"></i></button>
     <div class="pod-txt">
-      ${latest ? `<span class="pod-badge">Último episodio</span>` : ""}
+      ${e.hidden ? `<span class="pod-badge pod-off">Oculto: solo lo ven los administradores</span>` : latest ? `<span class="pod-badge">Último episodio</span>` : ""}
       <h3>${esc(e.title)}</h3>
       ${e.date ? `<small class="muted">${fdate(e.date)}</small>` : ""}
       ${e.desc ? `<p>${esc(e.desc)}</p>` : ""}
@@ -167,6 +168,7 @@ function registerActions() {
         <div class="field"><label>Fecha</label><input class="input" name="date" type="date" value="${esc(e.date || "")}"></div>
         <div class="field"><label>Descripción breve</label><textarea class="textarea" name="desc" rows="3" maxlength="400">${esc(e.desc || "")}</textarea>
           <span class="xs muted">Si participan jóvenes, solo nombre e inicial del apellido.</span></div>
+        <label class="row" style="gap:8px;align-items:center"><input type="checkbox" name="hidden" ${e.hidden ? "checked" : ""}> Ocultar en la app (por ejemplo, si está en borrador)</label>
       </div>${foot(e.id)}</form>`);
   };
   A.podDel = (el) => {
@@ -185,7 +187,7 @@ function registerActions() {
       if (!g("title") || !okUrl(g("url"))) { toast("Falta el título o el enlace no es válido", ""); return; }
       const d = D(), id = f.dataset.id || "e" + Date.now().toString(36);
       const prev = (d.episodes || []).find((x) => x.id === id) || {};
-      const ep = { ...prev, id, title: g("title"), url: g("url"), date: g("date"), desc: g("desc") };
+      const ep = { ...prev, id, title: g("title"), url: g("url"), date: g("date"), desc: g("desc"), hidden: new FormData(f).get("hidden") === "on" };
       const list = (d.episodes || []).filter((x) => x.id !== id).concat(ep);
       save({ ...d, episodes: list }, f.dataset.id ? "Episodio actualizado" : "Episodio agregado");
     }
