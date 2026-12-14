@@ -16,7 +16,7 @@ try { data = JSON.parse(localStorage.getItem(CACHE) || "null"); } catch { data =
 // Programa publicado en Spotify for Creators (dic 2026). Se usa mientras no exista content/podcast.
 const DEF = {
   name: "Amor que conecta en historias que transforman",
-  intro: "Conversamos con matrimonios católicos sobre cómo se vive la fe en el día a día de una familia: sus historias, sus tradiciones y lo que han aprendido en el camino.",
+  intro: "El programa de la Pastoral Juvenil Ágape. En cada episodio conversamos con un matrimonio católico sobre cómo se vive la fe en el día a día de una familia: sus historias, sus tradiciones y lo que han aprendido en el camino. Se emite primero en Radio San Miguel de Yungay.",
   channel: "https://open.spotify.com/show/4pQMl0dFJcSu8wU8EsKrM8", cover: "img/podcast/programa.webp",
   episodes: [
     { id: "ep2", hidden: true, title: "Adviento: preparar la Navidad en familia, con Sofía y Nelson", url: "https://open.spotify.com/episode/1JTCQOA7TrFqX2BTDiIkuJ", date: "2026-12-14", cover: "img/podcast/ep2-adviento.webp",
@@ -133,6 +133,8 @@ function epHTML(e, latest, admin, first) {
     </div></article>`;
 }
 let playing = null;
+// Episodios con página de vista previa en /podcast/<id>/ (portada para WhatsApp). Al sumar uno, crear su carpeta e imagen.
+const PAGINAS = ["ep1", "ep2"];
 
 // ---------------------------------------------------------------------------
 // Edición (administradores)
@@ -163,7 +165,8 @@ function registerActions() {
   // Compartir: el enlace lleva a agAPPe, al episodio con su reproductor abierto (se escucha en la app).
   A.podShare = async (el) => {
     const e = (D().episodes || []).find((x) => x.id === el.dataset.id); if (!e) return;
-    const url = `${location.origin}${location.pathname}#/podcast?e=${encodeURIComponent(e.id)}`;
+    // ep1, ep2…: página propia con la vista previa (portada) para WhatsApp; los demás, el enlace directo.
+    const url = PAGINAS.includes(e.id) ? new URL(`podcast/${e.id}/`, location.href.split("#")[0]).href : `${location.origin}${location.pathname}#/podcast?e=${encodeURIComponent(e.id)}`;
     const text = `Escucha «${e.title}», del podcast «${D().name || "Podcast Ágape"}» de la Pastoral Juvenil Ágape.`;
     try { if (navigator.share) { await navigator.share({ title: e.title, text, url }); return; } } catch (x) { if (x && x.name === "AbortError") return; }
     try { await navigator.clipboard.writeText(`${text}\n${url}`); toast("Enlace copiado. Pégalo en WhatsApp o donde quieras."); } catch { toast(url); }
