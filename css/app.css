@@ -5636,3 +5636,12 @@ dialog.cv-dlg::backdrop { background: rgba(15, 12, 28, .18); backdrop-filter: no
 .man-cierre p { margin: 0; line-height: 1.6; }
 .man-img { display: block; max-width: 360px; margin: 18px auto 8px; padding: 0; overflow: hidden; }
 .man-img img { display: block; width: 100%; height: auto; }
+/* Podcast en Spotify: portada cuadrada y reproductor incrustado */
+.pod-cover { width: 120px; height: 120px; border-radius: 18px; border: 3px solid #fff; object-fit: cover; display: block; }
+.pod-ep.is-sp { grid-template-columns: 140px minmax(0, 1fr); }
+.pod-thumb.is-sq { aspect-ratio: 1; }
+.pod-sp { grid-column: 1 / -1; }
+.pod-sp iframe, .pod-show iframe { width: 100%; height: 152px; border: 0; border-radius: 12px; display: block; }
+.pod-show { margin-top: 18px; }
+.pod-show iframe { height: 352px; }
+@media (max-width: 640px) { .pod-ep.is-sp { grid-template-columns: 96px minmax(0, 1fr); } .pod-cover { width: 88px; height: 88px; } }
