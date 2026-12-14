@@ -5652,3 +5652,13 @@ dialog.cv-dlg::backdrop { background: rgba(15, 12, 28, .18); backdrop-filter: no
 .pod-sw i::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 1.5px solid var(--cn); transition: left .2s; }
 .pod-sw.on i { background: #2fa35a; }
 .pod-sw.on i::after { left: 16px; }
+/* Podcast: tarjeta del último episodio en Hoy */
+.pod-home { display: flex; align-items: center; gap: 14px; margin-top: 16px; padding: 12px; background: var(--cn); color: #fff; text-decoration: none; border: 2.5px solid var(--pp-bd, var(--cn)); border-radius: 20px; box-shadow: var(--pp-sh-m, 4px 4px 0 var(--cy)); }
+.pod-home img { width: 88px; height: 88px; border-radius: 14px; flex: none; object-fit: cover; }
+.pod-home .pod-mic { width: 64px; height: 64px; flex: none; }
+.pod-home-t { display: grid; gap: 4px; min-width: 0; }
+.pod-home .pod-kicker { display: inline-flex; align-items: center; gap: 6px; }
+.pod-home .pod-kicker svg { width: 14px; height: 14px; }
+.pod-home strong { font-family: var(--font-display); font-size: 1.1rem; line-height: 1.15; }
+.pod-home-go { justify-self: start; background: var(--cy); color: var(--cn); font-weight: 800; font-size: .85rem; border-radius: 999px; padding: 3px 12px; }
+.pod-home:hover .pod-home-go { background: var(--co); color: #fff; }

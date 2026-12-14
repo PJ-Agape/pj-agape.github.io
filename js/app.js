@@ -411,7 +411,7 @@ function viewInicio() {
     extra: `<div id="rosarioVivoSlot"></div>${solicitud.homeCard()}` });
 }
 function viewHome() {
-  onAfterRender(() => { noticias.homeBlock(); novedades.refresh(); inicio.paintGospel(); agenda.homeInvite(); desafio.homeReminder(); fiestas.paintHome(); rosarioSala.paintHome(); descubre.paintHome(); temporadas.paintHome(); descubre.tour(); });
+  onAfterRender(() => { podcast.paintHome(); noticias.homeBlock(); novedades.refresh(); inicio.paintGospel(); agenda.homeInvite(); desafio.homeReminder(); fiestas.paintHome(); rosarioSala.paintHome(); descubre.paintHome(); temporadas.paintHome(); descubre.tour(); });
   // Lo destacado: las diapositivas de Gestión → Portada (y la intención del Papa). No avanzan solas:
   // se pasan deslizando el dedo o con las flechas.
   const carousel = () => {
@@ -452,6 +452,7 @@ function viewHome() {
   <div id="temporadaSlot"></div>
   <div id="descubreSlot"></div>
   ${carousel()}
+  <div id="podSlot"></div>
   <div id="notiSlot"></div>
   <div id="countSlot"></div>
   <div class="ag-panel-slot" data-ag-panel="inicio"></div>

@@ -47,6 +47,19 @@ async function load() {
   data = d; try { localStorage.setItem(CACHE, JSON.stringify(d)); } catch { /* */ }
   return changed;
 }
+// Tarjeta de Hoy: el último episodio liberado (para todos), con una sola acción: escucharlo.
+function homeHTML() {
+  const eps = episodes().filter((e) => !e.hidden); if (!eps.length) return "";
+  const e = eps[eps.length - 1], cover = /^img\/[\w/.-]+$/.test(e.cover || "") ? e.cover : "";
+  return `<a class="pod-home" href="#/podcast?e=${esc(e.id)}">
+    ${cover ? `<img src="${esc(cover)}" alt="" width="88" height="88" loading="lazy">` : `<span class="pod-mic" aria-hidden="true">${MIC}</span>`}
+    <span class="pod-home-t"><span class="pod-kicker">${MIC} Podcast · ${eps.length > 1 ? "Nuevo episodio" : "Primer episodio"}</span>
+      <strong>${esc(e.title)}</strong><span class="pod-home-go">Escuchar ▸</span></span></a>`;
+}
+export function paintHome() {
+  const put = () => { const el = document.getElementById("podSlot"); if (el) el.innerHTML = homeHTML(); };
+  put(); load().then((c) => { if (c) put(); }).catch(() => {});
+}
 // Para la franja de Inicio: refresca en silencio.
 export function refreshQuiet(after) { load().then((c) => { if (c && after) after(); }).catch(() => {}); }
 
