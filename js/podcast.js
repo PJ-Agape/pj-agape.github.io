@@ -56,7 +56,8 @@ export const MIC = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" 
 // ---------------------------------------------------------------------------
 // Vista
 // ---------------------------------------------------------------------------
-export function view() {
+export function view(ep = "") {
+  if (ep) { playing = ep; ctx.onAfterRender(() => document.getElementById("pod-" + ep)?.scrollIntoView({ block: "start", behavior: "smooth" })); }
   ctx.onAfterRender(() => load().then((c) => { if (c && location.hash.startsWith("#/podcast")) paint(); }));
   return `<div id="podRoot">${inner()}</div>`;
 }
@@ -89,7 +90,7 @@ function epHTML(e, latest, admin, first) {
   const yt = ytId(e.url).replace(/[^\w-]/g, ""), s = sp(e.url);
   const open = (playing === e.id || (s && first && playing === null)) && (yt || s);
   const cover = /^img\/[\w/.-]+$/.test(e.cover || "") ? e.cover : "";
-  if (s) return `<article class="pod-ep is-sp${latest ? " is-new" : ""}">
+  if (s) return `<article class="pod-ep is-sp${latest ? " is-new" : ""}" id="pod-${esc(e.id)}">
     <button class="pod-thumb is-sq" data-action="podPlay" data-id="${esc(e.id)}" aria-label="Escuchar ${esc(e.title)}">${cover ? `<img src="${esc(cover)}" alt="" loading="lazy">` : MIC}<i class="car-link-play" aria-hidden="true"></i></button>
     <div class="pod-txt">
       ${latest ? `<span class="pod-badge">Último episodio</span>` : ""}
@@ -97,6 +98,7 @@ function epHTML(e, latest, admin, first) {
       ${e.date ? `<small class="muted">${fdate(e.date)}</small>` : ""}
       ${e.desc ? `<p>${esc(e.desc)}</p>` : ""}
       <div class="row-wrap" style="gap:8px">${open ? "" : `<button class="btn btn-primary btn-sm" data-action="podPlay" data-id="${esc(e.id)}">Escuchar aquí</button>`}
+        <button class="btn btn-ghost btn-sm" data-action="podShare" data-id="${esc(e.id)}">Compartir</button>
         ${admin ? `<button class="btn btn-ghost btn-sm" data-action="podEp" data-id="${esc(e.id)}">${icon("edit")} Editar</button>` : ""}</div>
     </div>
     ${open ? `<div class="pod-sp"><iframe src="https://open.spotify.com/embed/${s.t}/${s.id}?utm_source=generator" title="${esc(e.title)}" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>` : ""}</article>`;
@@ -135,6 +137,14 @@ function registerActions() {
   const A = ctx.actions;
   A.podClose = () => document.getElementById("podDlg")?.close();
   A.podPlay = (el) => { playing = el.dataset.id; paint(); };
+  // Compartir: el enlace lleva a agAPPe, al episodio con su reproductor abierto (se escucha en la app).
+  A.podShare = async (el) => {
+    const e = (D().episodes || []).find((x) => x.id === el.dataset.id); if (!e) return;
+    const url = `${location.origin}${location.pathname}#/podcast?e=${encodeURIComponent(e.id)}`;
+    const text = `Escucha «${e.title}», del podcast «${D().name || "Podcast Ágape"}» de la Pastoral Juvenil Ágape.`;
+    try { if (navigator.share) { await navigator.share({ title: e.title, text, url }); return; } } catch (x) { if (x && x.name === "AbortError") return; }
+    try { await navigator.clipboard.writeText(`${text}\n${url}`); toast("Enlace copiado. Pégalo en WhatsApp o donde quieras."); } catch { toast(url); }
+  };
   A.podCfg = () => {
     const d = D();
     dialog(`<form method="dialog" id="podCfgForm"><div class="sheet-head"><div style="flex:1"><span class="eyebrow">Podcast</span><h2>Datos del podcast</h2></div>

@@ -142,7 +142,7 @@ const routes = [
   [/^\/juegos\/mahjong$/, () => mod.mahjong().then((m) => m.view()), "red"],
   [/^\/juegos\/sopa$/, () => mod.sopa().then((m) => m.view()), "red"],
   [/^\/juegos\/crucigrama$/, () => mod.crucigrama().then((m) => m.view()), "red"],
-  [/^\/podcast$/, () => podcast.view(), "red"],
+  [/^\/podcast(?:\?e=([\w-]+))?$/, (e) => podcast.view(e || ""), "red"],
   [/^\/credenciales$/, () => mod.credenciales().then((m) => m.view()), "materiales"],
   [/^\/buscar(?:\?q=(.*))?$/, (q) => inicio.viewBuscar(q || ""), "inicio"],
   [/^\/ayuda(?:\?t=([a-z]+))?$/, (t) => ayuda.view(t), "ayuda"],
