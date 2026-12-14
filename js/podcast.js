@@ -25,7 +25,9 @@ const DEF = {
       desc: "Manuel y María Elena nos cuentan la historia de su familia, sus recuerdos del Mes de María desde niños y cómo lo viven hoy en su casa." },
   ],
 };
-const D = () => ({ name: "", intro: "", channel: "", episodes: [], ...(data || DEF) });
+// Sin documento en la nube, getPodcast devuelve {}: en ese caso (o sin episodios ni programa) se usa DEF.
+const vacio = (d) => !d || (!(d.episodes || []).length && !d.channel);
+const D = () => ({ name: "", intro: "", channel: "", episodes: [], ...(vacio(data) ? DEF : data) });
 const episodes = () => (D().episodes || []).filter((e) => e && e.title && okUrl(e.url)).sort((a, b) => String(a.date || "").localeCompare(String(b.date || ""))); // del más antiguo al más reciente
 // Spotify: open.spotify.com/show/ID o /episode/ID → { t, id } para el reproductor incrustado.
 function sp(u) {
