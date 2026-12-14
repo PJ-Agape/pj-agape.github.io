@@ -106,19 +106,18 @@ function epHTML(e, latest, admin, first) {
   const yt = ytId(e.url).replace(/[^\w-]/g, ""), s = sp(e.url);
   const open = (playing === e.id || (s && first && playing === null)) && (yt || s);
   const cover = /^img\/[\w/.-]+$/.test(e.cover || "") ? e.cover : "";
+  // Spotify: un solo reproductor (el de Spotify, que ya trae la portada y su botón de play), siempre a la vista.
   if (s) return `<article class="pod-ep is-sp${latest ? " is-new" : ""}" id="pod-${esc(e.id)}">
-    <button class="pod-thumb is-sq" data-action="podPlay" data-id="${esc(e.id)}" aria-label="Escuchar ${esc(e.title)}">${cover ? `<img src="${esc(cover)}" alt="" loading="lazy">` : MIC}<i class="car-link-play" aria-hidden="true"></i></button>
     <div class="pod-txt">
       ${e.hidden ? `<span class="pod-badge pod-off">Oculto: solo lo ven los administradores</span>` : latest ? `<span class="pod-badge">Último episodio</span>` : ""}
       <h3>${esc(e.title)}</h3>
-      ${e.date ? `<small class="muted">${fdate(e.date)}</small>` : ""}
       ${e.desc ? `<p>${esc(e.desc)}</p>` : ""}
-      <div class="row-wrap" style="gap:8px">${open ? "" : `<button class="btn btn-primary btn-sm" data-action="podPlay" data-id="${esc(e.id)}">Escuchar aquí</button>`}
-        ${admin ? `<button class="pod-sw${e.hidden ? "" : " on"}" role="switch" aria-checked="${!e.hidden}" data-action="podToggle" data-id="${esc(e.id)}"><i aria-hidden="true"></i>${e.hidden ? "Oculto" : "Visible"}</button>` : ""}
-        ${e.hidden ? "" : `<button class="btn btn-ghost btn-sm" data-action="podShare" data-id="${esc(e.id)}">Compartir</button>`}
-        ${admin ? `<button class="btn btn-ghost btn-sm" data-action="podEp" data-id="${esc(e.id)}">${icon("edit")} Editar</button>` : ""}</div>
     </div>
-    ${open ? `<div class="pod-sp"><iframe src="https://open.spotify.com/embed/${s.t}/${s.id}?utm_source=generator" title="${esc(e.title)}" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>` : ""}</article>`;
+    <div class="pod-sp"><iframe src="https://open.spotify.com/embed/${s.t}/${s.id}?utm_source=generator" title="${esc(e.title)}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>
+    <div class="row-wrap" style="gap:8px">
+      ${admin ? `<button class="pod-sw${e.hidden ? "" : " on"}" role="switch" aria-checked="${!e.hidden}" data-action="podToggle" data-id="${esc(e.id)}"><i aria-hidden="true"></i>${e.hidden ? "Oculto" : "Visible"}</button>` : ""}
+      ${e.hidden ? "" : `<button class="btn btn-ghost btn-sm" data-action="podShare" data-id="${esc(e.id)}">Compartir</button>`}
+      ${admin ? `<button class="btn btn-ghost btn-sm" data-action="podEp" data-id="${esc(e.id)}">${icon("edit")} Editar</button>` : ""}</div></article>`;
   return `<article class="pod-ep${latest ? " is-new" : ""}">
     ${open ? `<div class="pod-frame"><iframe src="https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0" title="${esc(e.title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`
       : yt ? `<button class="pod-thumb" data-action="podPlay" data-id="${esc(e.id)}" aria-label="Reproducir ${esc(e.title)}"><img src="https://i.ytimg.com/vi/${yt}/hqdefault.jpg" alt="" loading="lazy"><i class="car-link-play" aria-hidden="true"></i></button>`
