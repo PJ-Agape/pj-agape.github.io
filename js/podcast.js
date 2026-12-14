@@ -26,7 +26,7 @@ const DEF = {
   ],
 };
 const D = () => ({ name: "", intro: "", channel: "", episodes: [], ...(data || DEF) });
-const episodes = () => (D().episodes || []).filter((e) => e && e.title && okUrl(e.url)).sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+const episodes = () => (D().episodes || []).filter((e) => e && e.title && okUrl(e.url)).sort((a, b) => String(a.date || "").localeCompare(String(b.date || ""))); // del más antiguo al más reciente
 // Spotify: open.spotify.com/show/ID o /episode/ID → { t, id } para el reproductor incrustado.
 function sp(u) {
   try { const x = new URL(u); if (!/(^|\.)spotify\.com$/.test(x.hostname)) return null;
@@ -72,7 +72,7 @@ function inner() {
       </div></header>
     ${admin ? `<div class="row-wrap pod-admin"><button class="btn btn-primary btn-sm" data-action="podEp">${icon("plus")} Agregar episodio</button>
       <button class="btn btn-soft btn-sm" data-action="podCfg">${icon("edit")} Datos del podcast</button></div>` : ""}
-    ${eps.length ? `<div class="pod-list">${eps.map((e, i) => epHTML(e, i === 0, admin)).join("")}</div>
+    ${eps.length ? `<div class="pod-list">${eps.map((e, i) => epHTML(e, i === eps.length - 1, admin, i === 0)).join("")}</div>
       ${show ? `<h2 class="pod-all">Todos los episodios</h2><div class="pod-show"><iframe src="https://open.spotify.com/embed/show/${show.id}?utm_source=generator" title="${esc(name)} en Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>` : ""}`
       : show ? `<div class="pod-show"><iframe src="https://open.spotify.com/embed/show/${show.id}?utm_source=generator" title="${esc(name)} en Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>`
       : soonHTML()}`;
@@ -83,9 +83,9 @@ function soonHTML() {
     <p>¿Tienes un tema que te gustaría escuchar, una pregunta o te animas a participar? Cuéntanos en el muro de la comunidad.</p>
     <a class="btn btn-soft" href="#/muro">${icon("chat")} Proponer un tema</a></section>`;
 }
-function epHTML(e, latest, admin) {
+function epHTML(e, latest, admin, first) {
   const yt = ytId(e.url).replace(/[^\w-]/g, ""), s = sp(e.url);
-  const open = (playing === e.id || (s && latest && playing === null)) && (yt || s);
+  const open = (playing === e.id || (s && first && playing === null)) && (yt || s);
   const cover = /^img\/[\w/.-]+$/.test(e.cover || "") ? e.cover : "";
   if (s) return `<article class="pod-ep is-sp${latest ? " is-new" : ""}">
     <button class="pod-thumb is-sq" data-action="podPlay" data-id="${esc(e.id)}" aria-label="Escuchar ${esc(e.title)}">${cover ? `<img src="${esc(cover)}" alt="" loading="lazy">` : MIC}<i class="car-link-play" aria-hidden="true"></i></button>
