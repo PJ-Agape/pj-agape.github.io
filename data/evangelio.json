@@ -1,19 +1,12 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-12": {
-   "titulo": "Nuestra Señora de Guadalupe, Patrona de América y Filipinas",
-   "cita": "Lc 1,39-48",
-   "frase": "¡Tú eres bendita entre todas las mujeres y bendito es el fruto de tu vientre!",
-   "reflexion": "k4HxE9A71zY",
-   "video": "My6tUiccN-k"
-  },
   "2026-12-13": {
    "titulo": "3er domingo de Adviento",
    "cita": "Jn 1,6-8.19-28",
    "frase": "En medio de ustedes hay alguien al que ustedes no conocen.",
-   "reflexion": "pQDRXNVUojE",
-   "video": "gKmqpC1RDXo"
+   "video": "gKmqpC1RDXo",
+   "reflexion": "pQDRXNVUojE"
   },
   "2026-12-14": {
    "titulo": "Lunes de la 3.ª semana de Adviento",
@@ -59,6 +52,11 @@
    "titulo": "Feria de Adviento: Semana antes de Navidad (22 dic.)",
    "cita": "Lc 1,46-56",
    "frase": "Mi alma canta la grandeza del Señor, y mi espíritu se estremece de gozo en Dios, mi Salvador."
+  },
+  "2026-12-23": {
+   "titulo": "Feria de Adviento: Semana antes de Navidad (23 dic.)",
+   "cita": "Lc 1,57-66",
+   "frase": "Al enterarse sus vecinos y parientes de la gran misericordia con que Dios la había tratado, se alegraban con ella."
   }
  }
 }
