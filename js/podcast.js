@@ -17,7 +17,7 @@ try { data = JSON.parse(localStorage.getItem(CACHE) || "null"); } catch { data =
 const DEF = {
   name: "Amor que conecta en historias que transforman",
   intro: "Conversamos con matrimonios católicos sobre cómo se vive la fe en el día a día de una familia: sus historias, sus tradiciones y lo que han aprendido en el camino.",
-  channel: "", cover: "img/podcast/programa.webp",
+  channel: "https://open.spotify.com/show/4pQMl0dFJcSu8wU8EsKrM8", cover: "img/podcast/programa.webp",
   episodes: [
     { id: "ep2", title: "Adviento: preparar la Navidad en familia, con Sofía y Óscar", url: "", date: "2026-12-14", cover: "img/podcast/ep2-adviento.webp",
       desc: "¿Cómo se prepara una familia para la Navidad sin que se la lleve el apuro de diciembre? Sofía y Óscar nos cuentan qué significa para ellos esperar al Señor." },
@@ -72,7 +72,8 @@ function inner() {
       </div></header>
     ${admin ? `<div class="row-wrap pod-admin"><button class="btn btn-primary btn-sm" data-action="podEp">${icon("plus")} Agregar episodio</button>
       <button class="btn btn-soft btn-sm" data-action="podCfg">${icon("edit")} Datos del podcast</button></div>` : ""}
-    ${eps.length ? `<div class="pod-list">${eps.map((e, i) => epHTML(e, i === 0, admin)).join("")}</div>`
+    ${eps.length ? `<div class="pod-list">${eps.map((e, i) => epHTML(e, i === 0, admin)).join("")}</div>
+      ${show ? `<h2 class="pod-all">Todos los episodios</h2><div class="pod-show"><iframe src="https://open.spotify.com/embed/show/${show.id}?utm_source=generator" title="${esc(name)} en Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>` : ""}`
       : show ? `<div class="pod-show"><iframe src="https://open.spotify.com/embed/show/${show.id}?utm_source=generator" title="${esc(name)} en Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>`
       : soonHTML()}`;
 }
