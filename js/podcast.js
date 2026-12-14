@@ -77,7 +77,7 @@ function inner() {
     ${admin ? `<div class="row-wrap pod-admin"><button class="btn btn-primary btn-sm" data-action="podEp">${icon("plus")} Agregar episodio</button>
       <button class="btn btn-soft btn-sm" data-action="podCfg">${icon("edit")} Datos del podcast</button></div>` : ""}
     ${eps.length ? `<div class="pod-list">${eps.map((e, i) => epHTML(e, i === eps.length - 1, admin, i === 0)).join("")}</div>
-      ${show ? `<h2 class="pod-all">Todos los episodios</h2><div class="pod-show"><iframe src="https://open.spotify.com/embed/show/${show.id}?utm_source=generator" title="${esc(name)} en Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>` : ""}`
+`
       : show ? `<div class="pod-show"><iframe src="https://open.spotify.com/embed/show/${show.id}?utm_source=generator" title="${esc(name)} en Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>`
       : soonHTML()}`;
 }
@@ -99,7 +99,8 @@ function epHTML(e, latest, admin, first) {
       ${e.date ? `<small class="muted">${fdate(e.date)}</small>` : ""}
       ${e.desc ? `<p>${esc(e.desc)}</p>` : ""}
       <div class="row-wrap" style="gap:8px">${open ? "" : `<button class="btn btn-primary btn-sm" data-action="podPlay" data-id="${esc(e.id)}">Escuchar aquí</button>`}
-        <button class="btn btn-ghost btn-sm" data-action="podShare" data-id="${esc(e.id)}">Compartir</button>
+        ${admin ? `<button class="pod-sw${e.hidden ? "" : " on"}" role="switch" aria-checked="${!e.hidden}" data-action="podToggle" data-id="${esc(e.id)}"><i aria-hidden="true"></i>${e.hidden ? "Oculto" : "Visible"}</button>` : ""}
+        ${e.hidden ? "" : `<button class="btn btn-ghost btn-sm" data-action="podShare" data-id="${esc(e.id)}">Compartir</button>`}
         ${admin ? `<button class="btn btn-ghost btn-sm" data-action="podEp" data-id="${esc(e.id)}">${icon("edit")} Editar</button>` : ""}</div>
     </div>
     ${open ? `<div class="pod-sp"><iframe src="https://open.spotify.com/embed/${s.t}/${s.id}?utm_source=generator" title="${esc(e.title)}" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>` : ""}</article>`;
@@ -138,6 +139,12 @@ function registerActions() {
   const A = ctx.actions;
   A.podClose = () => document.getElementById("podDlg")?.close();
   A.podPlay = (el) => { playing = el.dataset.id; paint(); };
+  // Interruptor de administradores: libera u oculta un episodio con un toque (p. ej., cuando la radio ya lo emitió).
+  A.podToggle = (el) => {
+    const d = D(), ep = (d.episodes || []).find((x) => x.id === el.dataset.id); if (!ep) return;
+    const hidden = !ep.hidden;
+    save({ ...d, episodes: d.episodes.map((x) => (x.id === ep.id ? { ...x, hidden } : x)) }, hidden ? "Episodio oculto" : "Episodio visible para todos");
+  };
   // Compartir: el enlace lleva a agAPPe, al episodio con su reproductor abierto (se escucha en la app).
   A.podShare = async (el) => {
     const e = (D().episodes || []).find((x) => x.id === el.dataset.id); if (!e) return;
@@ -158,7 +165,7 @@ function registerActions() {
       </div>${foot()}</form>`);
   };
   A.podEp = (el) => {
-    const e = (D().episodes || []).find((x) => x.id === el.dataset.id) || { date: new Date().toISOString().slice(0, 10) };
+    const e = (D().episodes || []).find((x) => x.id === el.dataset.id) || { date: new Date().toISOString().slice(0, 10), hidden: true };
     dialog(`<form method="dialog" id="podEpForm" data-id="${esc(e.id || "")}"><div class="sheet-head"><div style="flex:1"><span class="eyebrow">Podcast</span><h2>${e.id ? "Editar episodio" : "Nuevo episodio"}</h2></div>
       <button type="button" class="icon-btn" data-action="podClose" aria-label="Cerrar">${icon("x")}</button></div>
       <div class="sheet-body stack" style="--gap:12px">
