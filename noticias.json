@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T13:49:35.886Z",
+ "actualizado": "2026-12-14T05:53:08.978Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,86 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Con 50 campanadas en cada templo, la Iglesia de Monterrey, en México, celebrará sus 250 años",
+   "u": "https://www.ewtnnews.com/es/mundo/america/iglesia-monterrey-250-anos-campanadas",
+   "d": "2026-12-13T22:15:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/2344ef35-31a0-4195-bc99-9139067ea8d9?f=auto",
+   "r": "La Arquidiócesis de Monterrey, cuya jurisdicción original abarcaba parte del actual estado de Texas (EE.UU.), celebrará sus 250 años con un Año Jubilar que…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Posadas navideñas: Arquidiócesis de México alienta reconciliación y preparar el corazón para Jesús",
+   "u": "https://www.ewtnnews.com/es/mundo/america/posadas-navidenas-reconciliacion-corazon-jesus",
+   "d": "2026-12-13T19:36:51.000Z",
+   "img": "https://cdn.ewtn.com/v1/6a8efd7c-98b3-4b77-bdfc-7efb3d612771?f=auto",
+   "r": "La Arquidiócesis de México alentó a los fieles a aprovechar las posadas navideñas para reconciliarse en familia, evitar los excesos y prepararse para el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV exhorta a los cristianos a “examinar todo y retener lo bueno”",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-cristianos-examinar-retener",
+   "d": "2026-12-13T18:35:59.000Z",
+   "img": "https://cdn.ewtn.com/v1/8712070d-d871-4677-9e3a-8806d15bea1a?f=auto",
+   "r": "El Pontífice pidió a los católicos practicar el discernimiento, dar testimonio de su fe mediante la caridad y acercarse a quienes experimentan soledad."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Más de 12 millones de peregrinos acudieron a la Basílica de Guadalupe en México",
+   "u": "https://www.ewtnnews.com/es/mundo/america/peregrinos-basilica-guadalupe-mexico",
+   "d": "2026-12-13T17:26:30.000Z",
+   "img": "https://cdn.ewtn.com/v1/13f0f247-5476-4c8e-b0d5-04fc291aa74b?f=auto",
+   "r": "El Gobierno de la Ciudad de México informó que las celebraciones guadalupanas congregaron a más de 12 millones de peregrinos y reportó saldo blanco hasta la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa León en la parroquia Santa Lucía: «La vida es una aventura maravillosa»",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-leon-en-la-parroquia-santa-lucia-la-vida-es-una-aventura.html",
+   "d": "2026-12-13T17:26:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-visita-pastorale-alla-parrocchia-di-santa-lucia/1797176213436.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa visita este domingo, 13 de diciembre, la parroquia de Santa Lucía en Circonvallazione Clodia, precisamente con motivo de la fiesta patronal, el día en…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV: Prestemos atención a las necesidades de los demás",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-homilia-parroquia-santa-lucia-viista-pastoral-roma.html",
+   "d": "2026-12-13T17:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-visita-pastorale-alla-parrocchia-di-santa-lucia/1797181318553.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa preside la misa en la parroquia romana de Santa Lucía e invita a redescubrir el valor del silencio y de la oración en un mundo «aparentemente alejado…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Esto es lo que sabemos de la agenda confirmada del Papa León XIV en 2027",
+   "u": "https://www.ewtnnews.com/es/vaticano/agenda-confirmada-papa-2027",
+   "d": "2026-12-13T16:37:01.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Angelus-Papa-15112026_w2zrbv?f=auto",
+   "r": "De momento, hay dos viajes apostólicos confirmados: a Croacia y Eslovenia programado del 15 al 17 de mayo y a Seúl, del 3 al 8 de agosto, para la Jornada…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa pide la protección de la Virgen de Guadalupe ante los efectos de El Niño en América Latina",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-proteccion-virgen-guadalupe-nino",
+   "d": "2026-12-13T13:30:21.000Z",
+   "img": "https://cdn.ewtn.com/v1/52703583-a7bf-4bbf-98bf-2dbca4379531?f=auto",
+   "r": "El Papa expresó este domingo, después del rezo del Ángelus, su preocupación por las consecuencias de los fenómenos meteorológicos que afectan a varios países…"
+  },
   {
    "src": "vatican",
    "fuente": "Vatican News",
@@ -55,7 +135,7 @@
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Lo último: El Papa León XIV creará en febrero sus primeros 7 cardenales",
+   "t": "El Papa León XIV creará en febrero sus primeros 7 cardenales",
    "u": "https://www.ewtnnews.com/es/vaticano/papa-creara-febrero-7-cardenales",
    "d": "2026-12-13T11:25:29.000Z",
    "img": "https://cdn.ewtn.com/v1/b8cdb502-1267-4508-8d7d-c3d247bba0d6?f=auto",
@@ -92,6 +172,16 @@
    "r": "En el III domingo de Adviento, en el que la Iglesia celebra el domingo Gaudete, el Papa León XIV recuerda en el Ángelus que la verdadera alegría cristiana…"
   },
   {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "En Adviento, la alegría del Evangelio",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/en-adviento-la-alegria-del-evangelio.html",
+   "d": "2026-12-13T08:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2019/12/13/III-domenica-di-Avvento-Vangelo-della-domenicaAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "“Hermanos: Vivan siempre alegres, oren sin cesar, den gracias en toda ocasión, pues esto es lo que Dios quiere de ustedes en Cristo Jesús” (1 Tesalonicenses…"
+  },
+  {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
@@ -110,66 +200,6 @@
    "d": "2026-12-12T23:30:12.000Z",
    "img": "https://cdn.ewtn.com/v1/ad179de8-4183-4d34-87a1-c0652b55efd1?f=auto",
    "r": "A través de las redes sociales de Tamayo, cientos de personas han expresado su pesar y asegurado sus oraciones por el eterno descanso de su alma y por la…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Cardenal Tagle recordó cómo León XIV le consultó sobre la elección de su nombre tras el cónclave",
-   "u": "https://www.ewtnnews.com/es/vaticano/tagle-leon-xiv-nombre-conclave",
-   "d": "2026-12-12T22:07:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cardenal-luis-tagle-eduardo-berdejo?f=auto",
-   "r": "La agencia pontificia Fides ha publicado el texto que narra las vivencias del purpurado filipino durante aquellos días determinantes para la Iglesia Católica."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Una familia alimenta peregrinos guadalupanos en agradecimiento a la Virgen",
-   "u": "https://www.ewtnnews.com/es/mundo/america/familia-alimenta-peregrinos-guadalupanos-virgen",
-   "d": "2026-12-12T20:50:57.000Z",
-   "img": "https://cdn.ewtn.com/v1/0d974fd4-ce32-4d74-9048-9f71e7d444e7?f=auto",
-   "r": "Tras superar una delicada operación, la familia García le hizo la promesa a la Virgen de Guadalupe que iba a alimentar a los peregrinos que llegaran a…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "¿Por qué los sacerdotes visten de rosa este domingo?",
-   "u": "https://www.ewtnnews.com/es/mundo/por-que-los-sacerdotes-visten-de-rosa-este-domingo",
-   "d": "2026-12-12T20:02:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/papa-leon-xiv-casulla-rosa-ok-vatican-media-10032026-1773153127?f=auto",
-   "r": "Dos son las ocasiones en el año litúrgico en la que los sacerdotes católicos pueden vestir una casulla de color rosa o rosado: El cuarto domingo de Cuaresma,…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Imagen oficial de la Virgen de Fátima vuelve a Colombia para una nueva peregrinación nacional",
-   "u": "https://www.ewtnnews.com/es/mundo/america/imagen-peregrina-virgen-de-fatima-colombia",
-   "d": "2026-12-12T19:47:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/c2c9c228-fca4-41e2-a781-53118af451eb?f=auto",
-   "r": "La nueva peregrinación nacional —la tercera que lleva adelante Misión Fátima Colombia— comenzará el 15 de enero de 2027 y visitará diferentes diócesis y…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV y la presidenta de México dialogan sobre el narcotráfico y la paz en la fiesta de Guadalupe",
-   "u": "https://www.ewtnnews.com/es/mundo/america/leon-xiv-mexico-narcotrafico-paz",
-   "d": "2026-12-12T18:33:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/44cdb732-78ae-416d-a8f5-413f68c95fdb?f=auto",
-   "r": "En la fiesta de la Virgen de Guadalupe, la presidenta de México, Claudia Sheinbaum, reiteró al Papa León XIV su invitación a visitar el país."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Cardenal Burke impulsa preparación de 5 años para el 500 aniversario de la Virgen de Guadalupe",
-   "u": "https://www.ewtnnews.com/es/mundo/america/burke-500-aniversario-virgen-guadalupe",
-   "d": "2026-12-12T17:58:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/en/virgen-guadalupe-david-ramos-aci-050325_acc8wh?f=auto",
-   "r": "El Cardenal Raymond Burke ha propuesto un plan de 5 años de devoción mariana para ayudar a los católicos a prepararse espiritualmente para el 500 aniversario…"
   },
   {
    "src": "vatican",
@@ -230,36 +260,6 @@
    "d": "2026-12-12T13:15:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/12/08/1797059815922.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Potentes explosiones se han registrado esta noche en la fábrica Prva Iskra, especializada en la producción de explosivos de alta potencia y material bélico.…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Parolin: tregua navideña en Ucrania, señal positiva ante un panorama dramático",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/parolin-tregua-ucrania-navidad-senal-positiva-panorama-dramatico.html",
-   "d": "2026-12-12T12:26:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/12/jira-15.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El cardenal participó en Mestre en el evento «El tiempo del don: ciencia, fe y solidaridad para devolver la vista», promovido por la Fundación Banco de Ojos…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: La Virgen de Guadalupe nos recuerda que la misión necesita de nosotros",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-la-virgen-de-guadalupe-la-miison-dignidad-de-la-persona.html",
-   "d": "2026-12-12T11:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/12/2026-12-12-parrocchia-di-nostra-signora-di-guadalupe---celebrazi/1797073623346.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "León XIV celebra la misa en la festividad de la Virgen de Guadalupe, en una parroquia de Roma, reflexionando sobre el llamado y el compromiso misionero del…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa a los sacerdotes: la Iglesia debe ser misionera",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-a-los-sacerdotes-la-iglesia-debe-ser-misionera-sacerdote.html",
-   "d": "2026-12-12T10:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/12/2026-12-12-incontro-con-il-clero-italiano/1797067914944.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "León XIV se reúne en San Pedro con miles de sacerdotes de Italia, congregados en Roma con motivo del encuentro «Una fidelidad que genera futuro», promovido…"
   },
   {
    "src": "diocesis",
