@@ -35,7 +35,9 @@ function sp(u) {
   try { const x = new URL(u); if (!/(^|\.)spotify\.com$/.test(x.hostname)) return null;
     const m = x.pathname.match(/\/(show|episode)\/([A-Za-z0-9]{10,})/); return m ? { t: m[1], id: m[2] } : null; } catch { return null; }
 }
-const spShow = () => { const s = sp(D().channel); return s && s.t === "show" ? s : null; };
+// El reproductor del programa completo solo se usa si no hay episodios cargados: con episodios, mandan las tarjetas
+// (así un episodio ya subido a Spotify no se escucha antes de liberarlo aquí).
+const spShow = () => { const s = sp(D().channel); return s && s.t === "show" && !(D().episodes || []).length ? s : null; };
 export const hasEpisodes = () => episodes().length > 0 || !!spShow();
 
 async function load() {
