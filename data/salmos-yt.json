@@ -1,8 +1,8 @@
 {
  "canal": "@CantalosSalmos",
  "fuente": "Cántalos Salmos (YouTube)",
- "total": 72,
- "conNumero": 28,
+ "total": 73,
+ "conNumero": 29,
  "salmos": {
   "1": [
    {
@@ -378,6 +378,13 @@
     "solo": false
    }
   ],
+  "112": [
+   {
+    "id": "oUQ-N0lbtJ0",
+    "t": "SALMO 112: Para Bendecir EL FUTURO de tus hijos y Hogar 🏠❤️",
+    "solo": true
+   }
+  ],
   "121": [
    {
     "id": "pZSQcHj77eQ",
@@ -486,5 +493,5 @@
   "SOLO GRACIAS, SEÑOR 😍 | La Canción Más Hermosa de GRATITUD a Dios 🤍🙏",
   "HOSANNA | La Canción MÁS HERMOSA para Empezar tu Día con Dios🤍🌅"
  ],
- "revisado": "2026-11-09"
+ "revisado": "2026-12-15"
 }
