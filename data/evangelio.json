@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-13": {
-   "titulo": "3er domingo de Adviento",
-   "cita": "Jn 1,6-8.19-28",
-   "frase": "En medio de ustedes hay alguien al que ustedes no conocen.",
-   "reflexion": "pQDRXNVUojE",
-   "video": "gKmqpC1RDXo"
-  },
   "2026-12-14": {
    "titulo": "Lunes de la 3.ª semana de Adviento",
    "cita": "Mt 21,23-27",
@@ -19,12 +12,14 @@
    "titulo": "Martes de la 3.ª semana de Adviento",
    "cita": "Mt 21,28-32",
    "frase": "Hijo, quiero que hoy vayas a trabajar a mi viña.",
+   "reflexion": "Tsh6DgZk9UY",
    "video": "GYbkwU1F8BA"
   },
   "2026-12-16": {
    "titulo": "Miércoles de la 3.ª semana de Adviento",
    "cita": "Lc 7,19-23",
-   "frase": "¡Y feliz aquel para quien yo no sea motivo de tropiezo!"
+   "frase": "¡Y feliz aquel para quien yo no sea motivo de tropiezo!",
+   "video": "cCGTu2waQo0"
   },
   "2026-12-17": {
    "titulo": "Feria de Adviento: Semana antes de Navidad (17 dic.)",
@@ -60,6 +55,11 @@
    "titulo": "Feria de Adviento: Semana antes de Navidad (23 dic.)",
    "cita": "Lc 1,57-66",
    "frase": "Al enterarse sus vecinos y parientes de la gran misericordia con que Dios la había tratado, se alegraban con ella."
+  },
+  "2026-12-24": {
+   "titulo": "La Natividad del Señor (Misa de medianoche)",
+   "cita": "Lc 2,1-14",
+   "frase": "Y esto les servirá de señal: encontrarán a un niño recién nacido envuelto en pañales y acostado en un pesebre."
   }
  }
 }
