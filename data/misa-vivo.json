@@ -3,17 +3,21 @@
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
  "via": "rss",
  "vistos": [
+  "Santa Misa de Hoy | Miércoles III Semana de Adviento (16-12-2026) | Pbro. Santiago Martín, FM",
+  "\"Dichoso tú si no te Sientes Defraudado por Cristo\" | Homilía de Miércoles | P. Santiago Martín, FM",
   "Homilía│ San Juan de la Cruz, presbítero 14.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
   "Informativo Semanal 16.12.2026",
   "La Santa Misa de Hoy | Martes, III semana de Adviento (15-12-2026) | Pbro. Javier Martín, FM",
   "\"Acude a la misericordia de Dios para que puedas cambiar\" | Homilía de Martes | P. Santiago M.",
   "Homilía│ III Domingo de Adviento 13.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
-  "La Santa Misa de Hoy | San Juan de la Cruz, presbítero  | 14-12-2026 | Pbro. Javier Martín, FM",
-  "\"¿Puede Hacerte Santo el Sufrimiento?\" | San Juan de la Cruz, | P. Santiago M",
-  "La Santa Misa de Hoy | III Domingo de Adviento | 13-12-2026 | Pbro. Javier Martín, FM"
+  "La Santa Misa de Hoy | San Juan de la Cruz, presbítero  | 14-12-2026 | Pbro. Javier Martín, FM"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
+  "2026-12-16": {
+   "id": "h5BRAzffNbs",
+   "title": "Santa Misa de Hoy | Miércoles III Semana de Adviento (16-12-2026) | Pbro. Santiago Martín, FM"
+  },
   "2026-12-15": {
    "id": "2YcDgmsYcUw",
    "title": "La Santa Misa de Hoy | Martes, III semana de Adviento (15-12-2026) | Pbro. Javier Martín, FM"

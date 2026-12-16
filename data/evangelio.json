@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-14": {
-   "titulo": "Lunes de la 3.ª semana de Adviento",
-   "cita": "Mt 21,23-27",
-   "frase": "Yo también les haré una sola pregunta.",
-   "reflexion": "pT-8alk_5Ag",
-   "video": "wdUQZYzE3p4"
-  },
   "2026-12-15": {
    "titulo": "Martes de la 3.ª semana de Adviento",
    "cita": "Mt 21,28-32",
@@ -60,6 +53,11 @@
    "titulo": "La Natividad del Señor (Misa de medianoche)",
    "cita": "Lc 2,1-14",
    "frase": "Y esto les servirá de señal: encontrarán a un niño recién nacido envuelto en pañales y acostado en un pesebre."
+  },
+  "2026-12-25": {
+   "titulo": "La Natividad del Señor (Misa de día)",
+   "cita": "Jn 1,1-18",
+   "frase": "Y la Palabra se hizo carne y habitó entre nosotros."
   }
  }
 }
