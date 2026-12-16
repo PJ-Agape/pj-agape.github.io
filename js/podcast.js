@@ -19,7 +19,7 @@ const DEF = {
   intro: "El programa de la Pastoral Juvenil Ágape. En cada episodio conversamos con un matrimonio católico sobre cómo se vive la fe en el día a día de una familia: sus historias, sus tradiciones y lo que han aprendido en el camino. Se emite primero en Radio San Miguel de Yungay.",
   channel: "https://open.spotify.com/show/4pQMl0dFJcSu8wU8EsKrM8", cover: "img/podcast/programa.webp",
   episodes: [
-    { id: "ep2", hidden: true, title: "Adviento: preparar la Navidad en familia, con Sofía y Nelson", url: "https://open.spotify.com/episode/1JTCQOA7TrFqX2BTDiIkuJ", date: "2026-12-14", cover: "img/podcast/ep2-adviento.webp",
+    { id: "ep2", hidden: true, title: "Adviento: preparar la Navidad en familia, con Sofía y Nelson", url: "https://open.spotify.com/episode/2hIBah1fmWPqGrQaSnucNc", date: "2026-12-14", cover: "img/podcast/ep2-adviento.webp",
       desc: "¿Cómo se prepara una familia para la Navidad sin que se la lleve el apuro de diciembre? Sofía y Nelson nos cuentan qué significa para ellos esperar al Señor." },
     { id: "ep1", title: "Mes de María en familia, con Manuel y María Elena", url: "https://open.spotify.com/episode/5B8fuRAbjzkXrCSgBAWbMW", date: "2026-12-13", cover: "img/podcast/ep1-mes-de-maria.webp",
       desc: "Manuel y María Elena nos cuentan la historia de su familia, sus recuerdos del Mes de María desde niños y cómo lo viven hoy en su casa." },
