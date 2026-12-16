@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T11:54:47.793Z",
+ "actualizado": "2026-12-16T21:22:10.133Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -22,6 +22,236 @@
  },
  "items": [
   {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La Iglesia en Colombia pide iniciar la Novena de Navidad con esperanza para el país",
+   "u": "https://www.ewtnnews.com/es/mundo/america/colombia-mensaje-novena-de-navidad",
+   "d": "2026-12-16T21:09:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/Nacimiento_Christiane_Pixabay_021222?f=auto",
+   "r": "Este 16 de diciembre comienza en la Novena de Navidad, una tradición que suele unir a las familias colombianas alrededor del pesebre."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Cardenal francés defiende la libertad religiosa en el juicio por el atentado de Niza en 2020",
+   "u": "https://www.ewtnnews.com/es/mundo/cardenal-frances-libertad-religiosa-niza",
+   "d": "2026-12-16T19:59:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/9a2f1f77-5312-4b2f-b5ca-d6a1bc4fae71?f=auto",
+   "r": "El presidente de los obispos franceses compareció ante el tribunal que revisa la condena por el ataque contra una basílica en 2020. Recordó que las víctimas…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La sangre de San Genaro no se licúa el 16 de diciembre por primera vez desde 2020",
+   "u": "https://www.ewtnnews.com/es/mundo/europa/sangre-san-genaro-solida-napoles",
+   "d": "2026-12-16T18:43:52.000Z",
+   "img": "https://cdn.ewtn.com/v1/images/januarius?f=auto",
+   "r": "El milagro de la licuefacción de la sangre de San Genaro no sucedió este 16 de diciembre, tradicionalmente considerado un mal augurio para la ciudad de Nápoles."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La Diócesis de Phoenix celebrará el Rito de Elección en el estadio de los Diamondbacks ante el \"crecimiento masivo\" de conversos",
+   "u": "https://www.ewtnnews.com/es/mundo/america/phoenix-rito-eleccion-estadio-conversos",
+   "d": "2026-12-16T18:20:45.000Z",
+   "img": "https://cdn.ewtn.com/v1/8f58bd82-c8ce-49d5-927a-46b53d99899a?f=auto",
+   "r": "El gigantesco recinto albergará el evento mientras la Iglesia en Estados Unidos experimenta un crecimiento \"vertiginoso\", informó la diócesis."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV habla con el presidente de Israel e insta al fin de la violencia en Cisjordania",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-presidente-israel-isaac-herzog",
+   "d": "2026-12-16T18:02:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/be4cbc2a-e621-4924-8aee-78dcf0e83e5c?f=auto",
+   "r": "El Pontífice conversó este miércoles con el presidente israelí, Isaac Herzog."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Un nuevo ataque contra la Policía en Dagua, Colombia, daña por segunda vez la iglesia del Carmen",
+   "u": "https://www.ewtnnews.com/es/mundo/america/arzobispo-colombiano-ataque-iglesia",
+   "d": "2026-12-16T17:31:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/141021_lennon-caranzo-unsplash?f=auto",
+   "r": "El arzobispo de Cali dijo que la primera vez fue el 25 de noviembre, cuando durante un ataque contra la estación de Policía, “el dron y la granada impactaron…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Grupo del Sínodo propone apoyo psicológico a obispos ante la “proliferacion” de casos de agotamiento y depresión",
+   "u": "https://www.ewtnnews.com/es/vaticano/sinodo-respuestas-burnout-depresion-obispos",
+   "d": "2026-12-16T16:39:13.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/sinodo-sinodalidad-daniel-ibanez-ewtn-news-en-vivo-18102024_zhhym8?f=auto",
+   "r": "También recomienda establecer “períodos adecuados de descanso físico y renovación espiritual” para prevenir el desgaste derivado de las responsabilidades…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Conversación telefónica entre León XIV y Herzog sobre la emergencia en Gaza",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-herzog-conversan-preocupacion-por-emergencia-gaza.html",
+   "d": "2026-12-16T16:34:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2025/09/04/2025-09-04-s-e--il-signor-isaac-herzog--presidente-dello-stato-d/1756976497291.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Un comunicado de la Oficina de Prensa de la Santa Sede informa sobre el coloquio que mantuvieron el Pontífice y el presidente israelí esta tarde, 16 de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Guerras interminables: 20 países en riesgo humanitario para 2027",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/guerras-interminables-20-paises-en-riesgo-humanitario-para-2027.html",
+   "d": "2026-12-16T16:16:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/09/16/1796831827766.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El informe anual del International Rescue Committee denuncia la creciente normalización de los conflictos armados y el progresivo debilitamiento de la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Profanan y decapitan una imagen de la Virgen a pocos metros del Santuario de Lourdes",
+   "u": "https://www.ewtnnews.com/es/eventos/profanan-decapitan-imagen-virgen-lourdes",
+   "d": "2026-12-16T16:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/0c9f4ee7-fc84-4658-8a65-d3d34bca645e?f=auto",
+   "r": "En la casa de las religiosas de La Asunción se han producido actos vandálicos, entre ellos la profanación de una imagen de la Virgen María."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Junto al Papa, jóvenes de Tierra Santa reiteran que la guerra no es la solución",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-audiencia-general-peregrinos.html",
+   "d": "2026-12-16T15:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/16/2026-12-16-udienza-generale/1797421331431.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Veinte jóvenes de Tierra Santa, procedentes de las parroquias de Taybeh, Aboud, Ain Arik y Jerusalén, asistieron a la audiencia general en el Aula Pablo VI.…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cuba: indulto presidencial para más de 700 detenidos con motivo de la Navidad",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/cuba-indulto-presidencial-detenidos-fiestas-navidenas.html",
+   "d": "2026-12-16T15:18:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2025/01/16/17/1737046425996.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La medida fue decidida por el gobierno también en virtud de las relaciones respetuosas entre Cuba y la Santa Sede. Desde 2011, más de 11.000 personas se…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "\"¡Que resucite la Navidad!\" para combatir la melancolía, exclama Mons. Luis Argüello",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/resucite-navidad-combatir-melancolia-arguello",
+   "d": "2026-12-16T15:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/008a7c10-ad64-47b0-ae64-53e7469c5c81?f=auto",
+   "r": "El Arzobispo de Valladolid, Mons. Luis Argüello, invitó a recuperar el asombro de la fe y \"resucitar la Navidad\" para combatir la melancolía que estas fechas…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La Santa Sede en la ONU: La IA debe estar al servicio de todos",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/la-santa-sede-en-la-onu-la-ia-debe-estar-al-servicio-de-todos.html",
+   "d": "2026-12-16T14:50:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/10/15/1796912228752.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Con ocasión de la reunión plenaria informal de la Asamblea General, sobre el tema “Inteligencia artificial responsable: una transformación que nos corresponde…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La Iglesia en Guayaquil moviliza a sus parroquias tras inundaciones que dejan más de 60 muertos",
+   "u": "https://www.ewtnnews.com/es/mundo/america/iglesia-ecuador-centros-acopio-inundaciones",
+   "d": "2026-12-16T14:05:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/dac13f0d-8156-4c50-ab9d-06b34828efad?f=auto",
+   "r": "Las parroquias de Guayaquil se han organizado para recibir donaciones y llevar ayuda a las familias golpeadas por las lluvias causadas por el fenómeno de El…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Polonia, el cardenal Dziwisz: la libertad exige vigilancia",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/polonia-dziwisz-misa-aniversario-ley-marcial-libertad.html",
+   "d": "2026-12-16T13:52:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/13/whatsapp-image-2026-12-13-at-16-18-04-2-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En el 45º aniversario de la proclamación de la ley marcial en el país, el cardenal presidió la misa en la iglesia de Nuestra Señora de Częstochowa en Nowa…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV ensalza a San Jan Sarkander, mártir que defendió el sigilo de la confesión",
+   "u": "https://www.ewtnnews.com/es/vaticano/secreto-confesion-san-jan-sarkander",
+   "d": "2026-12-16T13:30:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/d8ea465c-211f-4dbf-ba08-1d565aa26c8b?f=auto",
+   "r": "El Papa León XIV ensalzó la figura de este mártir polaco, que entregó su vida por defender el sigilo de la Confesión."
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Escuela de Formación de Verano 2027 abre inscripciones para cinco cursos",
+   "u": "https://diocesisdechillan.cl/escuela-de-formacion-de-verano-2027-abre-inscripciones-para-cinco-cursos/",
+   "d": "2026-12-16T13:17:46.000Z",
+   "img": "",
+   "r": "Los cursos se realizarán del 12 al 14 de enero de 2027 en el Colegio San Vicente de Chillán. Las inscripciones se realizan en línea y el valor es de $5.000.…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El obispo: un discípulo siempre necesitado de la formación",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/el-obispo-un-discipulo-siempre-necesitado-de-la-formacion.html",
+   "d": "2026-12-16T13:01:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/05/28/2026-05-28-vescovi-della-conferenza-episcopale-italiana/1779958902075.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Publicación de la tercera y última parte del Informe final del Grupo de Estudio n.º 7 Itinerarios coordinados entre Santa Sede, organismos continentales y…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Decenas de militares españoles en misión reciben los sacramentos de iniciación cristiana",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/militares-espanoles-sacramentos-iniciacion-cristiana",
+   "d": "2026-12-16T12:55:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/679d93c6-e655-4015-baf2-b4904dae2b50?f=auto",
+   "r": "Decenas de militares españoles recibieron los sacramentos de la iniciación cristiana en las últimas semanas, de forma especial en el curso de diferentes…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Obispos mozambiqueños exigen el fin del conflicto en Cabo Delgado",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/obispos-mozambiquenos-exigen-fin-del-conflicto-en-cabo-delgado.html",
+   "d": "2026-12-16T12:42:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2022/10/04/19/1664905683596.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Los obispos católicos de la Provincia Eclesiástica de Nampula, en Mozambique, condenan las masacres de civiles en Cabo Delgado y piden el fin inmediato del…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Obispos colombianos: La Navidad no debe estar acompañada del miedo",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/obispos-colombianos-la-navidad-no-debe-estar-acompanada-de-miedo.html",
+   "d": "2026-12-16T12:19:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/10/03/1796868737707.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Inicia la Novena de Aguinaldos este 16 de diciembre, y con ella los obispos colombianos exhortan a respetar la vida y la integridad de las personas en medio…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Premio Sájarov, concedido a la Corte Penal Internacional",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/el-premio-sajarov-concedido-a-la-corte-penal-internacional.html",
+   "d": "2026-12-16T12:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/15/13/1797337018392.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Parlamento Europeo reconoce en Estrasburgo la defensa de la libertad de pensamiento de los jueces y funcionarios de la Corte de La Haya. La presidenta de…"
+  },
+  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -42,196 +272,6 @@
    "r": "León XIV envió un mensaje, leído ayer 15 de diciembre por el cardenal Reina, a los organizadores y participantes en la iniciativa «LaborDì» promovida por las…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "¿Qué son las Iglesias orientales? El Papa explica su riqueza e importancia para toda la Iglesia",
-   "u": "https://www.ewtnnews.com/es/vaticano/iglesias-orientales-papa-riqueza-importancia",
-   "d": "2026-12-16T10:40:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/67d5f921-67be-42ba-94e2-454bf7a245b7?f=auto",
-   "r": "La catequesis del Papa en la Audiencia de este miércoles 16 de diciembre giró en torno al decreto del Concilio Vaticano II Orientalium Ecclesiarum, sobre las…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy se inicia la Novena de Navidad 2026",
-   "u": "https://www.ewtnnews.com/es/mundo/novena-de-navidad",
-   "d": "2026-12-16T10:32:45.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/novenanavidad?f=auto",
-   "r": ""
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "TEXTO COMPLETO: Audiencia General del Papa León XIV sobre el decreto Orientalium Ecclesiarum",
-   "u": "https://www.ewtnnews.com/es/vaticano/audiencia-leon-xiv-orientalium-ecclesiarum",
-   "d": "2026-12-16T10:31:43.000Z",
-   "img": "https://cdn.ewtn.com/v1/e95b55f2-ec9a-404b-9db3-a60feea7779d?f=auto",
-   "r": "La catequesis del Papa León XIV en la Audiencia General de hoy giró en torno al decreto del Concilio Vaticano II Orientalium Ecclesiarum."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Caná de Galilea, el lugar del primer signo",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/cana-de-galilea-el-lugar-del-primer-signo.html",
-   "d": "2026-12-16T09:55:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/cana-2-0-dimensioni-grandi.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El pueblo cercano a Nazaret donde Cristo convirtió el agua en vino. En el descubrimiento de este lugar, que en el Evangelio de Juan ocupa un sitio especial…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: Las Iglesias de Oriente y Occidente gozan de igual dignidad",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-audiencia-general-cristianos-orientales.html",
-   "d": "2026-12-16T09:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/16/2026-12-16-udienza-generale/1797414410520.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "“Lamentablemente, todavía no estamos en plena comunión con la gran mayoría de los cristianos orientales”, dijo León XIV durante la Audiencia general de este…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Amazonía: más de un millón de hectáreas arrasadas por el fuego en un mes en Pará",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/amazonia-mas-de-un-millon-de-hectareas-arrasadas-por-fuego-para.html",
-   "d": "2026-12-16T09:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2023/11/28/19/1701195711643.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El estado brasileño concentra la mitad de la superficie quemada en todo el país durante noviembre. La sequía vinculada al fenómeno climático de El Niño ha…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Cuba excarcelará a 709 personas por Navidad: afirma que es fruto de su diálogo con el Vaticano",
-   "u": "https://www.ewtnnews.com/es/mundo/america/cuba-excarcelara-personas-por-navidad",
-   "d": "2026-12-16T00:57:46.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/mapa-de-cuba-tom-korcak-shutterstock-020226-1778866516?f=auto",
-   "r": "El régimen comunista no especificó cuántas de las personas seleccionadas para recibir el indulto fueron encarceladas por motivos políticos o de conciencia."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispo de Estados Unidos prohíbe el uso de reclinatorios para comulgar en su diócesis",
-   "u": "https://www.ewtnnews.com/es/mundo/america/obispo-prohibe-reclinatorios-comulgar-diocesis",
-   "d": "2026-12-16T00:33:31.000Z",
-   "img": "https://cdn.ewtn.com/v1/SEEKFortWorth1010226_n8nxix?f=auto",
-   "r": "No se podrá negar la Comunión a los católicos que sigan arrodillándose, pero las parroquias no podrán facilitar esta práctica mediante la colocación de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "En la noche más larga del año, la Iglesia en Los Ángeles rezará por los fallecidos sin hogar",
-   "u": "https://www.ewtnnews.com/es/mundo/america/iglesia-los-angeles-rezara-fallecidos-hogar",
-   "d": "2026-12-15T22:53:59.000Z",
-   "img": "https://cdn.ewtn.com/v1/f2746fd2-6519-4237-9942-ff7aaff5773e?f=auto",
-   "r": "En los últimos cinco años, la Oficina de Vida, Justicia y Paz de la arquidiócesis estadounidense ha recopilado los nombres de cerca de 6.000 personas sin…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV estaría “próximo” a dar una fecha para viajar a México, según el Gobierno mexicano",
-   "u": "https://www.ewtnnews.com/es/mundo/america/leon-xiv-proximo-fecha-viaje-mexico",
-   "d": "2026-12-15T21:41:21.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/_TEO7453_gbhgtq?f=auto",
-   "r": "La secretaria de Gobernación de México, Rosa Icela Rodríguez, dijo que el Papa respondió afirmativamente a la invitación de Claudia Sheinbaum a visitar el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Salesianos de Uruguay reafirman su compromiso con el esclarecimiento de una denuncia por abuso",
-   "u": "https://www.ewtnnews.com/es/mundo/america/salesianos-uruguay-esclarecimiento-denuncia-abuso",
-   "d": "2026-12-15T20:25:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/Crucifijo-David-Ramos-ACI-140918?f=auto",
-   "r": "La Congregación Salesiana en Uruguay se pronunció sobre una investigación fiscal iniciada a un sacerdote de su institución, reafirmando \"voluntad y compromiso…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Tres republicanos instan a Trump a que confronte al presidente de Nigeria por la persecucion de cristianos",
-   "u": "https://www.ewtnnews.com/es/mundo/africa/republicanos-trump-nigeria-persecucion-cristianos",
-   "d": "2026-12-15T20:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/a6486e43-164c-4c9d-aedb-747fb85b7e17?f=auto",
-   "r": "Trump no ha comentado sobre la reciente masacre de más de 130 nigerianos en comunidades cristianas, aunque el presidente de Nigeria agradeció el apoyo…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Cardenal Gugerotti defiende destitución de 2 patriarcas y alerta del éxodo cristiano en Tierra Santa",
-   "u": "https://www.ewtnnews.com/es/mundo/cristianos-tierra-santa-cardenal-gugerotti",
-   "d": "2026-12-15T19:29:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ec537e51-b98d-4686-b223-99e85d9ce5ae?f=auto",
-   "r": "El jefe de la oficina vaticana para las Iglesias católicas orientales habló sobre la reciente destitución de dos patriarcas y otros temas."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Patriarcas de Jerusalén piden trabajar por la paz en Navidad: “La luz brilla en las tinieblas”",
-   "u": "https://www.ewtnnews.com/es/mundo/patriarcas-jerusalen-paz-mensaje-navidad",
-   "d": "2026-12-15T19:03:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/01edfaf9-9905-405d-9074-3c42d61e6328?f=auto",
-   "r": "Los líderes cristianos exhortaron a los fieles y a las personas de buena voluntad a trabajar por la paz y la reconciliación en Tierra Santa y el mundo."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Arzobispo de Cali ordena 12 sacerdotes: vayan \"contra corriente\" y defiendan la dignidad humana",
-   "u": "https://www.ewtnnews.com/es/mundo/america/arzobispo-de-cali-ordena-doce-sacerdotes",
-   "d": "2026-12-15T18:28:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/490d6fd7-802e-4bda-bcb2-1652091d8278?f=auto",
-   "r": "Mons. Luis Fernando Rodríguez les recordó que la primera tarea del sacerdote es \"ser santo, para que esa santidad personal irradie y santifique\" a todos los…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "América Latina y el Caribe: UNICEF alerta sobre el asesinato de niños",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/america-latina-y-caribe-unicef-alerta-sobre-el-asesinato-ninos.html",
-   "d": "2026-12-15T17:25:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2020/08/29/04/1598667612187.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Según el nuevo informe de la agencia de la ONU, más de 2000 niños y adolescentes fueron víctimas en Brasil en 2025, mientras que en Haití la cifra supera los…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Tierra Santa, mensaje de los patriarcas: \"La esperanza reside en la reconciliación\"",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/tierra-santa-mensaje-navideno-de-los-patriarcas.html",
-   "d": "2026-12-15T17:07:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/12/14/1797082037015.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En un comunicado publicado hoy, martes 15 de diciembre, antes de las fiestas navideñas, los líderes de las Iglesias de Jerusalén invitan a acoger la luz de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa otorga el Premio Ratzinger 2026 al teólogo Cavadini",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/el-papa-otorga-el-premio-ratzinger-2026-al-teologo-cavadini.html",
-   "d": "2026-12-15T15:52:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/settembre/22/19.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La ceremonia de entrega del premio al teólogo estadounidense, profesor de la Universidad de Notre Dame, tendrá lugar el sábado 19 de diciembre a las 12:00…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Obispos de Haití en Navidad: Basta de armas y violencia",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/obispos-de-haiti-en-navidad-basta-de-armas-y-violencia.html",
-   "d": "2026-12-15T14:57:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/14/08/1797232023528.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En el mensaje para las fiestas de 2026, cuyo tema es «La luz brilla en las tinieblas», el episcopado haitiano exhorta al pueblo a mantener la esperanza,…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -240,36 +280,6 @@
    "d": "2026-12-15T14:42:44.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/vicaria-para-la-ed_vicaria-educacion-chilla_02-300x220.jpg",
    "r": "Estudiantes de tres establecimientos educacionales católicos de Ñuble fueron reconocidos por sus propuestas artísticas, elaboradas con materiales reciclados e…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Jornada de la Paz: la cooperación, antídoto contra la lógica del «dominismo»",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/jornada-de-la-paz-cooperacion-antidoto-contra-logica-dominismo.html",
-   "d": "2026-12-15T14:23:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/whatsapp-image-2026-12-15-at-12-02-59aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Presentado el mensaje del Papa en la Sala de Prensa de la Santa Sede, con motivo de los 60 años de esta celebración, que tiene lugar el primero de enero. Sor…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Líbano, el nuncio Borgia: el Papa está cerca de las familias del sur",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/libano-nuncio-borgia-el-papa-esta-cerca-de-las-familias-del-sur.html",
-   "d": "2026-12-15T14:20:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/14/whatsapp-image-2026-12-14-at-15-51-16-1-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El arzobispo Paolo Borgia, con motivo del recital navideño de los alumnos de la escuela de los Sagrados Corazones en Maarjayoun, anunció nuevas ayudas de León…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Colombia camina hacia una Iglesia más sinodal: comunión y acompañamiento",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/colombia-camina-hacia-una-iglesia-mas-sinodal.html",
-   "d": "2026-12-15T13:50:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/jira-30.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Con una red nacional que reúne a cerca de 600 integrantes de equipos sinodales, iniciativas de formación y acompañamiento en los territorios y un itinerario…"
   },
   {
    "src": "diocesis",
@@ -350,16 +360,6 @@
    "d": "2026-11-30T16:03:55.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-8.13.44-PM-150x150.jpeg",
    "r": "En la mañana de este domingo 29 de noviembre, la comunidad de Quirihue celebró la tradicional Misa de Las Espigas, coincidiendo con el Primer Domingo de…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Padre Andrés Lacalle celebró sus 90 años de vida junto a comunidades que han marcado su trayectoria sacerdotal",
-   "u": "https://diocesisdechillan.cl/padre-andres-lacalle-celebro-sus-90-anos-de-vida-junto-a-comunidades-que-han-marcado-su-trayectoria-sacerdotal/",
-   "d": "2026-11-30T15:57:33.000Z",
-   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-4.05.44-PM-1-150x150.jpeg",
-   "r": "Con muestras de cariño, gratitud y reconocimiento, el padre Andrés Lacalle celebró sus 90 años de vida durante el fin de semana, acompañado por exalumnos,…"
   }
  ]
 }
