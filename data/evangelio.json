@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-15": {
-   "titulo": "Martes de la 3.ª semana de Adviento",
-   "cita": "Mt 21,28-32",
-   "frase": "Hijo, quiero que hoy vayas a trabajar a mi viña.",
-   "reflexion": "Tsh6DgZk9UY",
-   "video": "GYbkwU1F8BA"
-  },
   "2026-12-16": {
    "titulo": "Miércoles de la 3.ª semana de Adviento",
    "cita": "Lc 7,19-23",
@@ -60,6 +53,11 @@
    "titulo": "La Natividad del Señor (Misa de día)",
    "cita": "Jn 1,1-18",
    "frase": "Y la Palabra se hizo carne y habitó entre nosotros."
+  },
+  "2026-12-26": {
+   "titulo": "San Esteban, promártir",
+   "cita": "Mt 10,17-22",
+   "frase": "No se preocupen de cómo van a hablar o qué van a decir: lo que deban decir se les dará en ese momento."
   }
  }
 }
