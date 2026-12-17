@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T01:54:20.044Z",
+ "actualizado": "2026-12-17T10:28:45.841Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,16 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Obispos hondureños celebran encuentro navideño y comparten desafíos pastorales",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/obispos-honduras-celebran-encuentro-navideno-desafios-pastorales.html",
+   "d": "2026-12-17T08:47:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/whatsapp-image-2026-12-16-at-14-21-30-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Del 14 al 16 de diciembre, los obispos de Honduras celebraron su encuentro anual de preparación para la Navidad en la ciudad de La Ceiba, en el Caribe…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -260,16 +270,6 @@
    "d": "2026-12-16T11:28:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/15/04/1797306445647.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En la audiencia general en el Aula Pablo VI, León XIV dirigió su pensamiento a las víctimas del terremoto de este 14 de diciembre en las provincias de Gansu y…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa a los jóvenes: «Cultiven la esperanza inspirándose en el Evangelio»",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-jovenes-labordi-esperanza-evangelio-trabajo.html",
-   "d": "2026-12-16T11:25:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/16/giovani-studenti-labordi-2025-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "León XIV envió un mensaje, leído ayer 15 de diciembre por el cardenal Reina, a los organizadores y participantes en la iniciativa «LaborDì» promovida por las…"
   },
   {
    "src": "diocesis",
