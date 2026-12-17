@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:01:56.996Z",
+ "actualizado": "2026-12-17T22:26:32.281Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,36 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Argentina mantiene vivo el legado del Papa Francisco a 90 años de su nacimiento",
+   "u": "https://www.ewtnnews.com/es/mundo/argentina-legado-papa-francisco-nacimiento",
+   "d": "2026-12-17T19:28:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/whatsapp-image-2025-04-26-at-11-1745696128?f=auto",
+   "r": "El Papa Francisco cumpliría 90 años este 17 de diciembre, y en su tierra natal Argentina lo recuerdan con distintos homenajes, dando gracias por su vida y su…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Oposición pide a la Unión Europea replantear su política con respecto a Cuba",
+   "u": "https://www.ewtnnews.com/es/mundo/america/oposicion-cubana-union-europea",
+   "d": "2026-12-17T19:18:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/3b14854a-4d2c-470d-b22a-bf25db2f2ec7?f=auto",
+   "r": "El Movimiento Cristiano Liberación señaló que el agravamiento de la represión debe impulsar a la UE a suspender el Acuerdo que firmó en 2016 con el régimen…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV se reúne con obispos polacos: construir la unidad, construir puentes",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-se-reune-con-obispos-polacos-construir-la-unidad.html",
+   "d": "2026-12-17T17:48:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/17/2026-12-17-conferenza-episcopale-polacca/1797505613664.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Esta mañana, el Papa recibió en el Vaticano a los líderes de la Conferencia Episcopal Polaca. Le presentaron al Pontífice la situación de la Iglesia y la…"
+  },
   {
    "src": "vatican",
    "fuente": "Vatican News",
@@ -125,7 +155,7 @@
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Carlos III deroga una prohibición que afectaba a los primeros ministros católicos",
+   "t": "Reino Unido levanta el veto a primeros ministros católicos y judíos en nombramientos anglicanos",
    "u": "https://www.ewtnnews.com/es/mundo/carlos-iii-prohibicion-ministros-catolicos",
    "d": "2026-12-17T12:10:00.000Z",
    "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/rey-carlos-nota-1760806181?f=auto",
@@ -222,26 +252,6 @@
    "r": "Del 14 al 16 de diciembre, los obispos de Honduras celebraron su encuentro anual de preparación para la Navidad en la ciudad de La Ceiba, en el Caribe…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Nigeria detiene a 7 sospechosos de masacres de comunidades cristianas, cientos siguen en libertad",
-   "u": "https://www.ewtnnews.com/es/mundo/africa/detienes-siete-sospechosos-masacres-de-cristianos-nigeria",
-   "d": "2026-12-17T01:04:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/nigeriapais-300326-1774908605?f=auto",
-   "r": "A pesar de los arrestos, cientos de militantes siguen libres y los defensores de la libertad religiosa temen que Nigeria no esté haciendo lo suficiente para…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Estudio: suben 48% las muertes maternas tras retirar los controles presenciales de la píldora abortiva",
-   "u": "https://www.ewtnnews.com/es/mundo/america/estudio-muertes-maternas-pildora-abortiva-estados-unidos",
-   "d": "2026-12-16T22:48:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/Clean_Water_for_All_Life_Act_Press_Conference-4_v4tvtd?f=auto",
-   "r": "Un análisis de datos muestra que en EE.UU. aumentaron en 48% las muertes por \"embarazo con resultado abortivo\" tras la eliminación de las medidas de seguridad…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -260,16 +270,6 @@
    "d": "2026-12-16T16:16:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/09/16/1796831827766.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El informe anual del International Rescue Committee denuncia la creciente normalización de los conflictos armados y el progresivo debilitamiento de la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Junto al Papa, jóvenes de Tierra Santa reiteran que la guerra no es la solución",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-audiencia-general-peregrinos.html",
-   "d": "2026-12-16T15:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/16/2026-12-16-udienza-generale/1797421331431.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Veinte jóvenes de Tierra Santa, procedentes de las parroquias de Taybeh, Aboud, Ain Arik y Jerusalén, asistieron a la audiencia general en el Aula Pablo VI.…"
   },
   {
    "src": "diocesis",
