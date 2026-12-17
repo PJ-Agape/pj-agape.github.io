@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T10:28:45.841Z",
+ "actualizado": "2026-12-17T18:01:56.996Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,196 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "World Fraternity Report: Superando los conflictos en la comunión",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/world-fraternity-report-sor-smerilli-dicasterio-desarrollo.html",
+   "d": "2026-12-17T17:09:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/world-fraternity-report-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Promovido por The Economy of Francesco con HURfuture-LUMSA y el Dicasterio para el Servicio del Desarrollo Humano Integral, se presentó, hoy, en Roma, el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Buenos Aires prepara un homenaje musical para revivir la visita del Papa León XIV",
+   "u": "https://www.ewtnnews.com/es/mundo/america/concierto-espiritual-papa-leon-xiv",
+   "d": "2026-12-17T16:20:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/bc93ac36-1294-4acb-8e57-e11d563cb0eb?f=auto",
+   "r": "Los artistas que cantaron para el Papa León XIV durante su visita a Argentina ofrecerán un “concierto espiritual” en la Basílica Nuestra Señora del Pilar, de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV recibirá este sábado a Juan Carlos I, rey emérito de España",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/leon-xiv-juan-carlos-i",
+   "d": "2026-12-17T15:30:55.000Z",
+   "img": "https://cdn.ewtn.com/v1/5d0aad32-2cfb-49e4-9167-5273c8adec1a?f=auto",
+   "r": "Será el primer encuentro de Juan Carlos I con un Pontífice desde su abdicación en 2014, tras una larga relación con sus predecesores."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "“No basta con silenciar las armas”: el padre Meza ante la violencia en Colombia",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/la-pastoral-social-de-colombia-y-la-importancia-de-la-caridad.html",
+   "d": "2026-12-17T15:23:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/jira-46.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El director del Secretariado Nacional de Pastoral Social – Cáritas Colombiana, padre Diego Meza, analiza la cultura del terror, las economías que sostienen el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV pide acabar con “prejuicios”: Las adicciones también afectan al mundo del éxito y el poder",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-prejuicios-adicciones-exito-poder",
+   "d": "2026-12-17T14:30:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/83e66d96-8732-4620-bb30-ce3cc4989c2f?f=auto",
+   "r": "Alertó de distintas adicciones, como las drogas o el juego de azar, y aseguró que combatirlas \"con la represión, por sí sola\" acaba sólo perjudicando a los…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Cardenal Pizzaballa llega a Gaza para acompañar a los cristianos antes de Navidad",
+   "u": "https://www.ewtnnews.com/es/mundo/cardenal-pizzaballa-gaza-cristianos-navidad",
+   "d": "2026-12-17T14:15:36.000Z",
+   "img": "https://cdn.ewtn.com/v1/d32ac276-b047-4eb9-8b2e-c246286aa671?f=auto",
+   "r": "El Patriarca Latino de Jerusalén fue recibido por sacerdotes, religiosas y familias. El domingo celebrará la Misa de Navidad y acompañará a los niños que…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Rudelli: Ser creativos en el servicio entregándose a los demás",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/sustituto-secretaria-de-estado-vaticano-rudelli-misa-navidad.html",
+   "d": "2026-12-17T13:57:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/messa-natale-palazzo-san-calisto-17122026aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Sustituto de la Secretaría de Estado presidió la tradicional Misa de preparación para la Navidad de la comunidad trabajadora del \"Palazzo San Calisto\", en…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Papa León XIV pide a los obispos polacos “construir puentes” ante las divisiones del país",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-obispos-polacos-puentes",
+   "d": "2026-12-17T13:36:23.000Z",
+   "img": "https://cdn.ewtn.com/v1/9f655e76-bdef-4501-ade5-b2931c9988b7?f=auto",
+   "r": "Los prelados hablaron con el Papa sobre la situación política y social de Polonia y renovaron la invitación para que visite el país."
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Cena de Navidad 2026: alrededor de 200 personas recibieron una muestra de fraternidad y esperanza en la Catedral de Chillán",
+   "u": "https://diocesisdechillan.cl/cena-de-navidad-2026-alrededor-de-200-personas-recibieron-una-muestra-de-fraternidad-y-esperanza-en-la-catedral-de-chillan/",
+   "d": "2026-12-17T13:22:17.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-el-sagra_cena-de-navidad-2026-alr_02-300x168.jpg",
+   "r": "Una jornada de encuentro, solidaridad y servicio permitió concretar los objetivos de esta iniciativa, que reunió a instituciones, voluntarios y colaboradores…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Las 7 antífonas de Adviento que se rezan la semana previa a Navidad",
+   "u": "https://www.ewtnnews.com/es/mundo/las-7-antifonas-de-adviento-que-se-rezan-la-semana-previa-a-navidad",
+   "d": "2026-12-17T12:32:28.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/Nacimiento-Unsplash-14122021?f=auto",
+   "r": "En los días previos a la Navidad, en la oración de las vísperas que se recita en las tardes, la Iglesia invita a rezar las Antífonas de Adviento, llamadas…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Carlos III deroga una prohibición que afectaba a los primeros ministros católicos",
+   "u": "https://www.ewtnnews.com/es/mundo/carlos-iii-prohibicion-ministros-catolicos",
+   "d": "2026-12-17T12:10:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/rey-carlos-nota-1760806181?f=auto",
+   "r": "La nueva ley permite que los jefes de Gobierno puedan asesorar al monarca en los nombramientos de la Iglesia anglicana, sin importar sus creencias religiosas."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a San Lázaro, el amigo que Jesús resucitó de entre los muertos",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-17-de-diciembre-celebramos-a-san-lazaro-el-amigo-que-jesus-resucito-de-entre-los-muertos",
+   "d": "2026-12-17T12:09:33.000Z",
+   "img": "https://cdn.ewtn.com/v1/e468b4e7-8378-40bc-9d81-bbb4a4286c6d?f=auto",
+   "r": "Cada 17 de diciembre es la fiesta de San Lázaro de Betania, amigo cercano de Jesús, hermano de Marta y María, a quien el Señor resucitó de entre los muertos."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Pizzaballa a Eisenkot: que se abra una etapa de reconciliación",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/pizzaballa-eisenkot-reconciliacion-oriente-medio.html",
+   "d": "2026-12-17T12:08:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/aprile/24/patriarcat-latin-de-jerusalem-copy_750xautoAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En una carta de felicitación dirigida al nuevo jefe del Gobierno israelí, el patriarca latino de Jerusalén expresa su deseo de una convivencia renovada dentro…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La Semana del Papa León XIV",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/discursos-encuentros-misas-papa-leon-xiv-actividades.html",
+   "d": "2026-12-17T11:44:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/12/2026-12-12-parrocchia-di-nostra-signora-di-guadalupe---celebrazi/1797075118084.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa León XIV hace un llamado a proteger la dignidad de las personas, fortalecer el compromiso misionero y cuidar la creación. En sus recientes encuentros…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Provocadora campaña de Navidad: \"¿Otro año montando una fiesta por su cumpleaños sin invitarle?\"",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/campana-navidad-fiesta-cumpleanos-invitarle",
+   "d": "2026-12-17T11:35:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/81859fe0-2687-42f8-b1a6-598dcc3508fe?f=auto",
+   "r": "La Asociación Católica de Propagandistas anima a los españoles a no olvidarse de \"invitar\" a Jesús a las celebraciones de Navidad."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: “Que cada persona pueda redescubrir la belleza de su propia dignidad”",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-operadores-lucha-contra-las-adicciones.html",
+   "d": "2026-12-17T11:15:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/17/2026-12-17-operatori-impegnati-nella-prevenzione-e-nel-recupero-/1797506833100.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Todas las adicciones son “distintas caras de una misma sed insaciable, engaños que prometen alivio y terminan robando el futuro y envenenando la mente y el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Arena del Caribe, arte huichol y espejos: nacimientos hispanoamericanos conquistan el Vaticano",
+   "u": "https://www.ewtnnews.com/es/vaticano/nacimientos-america-latina-conquistan-vaticano",
+   "d": "2026-12-17T11:00:42.000Z",
+   "img": "https://cdn.ewtn.com/v1/b012cbd9-68ef-40d7-8a51-f0a4010cb905?f=auto",
+   "r": "Desde la sierra huichola de México hasta las playas del Caribe, pasando por el arte contemporáneo venezolano y paraguayo, los nacimientos muestran la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ghana: las hermanas siembran esperanza en una tierra marcada por la violencia",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/sisters-project-ghana-ninos-monjas-escuela-educacion.html",
+   "d": "2026-12-17T10:39:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/07/sp210-foto-cop.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En Sankore, escenario de reiteradas violencias políticas, las religiosas de la Congregación de las Hijas de la Santísima Trinidad promueven la cultura de la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Pakistán en emergencia alimentaria: Una de cada cinco personas no come",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/pakistan-15-millones-personas-en-riesgo-emergencia-alimentaria.html",
+   "d": "2026-12-17T09:47:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/giugno/19/WFP_GazaAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La alerta conjunta del Programa Mundial de Alimentos (PMA) y la FAO, que denuncian una crisis humanitaria agravada por la sequía y la escalada de los precios.…"
+  },
   {
    "src": "vatican",
    "fuente": "Vatican News",
@@ -52,76 +242,6 @@
    "r": "Un análisis de datos muestra que en EE.UU. aumentaron en 48% las muertes por \"embarazo con resultado abortivo\" tras la eliminación de las medidas de seguridad…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispos de Colombia llaman a rezar la Novena de Navidad con esperanza en medio del conflicto armado",
-   "u": "https://www.ewtnnews.com/es/mundo/america/colombia-mensaje-novena-de-navidad",
-   "d": "2026-12-16T21:09:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/Nacimiento_Christiane_Pixabay_021222?f=auto",
-   "r": "Este 16 de diciembre comienza en la Novena de Navidad, una tradición que suele unir a las familias colombianas alrededor del pesebre."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Cardenal francés defiende la libertad religiosa en el juicio por el atentado de Niza en 2020",
-   "u": "https://www.ewtnnews.com/es/mundo/cardenal-frances-libertad-religiosa-niza",
-   "d": "2026-12-16T19:59:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/9a2f1f77-5312-4b2f-b5ca-d6a1bc4fae71?f=auto",
-   "r": "El presidente de los obispos franceses compareció ante el tribunal que revisa la condena por el ataque contra una basílica en 2020. Recordó que las víctimas…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La sangre de San Genaro no se licúa el 16 de diciembre por primera vez desde 2020",
-   "u": "https://www.ewtnnews.com/es/mundo/europa/sangre-san-genaro-solida-napoles",
-   "d": "2026-12-16T18:43:52.000Z",
-   "img": "https://cdn.ewtn.com/v1/images/januarius?f=auto",
-   "r": "El milagro de la licuefacción de la sangre de San Genaro no sucedió este 16 de diciembre, tradicionalmente considerado un mal augurio para la ciudad de Nápoles."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La Diócesis de Phoenix celebrará el Rito de Elección en el estadio de los Diamondbacks ante el \"crecimiento masivo\" de conversos",
-   "u": "https://www.ewtnnews.com/es/mundo/america/phoenix-rito-eleccion-estadio-conversos",
-   "d": "2026-12-16T18:20:45.000Z",
-   "img": "https://cdn.ewtn.com/v1/8f58bd82-c8ce-49d5-927a-46b53d99899a?f=auto",
-   "r": "El gigantesco recinto albergará el evento mientras la Iglesia en Estados Unidos experimenta un crecimiento \"vertiginoso\", informó la diócesis."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV habla con el presidente de Israel e insta al fin de la violencia en Cisjordania",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-presidente-israel-isaac-herzog",
-   "d": "2026-12-16T18:02:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/be4cbc2a-e621-4924-8aee-78dcf0e83e5c?f=auto",
-   "r": "El Pontífice conversó este miércoles con el presidente israelí, Isaac Herzog."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Un nuevo ataque contra la Policía en Dagua, Colombia, daña por segunda vez la iglesia del Carmen",
-   "u": "https://www.ewtnnews.com/es/mundo/america/arzobispo-colombiano-ataque-iglesia",
-   "d": "2026-12-16T17:31:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/141021_lennon-caranzo-unsplash?f=auto",
-   "r": "El arzobispo de Cali dijo que la primera vez fue el 25 de noviembre, cuando durante un ataque contra la estación de Policía, “el dron y la granada impactaron…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Grupo del Sínodo propone apoyo psicológico a obispos ante la “proliferacion” de casos de agotamiento y depresión",
-   "u": "https://www.ewtnnews.com/es/vaticano/sinodo-respuestas-burnout-depresion-obispos",
-   "d": "2026-12-16T16:39:13.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/sinodo-sinodalidad-daniel-ibanez-ewtn-news-en-vivo-18102024_zhhym8?f=auto",
-   "r": "También recomienda establecer “períodos adecuados de descanso físico y renovación espiritual” para prevenir el desgaste derivado de las responsabilidades…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -142,16 +262,6 @@
    "r": "El informe anual del International Rescue Committee denuncia la creciente normalización de los conflictos armados y el progresivo debilitamiento de la…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Profanan y decapitan una imagen de la Virgen a pocos metros del Santuario de Lourdes",
-   "u": "https://www.ewtnnews.com/es/eventos/profanan-decapitan-imagen-virgen-lourdes",
-   "d": "2026-12-16T16:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/0c9f4ee7-fc84-4658-8a65-d3d34bca645e?f=auto",
-   "r": "En la casa de las religiosas de La Asunción se han producido actos vandálicos, entre ellos la profanación de una imagen de la Virgen María."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -162,56 +272,6 @@
    "r": "Veinte jóvenes de Tierra Santa, procedentes de las parroquias de Taybeh, Aboud, Ain Arik y Jerusalén, asistieron a la audiencia general en el Aula Pablo VI.…"
   },
   {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cuba: indulto presidencial para más de 700 detenidos con motivo de la Navidad",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/cuba-indulto-presidencial-detenidos-fiestas-navidenas.html",
-   "d": "2026-12-16T15:18:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2025/01/16/17/1737046425996.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La medida fue decidida por el gobierno también en virtud de las relaciones respetuosas entre Cuba y la Santa Sede. Desde 2011, más de 11.000 personas se…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "\"¡Que resucite la Navidad!\" para combatir la melancolía, exclama Mons. Luis Argüello",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/resucite-navidad-combatir-melancolia-arguello",
-   "d": "2026-12-16T15:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/008a7c10-ad64-47b0-ae64-53e7469c5c81?f=auto",
-   "r": "El Arzobispo de Valladolid, Mons. Luis Argüello, invitó a recuperar el asombro de la fe y \"resucitar la Navidad\" para combatir la melancolía que estas fechas…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La Santa Sede en la ONU: La IA debe estar al servicio de todos",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/la-santa-sede-en-la-onu-la-ia-debe-estar-al-servicio-de-todos.html",
-   "d": "2026-12-16T14:50:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/10/15/1796912228752.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Con ocasión de la reunión plenaria informal de la Asamblea General, sobre el tema “Inteligencia artificial responsable: una transformación que nos corresponde…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La Iglesia en Guayaquil moviliza a sus parroquias tras inundaciones que dejan más de 60 muertos",
-   "u": "https://www.ewtnnews.com/es/mundo/america/iglesia-ecuador-centros-acopio-inundaciones",
-   "d": "2026-12-16T14:05:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/dac13f0d-8156-4c50-ab9d-06b34828efad?f=auto",
-   "r": "Las parroquias de Guayaquil se han organizado para recibir donaciones y llevar ayuda a las familias golpeadas por las lluvias causadas por el fenómeno de El…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Polonia, el cardenal Dziwisz: la libertad exige vigilancia",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/polonia-dziwisz-misa-aniversario-ley-marcial-libertad.html",
-   "d": "2026-12-16T13:52:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/13/whatsapp-image-2026-12-13-at-16-18-04-2-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En el 45º aniversario de la proclamación de la ley marcial en el país, el cardenal presidió la misa en la iglesia de Nuestra Señora de Częstochowa en Nowa…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -220,56 +280,6 @@
    "d": "2026-12-16T13:17:46.000Z",
    "img": "",
    "r": "Los cursos se realizarán del 12 al 14 de enero de 2027 en el Colegio San Vicente de Chillán. Las inscripciones se realizan en línea y el valor es de $5.000.…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El obispo: un discípulo siempre necesitado de la formación",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/el-obispo-un-discipulo-siempre-necesitado-de-la-formacion.html",
-   "d": "2026-12-16T13:01:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/05/28/2026-05-28-vescovi-della-conferenza-episcopale-italiana/1779958902075.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Publicación de la tercera y última parte del Informe final del Grupo de Estudio n.º 7 Itinerarios coordinados entre Santa Sede, organismos continentales y…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Obispos mozambiqueños exigen el fin del conflicto en Cabo Delgado",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/obispos-mozambiquenos-exigen-fin-del-conflicto-en-cabo-delgado.html",
-   "d": "2026-12-16T12:42:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2022/10/04/19/1664905683596.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Los obispos católicos de la Provincia Eclesiástica de Nampula, en Mozambique, condenan las masacres de civiles en Cabo Delgado y piden el fin inmediato del…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Obispos colombianos: La Navidad no debe estar acompañada del miedo",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/obispos-colombianos-la-navidad-no-debe-estar-acompanada-de-miedo.html",
-   "d": "2026-12-16T12:19:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/10/03/1796868737707.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Inicia la Novena de Aguinaldos este 16 de diciembre, y con ella los obispos colombianos exhortan a respetar la vida y la integridad de las personas en medio…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Premio Sájarov, concedido a la Corte Penal Internacional",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/el-premio-sajarov-concedido-a-la-corte-penal-internacional.html",
-   "d": "2026-12-16T12:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/15/13/1797337018392.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Parlamento Europeo reconoce en Estrasburgo la defensa de la libertad de pensamiento de los jueces y funcionarios de la Corte de La Haya. La presidenta de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La cercanía del Papa a las poblaciones afectadas por el terremoto en China",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-china-terremoto-cercania-victimas.html",
-   "d": "2026-12-16T11:28:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/15/04/1797306445647.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la audiencia general en el Aula Pablo VI, León XIV dirigió su pensamiento a las víctimas del terremoto de este 14 de diciembre en las provincias de Gansu y…"
   },
   {
    "src": "diocesis",
@@ -350,16 +360,6 @@
    "d": "2026-12-05T03:52:54.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/EDJ-DIA1-00000001-150x150.jpg",
    "r": "La jornada inaugural se desarrolló en la Plaza de Armas de Quillón, frente a la Parroquia Inmaculada Concepción, donde se realizó el acto inaugural y la…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Quirihue celebró la tradicional Misa de Las Espigas en el inicio del Adviento",
-   "u": "https://diocesisdechillan.cl/quirihue-celebro-la-tradicional-misa-de-las-espigas-en-el-inicio-del-adviento/",
-   "d": "2026-11-30T16:03:55.000Z",
-   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-8.13.44-PM-150x150.jpeg",
-   "r": "En la mañana de este domingo 29 de noviembre, la comunidad de Quirihue celebró la tradicional Misa de Las Espigas, coincidiendo con el Primer Domingo de…"
   }
  ]
 }
