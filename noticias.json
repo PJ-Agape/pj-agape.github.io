@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T21:22:10.133Z",
+ "actualizado": "2026-12-17T01:54:20.044Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -25,7 +25,27 @@
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "La Iglesia en Colombia pide iniciar la Novena de Navidad con esperanza para el país",
+   "t": "Nigeria detiene a 7 sospechosos de masacres de comunidades cristianas, cientos siguen en libertad",
+   "u": "https://www.ewtnnews.com/es/mundo/africa/detienes-siete-sospechosos-masacres-de-cristianos-nigeria",
+   "d": "2026-12-17T01:04:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/nigeriapais-300326-1774908605?f=auto",
+   "r": "A pesar de los arrestos, cientos de militantes siguen libres y los defensores de la libertad religiosa temen que Nigeria no esté haciendo lo suficiente para…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Estudio: suben 48% las muertes maternas tras retirar los controles presenciales de la píldora abortiva",
+   "u": "https://www.ewtnnews.com/es/mundo/america/estudio-muertes-maternas-pildora-abortiva-estados-unidos",
+   "d": "2026-12-16T22:48:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/Clean_Water_for_All_Life_Act_Press_Conference-4_v4tvtd?f=auto",
+   "r": "Un análisis de datos muestra que en EE.UU. aumentaron en 48% las muertes por \"embarazo con resultado abortivo\" tras la eliminación de las medidas de seguridad…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispos de Colombia llaman a rezar la Novena de Navidad con esperanza en medio del conflicto armado",
    "u": "https://www.ewtnnews.com/es/mundo/america/colombia-mensaje-novena-de-navidad",
    "d": "2026-12-16T21:09:00.000Z",
    "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/Nacimiento_Christiane_Pixabay_021222?f=auto",
@@ -182,16 +202,6 @@
    "r": "En el 45º aniversario de la proclamación de la ley marcial en el país, el cardenal presidió la misa en la iglesia de Nuestra Señora de Częstochowa en Nowa…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV ensalza a San Jan Sarkander, mártir que defendió el sigilo de la confesión",
-   "u": "https://www.ewtnnews.com/es/vaticano/secreto-confesion-san-jan-sarkander",
-   "d": "2026-12-16T13:30:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/d8ea465c-211f-4dbf-ba08-1d565aa26c8b?f=auto",
-   "r": "El Papa León XIV ensalzó la figura de este mártir polaco, que entregó su vida por defender el sigilo de la Confesión."
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -210,16 +220,6 @@
    "d": "2026-12-16T13:01:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/05/28/2026-05-28-vescovi-della-conferenza-episcopale-italiana/1779958902075.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Publicación de la tercera y última parte del Informe final del Grupo de Estudio n.º 7 Itinerarios coordinados entre Santa Sede, organismos continentales y…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Decenas de militares españoles en misión reciben los sacramentos de iniciación cristiana",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/militares-espanoles-sacramentos-iniciacion-cristiana",
-   "d": "2026-12-16T12:55:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/679d93c6-e655-4015-baf2-b4904dae2b50?f=auto",
-   "r": "Decenas de militares españoles recibieron los sacramentos de la iniciación cristiana en las últimas semanas, de forma especial en el curso de diferentes…"
   },
   {
    "src": "vatican",
