@@ -1,19 +1,23 @@
 {
  "handle": "@magnificat.tv-fm",
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
- "via": "rss",
+ "via": "streams (rss 503)",
  "vistos": [
+  "⚡✝️ ESTRENO León XIV planta cara al cisma lefebvriano: ¿son ellos los únicos católicos verdaderos?",
+  "Santa Misa de Hoy | Feria de Adviento (18-12-2026) | Pbro. Santiago Martín, FM",
+  "Acompaña a María de Nazaret a Belén. Día 2. | Homilía, Feria Tiempo de Adviento | P. Santiago Martín",
   "Homilía│ Jueves, III semana de Adviento 17.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
   "La Santa Misa de Hoy | Jueves, III semana de Adviento (17-12-2026) | Pbro. Javier Martín, FM",
   "Acompaña a María de Nazaret a Belén. Día 1. | Homilía, Feria Tiempo de Adviento | P. Santiago M",
   "Homilía│ Martes, III semana de Adviento 15.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
-  "León XIV: conservador en los Cardenales, continuidad con Francisco en Amoris Laetitia | Más Noticias",
-  "Santa Misa de Hoy | Miércoles III Semana de Adviento (16-12-2026) | Pbro. Santiago Martín, FM",
-  "\"Dichoso tú si no te Sientes Defraudado por Cristo\" | Homilía de Miércoles | P. Santiago Martín, FM",
-  "Homilía│ San Juan de la Cruz, presbítero 14.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│"
+  "León XIV: conservador en los Cardenales, continuidad con Francisco en Amoris Laetitia | Más Noticias"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
+  "2026-12-18": {
+   "id": "WbW4J_fhIFs",
+   "title": "Santa Misa de Hoy | Feria de Adviento (18-12-2026) | Pbro. Santiago Martín, FM"
+  },
   "2026-12-17": {
    "id": "xSLcW-INPEg",
    "title": "La Santa Misa de Hoy | Jueves, III semana de Adviento (17-12-2026) | Pbro. Javier Martín, FM"
@@ -53,10 +57,6 @@
   "2026-12-08": {
    "id": "Mw8qK-IvAG8",
    "title": "La Santa Misa de Hoy | Inmaculada Concepción De La Virgen María  (08-12-2026) | P. Javier Martín, FM"
-  },
-  "2026-12-07": {
-   "id": "qRZ7A1rU4CU",
-   "title": "La Santa Misa de Hoy | San Ambrosio, obispo y doctor  (07-12-2026) | P. Alberto Hernandez, FM"
   }
  }
 }

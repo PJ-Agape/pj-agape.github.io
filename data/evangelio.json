@@ -1,19 +1,12 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-16": {
-   "titulo": "Miércoles de la 3.ª semana de Adviento",
-   "cita": "Lc 7,19-23",
-   "frase": "¡Y feliz aquel para quien yo no sea motivo de tropiezo!",
-   "reflexion": "LCM4l0KarDI",
-   "video": "cCGTu2waQo0"
-  },
   "2026-12-17": {
    "titulo": "Feria de Adviento: Semana antes de Navidad (17 dic.)",
    "cita": "Mt 1,1-17",
    "frase": "Jacob fue padre de José, el esposo de María, de la cual nació Jesús, que es llamado Cristo.",
-   "reflexion": "zIbWvvhuqvg",
-   "video": "4lv4SZ4MLsA"
+   "video": "4lv4SZ4MLsA",
+   "reflexion": "zIbWvvhuqvg"
   },
   "2026-12-18": {
    "titulo": "Feria de Adviento: Semana antes de Navidad (18 dic.)",
@@ -60,6 +53,11 @@
    "titulo": "San Esteban, promártir",
    "cita": "Mt 10,17-22",
    "frase": "No se preocupen de cómo van a hablar o qué van a decir: lo que deban decir se les dará en ese momento."
+  },
+  "2026-12-27": {
+   "titulo": "La Sagrada Familia de Jesús, María y José",
+   "cita": "Lc 2,22-40",
+   "frase": "El niño iba creciendo y se fortalecía, lleno de sabiduría, y la gracia de Dios estaba con él."
   }
  }
 }
