@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T05:51:29.545Z",
+ "actualizado": "2026-12-18T13:17:30.278Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,116 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "India: aumenta el número de muertos tras la explosión en Bengala Occidental",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/india-aumenta-el-numero-muertos-explosion-en-bengala-occidental.html",
+   "d": "2026-12-18T12:32:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/18/11/1797590810811.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El número de víctimas del accidente ocurrido el domingo en una mina de carbón asciende a 42. Mientras tanto, se desvanecen las esperanzas de encontrar con…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Hermana Gónzalez: El Papa nos invita a tomar “decisiones conscientes y justas”",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/hermana-gonzalez-el-papa-nos-invita-a-tomar-decisiones-conscie.html",
+   "d": "2026-12-18T12:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/18/image-2026-12-18-at-13-21-36.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Este viernes, 18 de diciembre, en nuestro programa Estudio 9 dialogamos con la hermana Karina González Risco, FIC, Vicepostuladora de las Causas de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "TEXTO COMPLETO: Última predicación de Adviento ante el Papa León XIV y la Curia Romana",
+   "u": "https://www.ewtnnews.com/es/vaticano/predicacion-adviento-papa-curia-romana",
+   "d": "2026-12-18T12:15:05.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/sfo4912?f=auto",
+   "r": "“Bendita eres tú, hija”. Historias bíblicas de mujeres que prepararon el ‘sí’ de María. Este ha sido el tema de los tres sermones de Adviento."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV a los jóvenes: «Cada uno de ustedes es una obra maestra única»",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-a-jovenes-cada-uno-de-ustedes-es-una-obra-maestra-unica.html",
+   "d": "2026-12-18T11:55:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/18/2026-12-18-ragazzi-dell-azione-cattolica-italiana/1797594717618.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa León recibió este viernes a cerca de cien miembros de la Acción Católica de Niños y Adolescentes en la Sala del Consistorio del Vaticano. Con su…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Vaticano y Armenia emiten sellos por los 350 años del nacimiento de Mekhitar",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/vaticano-sellos-350-anos-mekhitar-de-sebaste.html",
+   "d": "2026-12-18T11:33:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/screenshot-2026-12-15-alle-14-11-37aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Una iniciativa conjunta para rendir homenaje al fundador de la Congregación Mekhitarista y su contribución a la cultura, la lengua y la vida espiritual…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Senador electo Talarico se reúne con el Papa tras afirmar que ICE detendría a la Sagrada Familia",
+   "u": "https://www.ewtnnews.com/es/vaticano/talarico-papa-ice-sagrada-familia",
+   "d": "2026-12-18T11:22:16.000Z",
+   "img": "https://cdn.ewtn.com/v1/8022c6ff-005c-48b9-af1d-a811b1e016c1?f=auto",
+   "r": "El político demócrata invitó al pontífice a visitar Texas días después de afirmar que la Sagrada Familia sería detenida si estuviera en Estados Unidos hoy."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a la Virgen de la O, protectora y amparo de las mujeres embarazadas",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-18-de-diciembre-celebramos-a-la-virgen-de-la-o-amparo-y-proteccion-de-las-mujeres-embarazadas",
+   "d": "2026-12-18T11:11:22.000Z",
+   "img": "https://cdn.ewtn.com/v1/953875c1-6077-4a53-bd13-bbee8927965e?f=auto",
+   "r": "Cada 18 de diciembre la Iglesia celebra a la Madre de Dios bajo la advocación de la “Virgen de la Esperanza”, conocida popularmente como la “Virgen de la O”."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Hermano Sabé: Sin los cristianos, Siria perdería su identidad",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/hermano-sabe-sin-los-cristianos-siria-perderia-su-identidad.html",
+   "d": "2026-12-18T11:11:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2025/06/24/16/1750774639777.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La comunidad cristiana de Siria teme por su supervivencia en el país, ya que un persistente clima de violencia, la crisis económica y los retrasos en la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Etiopía: La guerra dificulta el acceso a la atención médica en Amhara",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/etiopia-la-guerra-dificulta-el-acceso-a-la-atencion-medica-en-a.html",
+   "d": "2026-12-18T10:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/10/20/08/1792478702944.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Las ambulancias no pueden llegar a las aldeas y muchas mujeres se ven obligadas a dar a luz en casa. El riesgo de reclutamiento forzoso de jóvenes por las…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Pizzaballa en Gaza por Navidad: Visitas y encuentros con toda la comunidad",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/pizzaballa-en-gaza-por-navidad-visitas-y-encuentros-con-toda-la.html",
+   "d": "2026-12-18T09:10:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/2026-12-17-il-cardinale-pierbattista-pizzaballa-patriarca-latino-di-gerusalemme-e-arrivato1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Patriarca Latino de Jerusalén llegó hoy a la Franja para su tradicional visita pastoral prenavideña a la Parroquia de la Sagrada Familia. Lo acompañó la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Pasolini: De Ester y María, el valor de no dejar que sea el miedo a decidir",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/pasolini-de-ester-y-maria-el-valor-de-no-dejar-que-sea-el-mied.html",
+   "d": "2026-12-18T08:45:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/18/2026-12-18-predica-di-avvento/1797583634998.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Tercera y última meditación de Adviento del Predicador de la Casa Pontificia, en el Aula Pablo VI, en presencia de León XIV. La figura de la joven huérfana…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -142,16 +252,6 @@
    "r": "Alertó de distintas adicciones, como las drogas o el juego de azar, y aseguró que combatirlas \"con la represión, por sí sola\" acaba sólo perjudicando a los…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Cardenal Pizzaballa llega a Gaza para acompañar a los cristianos antes de Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/cardenal-pizzaballa-gaza-cristianos-navidad",
-   "d": "2026-12-17T14:15:36.000Z",
-   "img": "https://cdn.ewtn.com/v1/d32ac276-b047-4eb9-8b2e-c246286aa671?f=auto",
-   "r": "El Patriarca Latino de Jerusalén fue recibido por sacerdotes, religiosas y familias. El domingo celebrará la Misa de Navidad y acompañará a los niños que…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -162,16 +262,6 @@
    "r": "El Sustituto de la Secretaría de Estado presidió la tradicional Misa de preparación para la Navidad de la comunidad trabajadora del \"Palazzo San Calisto\", en…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Papa León XIV pide a los obispos polacos “construir puentes” ante las divisiones del país",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-obispos-polacos-puentes",
-   "d": "2026-12-17T13:36:23.000Z",
-   "img": "https://cdn.ewtn.com/v1/9f655e76-bdef-4501-ade5-b2931c9988b7?f=auto",
-   "r": "Los prelados hablaron con el Papa sobre la situación política y social de Polonia y renovaron la invitación para que visite el país."
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -180,96 +270,6 @@
    "d": "2026-12-17T13:22:17.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-el-sagra_cena-de-navidad-2026-alr_02-300x168.jpg",
    "r": "Una jornada de encuentro, solidaridad y servicio permitió concretar los objetivos de esta iniciativa, que reunió a instituciones, voluntarios y colaboradores…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Las 7 antífonas de Adviento que se rezan la semana previa a Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/las-7-antifonas-de-adviento-que-se-rezan-la-semana-previa-a-navidad",
-   "d": "2026-12-17T12:32:28.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/Nacimiento-Unsplash-14122021?f=auto",
-   "r": "En los días previos a la Navidad, en la oración de las vísperas que se recita en las tardes, la Iglesia invita a rezar las Antífonas de Adviento, llamadas…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Pizzaballa a Eisenkot: que se abra una etapa de reconciliación",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/pizzaballa-eisenkot-reconciliacion-oriente-medio.html",
-   "d": "2026-12-17T12:08:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/aprile/24/patriarcat-latin-de-jerusalem-copy_750xautoAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En una carta de felicitación dirigida al nuevo jefe del Gobierno israelí, el patriarca latino de Jerusalén expresa su deseo de una convivencia renovada dentro…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La Semana del Papa León XIV",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/discursos-encuentros-misas-papa-leon-xiv-actividades.html",
-   "d": "2026-12-17T11:44:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/12/2026-12-12-parrocchia-di-nostra-signora-di-guadalupe---celebrazi/1797075118084.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa León XIV hace un llamado a proteger la dignidad de las personas, fortalecer el compromiso misionero y cuidar la creación. En sus recientes encuentros…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: “Que cada persona pueda redescubrir la belleza de su propia dignidad”",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-operadores-lucha-contra-las-adicciones.html",
-   "d": "2026-12-17T11:15:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/17/2026-12-17-operatori-impegnati-nella-prevenzione-e-nel-recupero-/1797506833100.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Todas las adicciones son “distintas caras de una misma sed insaciable, engaños que prometen alivio y terminan robando el futuro y envenenando la mente y el…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Ghana: las hermanas siembran esperanza en una tierra marcada por la violencia",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/sisters-project-ghana-ninos-monjas-escuela-educacion.html",
-   "d": "2026-12-17T10:39:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/07/sp210-foto-cop.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En Sankore, escenario de reiteradas violencias políticas, las religiosas de la Congregación de las Hijas de la Santísima Trinidad promueven la cultura de la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Pakistán en emergencia alimentaria: Una de cada cinco personas no come",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/pakistan-15-millones-personas-en-riesgo-emergencia-alimentaria.html",
-   "d": "2026-12-17T09:47:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/giugno/19/WFP_GazaAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La alerta conjunta del Programa Mundial de Alimentos (PMA) y la FAO, que denuncian una crisis humanitaria agravada por la sequía y la escalada de los precios.…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Obispos hondureños celebran encuentro navideño y comparten desafíos pastorales",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/obispos-honduras-celebran-encuentro-navideno-desafios-pastorales.html",
-   "d": "2026-12-17T08:47:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/whatsapp-image-2026-12-16-at-14-21-30-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Del 14 al 16 de diciembre, los obispos de Honduras celebraron su encuentro anual de preparación para la Navidad en la ciudad de La Ceiba, en el Caribe…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Conversación telefónica entre León XIV y Herzog sobre la emergencia en Gaza",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-herzog-conversan-preocupacion-por-emergencia-gaza.html",
-   "d": "2026-12-16T16:34:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2025/09/04/2025-09-04-s-e--il-signor-isaac-herzog--presidente-dello-stato-d/1756976497291.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Un comunicado de la Oficina de Prensa de la Santa Sede informa sobre el coloquio que mantuvieron el Pontífice y el presidente israelí esta tarde, 16 de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Guerras interminables: 20 países en riesgo humanitario para 2027",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/guerras-interminables-20-paises-en-riesgo-humanitario-para-2027.html",
-   "d": "2026-12-16T16:16:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/09/16/1796831827766.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El informe anual del International Rescue Committee denuncia la creciente normalización de los conflictos armados y el progresivo debilitamiento de la…"
   },
   {
    "src": "diocesis",
