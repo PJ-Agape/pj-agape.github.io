@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T22:26:32.281Z",
+ "actualizado": "2026-12-18T05:51:29.545Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Iglesia en EE.UU. pide solidaridad con cristianos nigerianos mientras gobierno condena \"matanza\"",
+   "u": "https://www.ewtnnews.com/es/mundo/africa/iglesia-catolica-estados-unidos-solidaridad-con-cristianos-nigerianos",
+   "d": "2026-12-18T01:22:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/Archbishop_Borys_Gudziak_of_the_Ukrainian_Catholic_Archeparchy_of_Philadelphia_rsyx9b?f=auto",
+   "r": "El Comité de Justicia Internacional y Paz de los Obispos de EE.UU. pidió apoyo para los cristianos nigerianos, mientras que la Casa Blanca afirma que está…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Homenaje a Francisco: una placa conmemorativa recordará la habitación que ocupaba en Santa Marta",
+   "u": "https://www.ewtnnews.com/es/vaticano/placa-francisco-habitacion-santa-marta",
+   "d": "2026-12-18T00:30:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/CuadroPapaFrancisco_061026_reml6f?f=auto",
+   "r": "Será un acto privado al que están invitados, además de los residentes en Santa Marta, todos los miembros de la Curia Romana."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Feria Católica: un proyecto que nació ante el Santísimo y hoy reúne a cientos de emprendedores",
+   "u": "https://www.ewtnnews.com/es/mundo/america/feria-catolica-proyecto-santisimo-emprendedores",
+   "d": "2026-12-17T23:42:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/74c3eee8-e4f2-41fb-9e5e-6afd4b15f149?f=auto",
+   "r": "En medio de una crisis laboral, Lucía Astarloa se confió a la voluntad de Dios. Hoy relata la historia de Feria Católica, un proyecto que nació frente al…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "¿Quién fue Pedro más allá de sus caídas? Un libro explora su relación con Jesús",
+   "u": "https://www.ewtnnews.com/es/mundo/america/pedro-caidas-libro-relacion-jesus",
+   "d": "2026-12-17T22:39:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/e28afffc-f7c5-4ddb-af4b-029b808df8ef?f=auto",
+   "r": "El autor Federico Carranza propone acercarse a la historia de San Pedro para descubrir cómo Jesús transforma las fragilidades humanas y nos invita a vivir una…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -152,26 +192,6 @@
    "r": "En los días previos a la Navidad, en la oración de las vísperas que se recita en las tardes, la Iglesia invita a rezar las Antífonas de Adviento, llamadas…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Reino Unido levanta el veto a primeros ministros católicos y judíos en nombramientos anglicanos",
-   "u": "https://www.ewtnnews.com/es/mundo/carlos-iii-prohibicion-ministros-catolicos",
-   "d": "2026-12-17T12:10:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/rey-carlos-nota-1760806181?f=auto",
-   "r": "La nueva ley permite que los jefes de Gobierno puedan asesorar al monarca en los nombramientos de la Iglesia anglicana, sin importar sus creencias religiosas."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy celebramos a San Lázaro, el amigo que Jesús resucitó de entre los muertos",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-17-de-diciembre-celebramos-a-san-lazaro-el-amigo-que-jesus-resucito-de-entre-los-muertos",
-   "d": "2026-12-17T12:09:33.000Z",
-   "img": "https://cdn.ewtn.com/v1/e468b4e7-8378-40bc-9d81-bbb4a4286c6d?f=auto",
-   "r": "Cada 17 de diciembre es la fiesta de San Lázaro de Betania, amigo cercano de Jesús, hermano de Marta y María, a quien el Señor resucitó de entre los muertos."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -192,16 +212,6 @@
    "r": "El Papa León XIV hace un llamado a proteger la dignidad de las personas, fortalecer el compromiso misionero y cuidar la creación. En sus recientes encuentros…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Provocadora campaña de Navidad: \"¿Otro año montando una fiesta por su cumpleaños sin invitarle?\"",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/campana-navidad-fiesta-cumpleanos-invitarle",
-   "d": "2026-12-17T11:35:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/81859fe0-2687-42f8-b1a6-598dcc3508fe?f=auto",
-   "r": "La Asociación Católica de Propagandistas anima a los españoles a no olvidarse de \"invitar\" a Jesús a las celebraciones de Navidad."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -210,16 +220,6 @@
    "d": "2026-12-17T11:15:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/17/2026-12-17-operatori-impegnati-nella-prevenzione-e-nel-recupero-/1797506833100.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Todas las adicciones son “distintas caras de una misma sed insaciable, engaños que prometen alivio y terminan robando el futuro y envenenando la mente y el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Arena del Caribe, arte huichol y espejos: nacimientos hispanoamericanos conquistan el Vaticano",
-   "u": "https://www.ewtnnews.com/es/vaticano/nacimientos-america-latina-conquistan-vaticano",
-   "d": "2026-12-17T11:00:42.000Z",
-   "img": "https://cdn.ewtn.com/v1/b012cbd9-68ef-40d7-8a51-f0a4010cb905?f=auto",
-   "r": "Desde la sierra huichola de México hasta las playas del Caribe, pasando por el arte contemporáneo venezolano y paraguayo, los nacimientos muestran la…"
   },
   {
    "src": "vatican",
