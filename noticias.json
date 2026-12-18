@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:17:30.278Z",
+ "actualizado": "2026-12-18T20:00:11.256Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -22,6 +22,116 @@
  },
  "items": [
   {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Avanzan los trabajos de recuperación de catedrales y basílicas dañadas por el terremoto en Colombia",
+   "u": "https://www.ewtnnews.com/es/mundo/america/restauracion-catedrales-basilicas-terremoto-colombia",
+   "d": "2026-12-18T18:56:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/0ffb2aba-66a5-4398-ba2d-f8644909d303?f=auto",
+   "r": "Cuando ya han pasado más de cuatro meses, las diócesis afectadas continúan apoyando a las poblaciones, pero también se han abocado a la recuperación de los…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Indonesia. Llamado del obispo de Timika al diálogo y la paz en Papúa",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/papua-indonesia-iglesia-doctrina-social-paz-reconciliacion.html",
+   "d": "2026-12-18T16:56:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/jira-16.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Monseñor Bernardus Bopitwos Baru llama la atención sobre las dificultades de las comunidades desplazadas, las consecuencias del conflicto para la educación de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Visita ad limina. Nemet: «Somos Iglesias minoritarias, pero custodiamos la fe»",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/visita-ad-limina-serbia-montenegro-kosovo-macedonia-del-norte.html",
+   "d": "2026-12-18T16:52:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/18/2026-12-18-conferenza-episcopale-internazionale-dei-santi-cirill/1797589620519.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El arzobispo de Belgrado ha sido recibido en audiencia por León XIV junto con los obispos de la Conferencia Episcopal Internacional de San Cirilo y San…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Miles de fieles despiden a Wilson Tamayo en Medellín en una emotiva misa de exequias",
+   "u": "https://www.ewtnnews.com/es/mundo/america/wilson-tamayo-medellin-misa-exequias",
+   "d": "2026-12-18T16:41:44.000Z",
+   "img": "https://cdn.ewtn.com/v1/292228ac-767c-497a-aab1-f90535ec6a01?f=auto",
+   "r": "La Catedral Metropolitana de Medellín reunió a familiares, amigos y misioneros de Lazos de Amor Mariano para despedir a Wilson Tamayo."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "10 frases para meditar de la última predicación de Adviento ante León XIV",
+   "u": "https://www.ewtnnews.com/es/vaticano/frases-predicacion-adviento-leon-xiv",
+   "d": "2026-12-18T16:16:06.000Z",
+   "img": "https://cdn.ewtn.com/v1/d709548b-d23a-48bd-a487-b365ec96d834?f=auto",
+   "r": "null"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Una llama encendida en Belén recorrerá el mundo para llevar la luz de Cristo esta Navidad",
+   "u": "https://www.ewtnnews.com/es/mundo/llama-belen-luz-cristo-navidad",
+   "d": "2026-12-18T15:31:38.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/tierra-santa-nota?f=auto",
+   "r": "Cada Navidad, la “Luz de la Paz de Belén” viaja desde Tierra Santa hasta distintas ciudades de Europa gracias al compromiso de los scouts católicos de Austria."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La Catedral Santiago de Compostela estrena altar a las puertas de un nuevo Año Santo",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/catedral-santiago-altar-ano-santo",
+   "d": "2026-12-18T14:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/15d153d7-76e1-4fc3-bef8-979fded94fe9?f=auto",
+   "r": "El Arzobispo de Santiago de Compostela, Mons. Francisco José Prieto, presidió la ceremonia de dedicación del nuevo altar de la catedral, tras la renovación…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Predicador del Papa: “Dios nos devuelve el valor para afrontar los peligros”",
+   "u": "https://www.ewtnnews.com/es/vaticano/predicador-papa-dios-valor-peligros",
+   "d": "2026-12-18T13:42:17.000Z",
+   "img": "https://cdn.ewtn.com/v1/4322f7ba-3f22-4e30-b24b-79773799cdd9?f=auto",
+   "r": "El fraile capuchino Roberto Pasolini, Predicador de la Casa Pontificia, dedicó su tercera y última meditación de Adviento, a la figura bíblica de Ester."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Publicado en español volumen que recoge homilías privadas de Benedicto XVI",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/en-espanol-volumen-que-recoge-homilias-privadas-de-benedicto-xvi.html",
+   "d": "2026-12-18T13:12:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/sequenza-01-00-57-08-01-immagine001.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
+   "r": "El volumen, titulado “Dios es la verdadera realidad. Homilías privadas II. Tiempo ordinario”, recoge las homilías dominicales de Benedicto XVI en el curso de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "¿Un mal presagio? Experto en la sangre de San Genaro pide no temer ante la ausencia del milagro",
+   "u": "https://www.ewtnnews.com/es/mundo/sangre-san-genaro-milagro",
+   "d": "2026-12-18T13:10:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/sangre-de-san-genaro-chiesa-di-napoli-06052024?f=auto",
+   "r": "Uno de los custodios de la sangre de San Genaro reflexiona sobre el hecho de que no se haya producido el milagro el 16 de diciembre: es una invitación a rezar…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Alaska: misioneros en los confines de la Tierra",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/alaska-misioneros-en-los-confines-de-la-tierra.html",
+   "d": "2026-12-18T12:59:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/jira-04.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Entrevista con el obispo de Fairbanks, Steven John Maekawa, cuya diócesis ocupa aproximadamente dos tercios del territorio del estado más grande de Estados…"
+  },
+  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -40,6 +150,16 @@
    "d": "2026-12-18T12:30:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/18/image-2026-12-18-at-13-21-36.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Este viernes, 18 de diciembre, en nuestro programa Estudio 9 dialogamos con la hermana Karina González Risco, FIC, Vicepostuladora de las Causas de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Para “conocer a la comunidad”: León XIV continúa la antigua tradición de visitar parroquias en Roma",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-visitar-parroquias-roma",
+   "d": "2026-12-18T12:26:17.000Z",
+   "img": "https://cdn.ewtn.com/v1/078e76f2-900b-487a-b46e-7c02187a3f7e?f=auto",
+   "r": "La tradición de las visitas papales, que se remonta al menos al siglo XVI, alcanzó su apogeo con San Juan Pablo II."
   },
   {
    "src": "aci",
@@ -140,126 +260,6 @@
    "d": "2026-12-18T01:22:00.000Z",
    "img": "https://cdn.ewtn.com/v1/Archbishop_Borys_Gudziak_of_the_Ukrainian_Catholic_Archeparchy_of_Philadelphia_rsyx9b?f=auto",
    "r": "El Comité de Justicia Internacional y Paz de los Obispos de EE.UU. pidió apoyo para los cristianos nigerianos, mientras que la Casa Blanca afirma que está…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Homenaje a Francisco: una placa conmemorativa recordará la habitación que ocupaba en Santa Marta",
-   "u": "https://www.ewtnnews.com/es/vaticano/placa-francisco-habitacion-santa-marta",
-   "d": "2026-12-18T00:30:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/CuadroPapaFrancisco_061026_reml6f?f=auto",
-   "r": "Será un acto privado al que están invitados, además de los residentes en Santa Marta, todos los miembros de la Curia Romana."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Feria Católica: un proyecto que nació ante el Santísimo y hoy reúne a cientos de emprendedores",
-   "u": "https://www.ewtnnews.com/es/mundo/america/feria-catolica-proyecto-santisimo-emprendedores",
-   "d": "2026-12-17T23:42:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/74c3eee8-e4f2-41fb-9e5e-6afd4b15f149?f=auto",
-   "r": "En medio de una crisis laboral, Lucía Astarloa se confió a la voluntad de Dios. Hoy relata la historia de Feria Católica, un proyecto que nació frente al…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "¿Quién fue Pedro más allá de sus caídas? Un libro explora su relación con Jesús",
-   "u": "https://www.ewtnnews.com/es/mundo/america/pedro-caidas-libro-relacion-jesus",
-   "d": "2026-12-17T22:39:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/e28afffc-f7c5-4ddb-af4b-029b808df8ef?f=auto",
-   "r": "El autor Federico Carranza propone acercarse a la historia de San Pedro para descubrir cómo Jesús transforma las fragilidades humanas y nos invita a vivir una…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Argentina mantiene vivo el legado del Papa Francisco a 90 años de su nacimiento",
-   "u": "https://www.ewtnnews.com/es/mundo/argentina-legado-papa-francisco-nacimiento",
-   "d": "2026-12-17T19:28:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/whatsapp-image-2025-04-26-at-11-1745696128?f=auto",
-   "r": "El Papa Francisco cumpliría 90 años este 17 de diciembre, y en su tierra natal Argentina lo recuerdan con distintos homenajes, dando gracias por su vida y su…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Oposición pide a la Unión Europea replantear su política con respecto a Cuba",
-   "u": "https://www.ewtnnews.com/es/mundo/america/oposicion-cubana-union-europea",
-   "d": "2026-12-17T19:18:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/3b14854a-4d2c-470d-b22a-bf25db2f2ec7?f=auto",
-   "r": "El Movimiento Cristiano Liberación señaló que el agravamiento de la represión debe impulsar a la UE a suspender el Acuerdo que firmó en 2016 con el régimen…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV se reúne con obispos polacos: construir la unidad, construir puentes",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-se-reune-con-obispos-polacos-construir-la-unidad.html",
-   "d": "2026-12-17T17:48:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/17/2026-12-17-conferenza-episcopale-polacca/1797505613664.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Esta mañana, el Papa recibió en el Vaticano a los líderes de la Conferencia Episcopal Polaca. Le presentaron al Pontífice la situación de la Iglesia y la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "World Fraternity Report: Superando los conflictos en la comunión",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/world-fraternity-report-sor-smerilli-dicasterio-desarrollo.html",
-   "d": "2026-12-17T17:09:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/world-fraternity-report-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Promovido por The Economy of Francesco con HURfuture-LUMSA y el Dicasterio para el Servicio del Desarrollo Humano Integral, se presentó, hoy, en Roma, el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Buenos Aires prepara un homenaje musical para revivir la visita del Papa León XIV",
-   "u": "https://www.ewtnnews.com/es/mundo/america/concierto-espiritual-papa-leon-xiv",
-   "d": "2026-12-17T16:20:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/bc93ac36-1294-4acb-8e57-e11d563cb0eb?f=auto",
-   "r": "Los artistas que cantaron para el Papa León XIV durante su visita a Argentina ofrecerán un “concierto espiritual” en la Basílica Nuestra Señora del Pilar, de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV recibirá este sábado a Juan Carlos I, rey emérito de España",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/leon-xiv-juan-carlos-i",
-   "d": "2026-12-17T15:30:55.000Z",
-   "img": "https://cdn.ewtn.com/v1/5d0aad32-2cfb-49e4-9167-5273c8adec1a?f=auto",
-   "r": "Será el primer encuentro de Juan Carlos I con un Pontífice desde su abdicación en 2014, tras una larga relación con sus predecesores."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "“No basta con silenciar las armas”: el padre Meza ante la violencia en Colombia",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/la-pastoral-social-de-colombia-y-la-importancia-de-la-caridad.html",
-   "d": "2026-12-17T15:23:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/jira-46.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El director del Secretariado Nacional de Pastoral Social – Cáritas Colombiana, padre Diego Meza, analiza la cultura del terror, las economías que sostienen el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV pide acabar con “prejuicios”: Las adicciones también afectan al mundo del éxito y el poder",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-prejuicios-adicciones-exito-poder",
-   "d": "2026-12-17T14:30:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/83e66d96-8732-4620-bb30-ce3cc4989c2f?f=auto",
-   "r": "Alertó de distintas adicciones, como las drogas o el juego de azar, y aseguró que combatirlas \"con la represión, por sí sola\" acaba sólo perjudicando a los…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Rudelli: Ser creativos en el servicio entregándose a los demás",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/sustituto-secretaria-de-estado-vaticano-rudelli-misa-navidad.html",
-   "d": "2026-12-17T13:57:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/messa-natale-palazzo-san-calisto-17122026aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Sustituto de la Secretaría de Estado presidió la tradicional Misa de preparación para la Navidad de la comunidad trabajadora del \"Palazzo San Calisto\", en…"
   },
   {
    "src": "diocesis",
