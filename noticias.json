@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T00:52:28.785Z",
+ "actualizado": "2026-12-19T09:36:44.881Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,26 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "San Giovanni: la app que lleva la adoración al Santísimo a cualquier lugar las 24 horas del día",
+   "u": "https://www.ewtnnews.com/es/mundo/san-giovanni-app-adoracion-santisimo",
+   "d": "2026-12-19T01:19:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/5f036bec-a0d9-496d-993e-e52a75fa0694?f=auto",
+   "r": "Desde Ecuador, esta plataforma católica ofrece adoración eucarística permanente, el rezo del Rosario, devociones y contenidos de formación."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Cardenal Rueda invita a los colombianos a rezar en Navidad por la unidad del país",
+   "u": "https://www.ewtnnews.com/es/mundo/america/cardenal-rueda-invita-a-rezar-en-navidad-por-la-unidad-de-colombia",
+   "d": "2026-12-19T00:36:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cardenal-luis-rueda-aparicio-1745331152?f=auto",
+   "r": "El purpurado afirmó que \"en Navidad, Colombia está llamada a la unidad\"."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -162,16 +182,6 @@
    "r": "El Arzobispo de Santiago de Compostela, Mons. Francisco José Prieto, presidió la ceremonia de dedicación del nuevo altar de la catedral, tras la renovación…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Predicador del Papa: “Dios nos devuelve el valor para afrontar los peligros”",
-   "u": "https://www.ewtnnews.com/es/vaticano/predicador-papa-dios-valor-peligros",
-   "d": "2026-12-18T13:42:17.000Z",
-   "img": "https://cdn.ewtn.com/v1/4322f7ba-3f22-4e30-b24b-79773799cdd9?f=auto",
-   "r": "El fraile capuchino Roberto Pasolini, Predicador de la Casa Pontificia, dedicó su tercera y última meditación de Adviento, a la figura bíblica de Ester."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -180,16 +190,6 @@
    "d": "2026-12-18T13:12:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/sequenza-01-00-57-08-01-immagine001.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
    "r": "El volumen, titulado “Dios es la verdadera realidad. Homilías privadas II. Tiempo ordinario”, recoge las homilías dominicales de Benedicto XVI en el curso de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "¿Un mal presagio? Experto en la sangre de San Genaro pide no temer ante la ausencia del milagro",
-   "u": "https://www.ewtnnews.com/es/mundo/sangre-san-genaro-milagro",
-   "d": "2026-12-18T13:10:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/sangre-de-san-genaro-chiesa-di-napoli-06052024?f=auto",
-   "r": "Uno de los custodios de la sangre de San Genaro reflexiona sobre el hecho de que no se haya producido el milagro el 16 de diciembre: es una invitación a rezar…"
   },
   {
    "src": "vatican",
