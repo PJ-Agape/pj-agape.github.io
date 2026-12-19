@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T15:09:39.323Z",
+ "actualizado": "2026-12-19T19:16:47.551Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,56 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "¿Cómo cambia el Colegio de Cardenales con los nombramientos del Papa León XIV?",
+   "u": "https://www.ewtnnews.com/es/vaticano/colegio-de-cardenales-nombramientos-del-papa-leon-xiv",
+   "d": "2026-12-19T18:54:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/en/_MAT7180_btkeyo?f=auto",
+   "r": "En el consistorio del 22 de febrero de 2027 habrá 122 cardenales electores, frente a los 135 en el momento del último cónclave en 2025. Aquí está el nuevo…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV entregó el Premio Ratzinger y remarcó el valor de la teología de Benedicto XVI",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-premio-razinger-benedicto",
+   "d": "2026-12-19T17:08:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/34e75881-4bd8-49b7-b88c-08413d5d6703?f=auto",
+   "r": "Este año, el Premio Ratzinger fue otorgado a John C. Cavadini, profesor de Teología en la Universidad de Notre Dame, en los Estados Unidos."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ucrania, Cuba, Venezuela: las cadenas rotas por la esperanza de la Navidad",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/ucrania-cuba-venezuela-las-cadenas-rotas-por-la-esperanza.html",
+   "d": "2026-12-19T15:37:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/09/1797497571054.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La liberación de decenas de prisioneros de guerra y reclusos abre nuevas posibilidades para el camino hacia la paz y la reconciliación. La Federación Rusa y…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Ataque con drones rusos destruye en Ucrania una iglesia ortodoxa dedicada a María",
+   "u": "https://www.ewtnnews.com/es/mundo/europa/ataque-con-drones-rusos-destruye-en-ucrania-iglesia-ortodoxa",
+   "d": "2026-12-19T15:05:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/06165a8c-a52e-4c76-a08f-78480a208260?f=auto",
+   "r": "El ataque sucedió a seis días del inicio de las treguas de Navidad y Año Nuevo acordadas por ambos gobiernos."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cavadini: saber que somos amados, así se sana la humanidad",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/john-cavadini-premio-ratzinger-entrevista.html",
+   "d": "2026-12-19T14:59:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/19/2026-12-19-conferimento-del-premio-ratzinger/1797681123514.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El teólogo estadounidense, galardonado con el Premio Ratzinger 2026, reflexiona sobre las raíces agustinianas del pensamiento de Benedicto XVI y León XIV. En…"
+  },
   {
    "src": "vatican",
    "fuente": "Vatican News",
@@ -70,6 +120,16 @@
    "d": "2026-12-19T13:51:00.000Z",
    "img": "https://cdn.ewtn.com/v1/e57b31ca-6fc1-493e-9466-583052132376?f=auto",
    "r": "La autorización fue concedida durante una audiencia con el Cardenal Marcello Semeraro, prefecto del Dicasterio para las Causas de los Santos."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ucrania: destruyen una iglesia en Zaporizhzhia. Se espera una tregua navideña",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/ucrania-destruyen-una-iglesia-en-zaporizhzhia.html",
+   "d": "2026-12-19T13:26:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/12/1797591752307.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Un dron ruso ha alcanzado el templo ortodoxo situado en la isla de Khortytsia, en el sureste del país. Zelensky espera que se produzcan nuevos intercambios de…"
   },
   {
    "src": "aci",
@@ -172,26 +232,6 @@
    "r": "Ceremonia con el cardenal Parolin en el apartamento de la Domus donde Jorge Mario Bergoglio decidió vivir durante todo su pontificado. El Secretario de Estado…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Abuso espiritual: dónde termina la obediencia evangélica y empieza el control de conciencia",
-   "u": "https://www.ewtnnews.com/es/mundo/abuso-espiritual-obediencia-trampa-psicologica",
-   "d": "2026-12-18T21:18:36.000Z",
-   "img": "https://cdn.ewtn.com/v1/28d2b669-2a6e-4860-9d23-8fa11af54a51?f=auto",
-   "r": "¿Cómo reconocer cuando una entrega sincera a Dios se transforma en una relación de sometimiento?"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV anima a los niños a \"dibujar\" un mundo más pacífico",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-encuentro-con-ninos-italianos",
-   "d": "2026-12-18T20:28:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/be2d693d-8707-41c4-9ec7-f1d0aeb7d58e?f=auto",
-   "r": "El Pontífice sostuvo el viernes una audiencia privada con la rama italiana de Acción Católica Juvenil."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -200,16 +240,6 @@
    "d": "2026-12-18T19:43:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/16/20261120-110915.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En el centenario de la coronación de la “Reina y Madre” del pueblo chileno, un grupo de mujeres trabaja incesantemente en una obra de arte litúrgico de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Avanzan los trabajos de recuperación de catedrales y basílicas dañadas por el terremoto en Colombia",
-   "u": "https://www.ewtnnews.com/es/mundo/america/restauracion-catedrales-basilicas-terremoto-colombia",
-   "d": "2026-12-18T18:56:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/0ffb2aba-66a5-4398-ba2d-f8644909d303?f=auto",
-   "r": "Cuando ya han pasado más de cuatro meses, las diócesis afectadas continúan apoyando a las poblaciones, pero también se han abocado a la recuperación de los…"
   },
   {
    "src": "vatican",
@@ -230,36 +260,6 @@
    "d": "2026-12-18T16:52:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/18/2026-12-18-conferenza-episcopale-internazionale-dei-santi-cirill/1797589620519.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El arzobispo de Belgrado ha sido recibido en audiencia por León XIV junto con los obispos de la Conferencia Episcopal Internacional de San Cirilo y San…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Publicado en español volumen que recoge homilías privadas de Benedicto XVI",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/en-espanol-volumen-que-recoge-homilias-privadas-de-benedicto-xvi.html",
-   "d": "2026-12-18T13:12:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/sequenza-01-00-57-08-01-immagine001.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
-   "r": "El volumen, titulado “Dios es la verdadera realidad. Homilías privadas II. Tiempo ordinario”, recoge las homilías dominicales de Benedicto XVI en el curso de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Alaska: misioneros en los confines de la Tierra",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/alaska-misioneros-en-los-confines-de-la-tierra.html",
-   "d": "2026-12-18T12:59:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/jira-04.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Entrevista con el obispo de Fairbanks, Steven John Maekawa, cuya diócesis ocupa aproximadamente dos tercios del territorio del estado más grande de Estados…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "India: aumenta el número de muertos tras la explosión en Bengala Occidental",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/india-aumenta-el-numero-muertos-explosion-en-bengala-occidental.html",
-   "d": "2026-12-18T12:32:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/18/11/1797590810811.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El número de víctimas del accidente ocurrido el domingo en una mina de carbón asciende a 42. Mientras tanto, se desvanecen las esperanzas de encontrar con…"
   },
   {
    "src": "diocesis",
