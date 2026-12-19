@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T09:36:44.881Z",
+ "actualizado": "2026-12-19T15:09:39.323Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,96 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Lampedusa, Zuppi: salvar a todos los migrantes es un deber moral",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/lampedusa-zuppi-naufragio-migrantes-indiferencia-navidad.html",
+   "d": "2026-12-19T14:33:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/11/1797589013434.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El cardenal presidente de la CEI se pronuncia sobre la última tragedia en el Mediterráneo, con al menos 14 víctimas tras un naufragio en los escollos de la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Serán beatos dos mártires defensores de los indígenas de Brasil",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/promulgacion-decretos-dicasterio-para-las-causas-de-los-santos.html",
+   "d": "2026-12-19T14:27:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/19/don-rodolfo-lunkenbein-e-simao-bororo.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa autorizó la promulgación de los Decretos que reconocen el martirio de tres Siervos de Dios y las virtudes heroicas de dos Siervos de Dios y dos…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Oración Mariana para el sábado previo a Navidad 2026",
+   "u": "https://www.ewtnnews.com/es/mundo/oracion-mariana-para-el-sabado-anterior-a-la-navidad-2022",
+   "d": "2026-12-19T14:01:52.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/OracionMariana_181215?f=auto",
+   "r": "El sábado es tradicionalmente el día de la semana dedicado a la Virgen María. Con ese ánimo, compartimos esta Oración mariana para el sábado anterior a Navidad."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "San Bellarmino, la parroquia que espera al Papa y mira hacia Chiclayo",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/san-bellarmino-la-parroquia-que-espera-al-papa.html",
+   "d": "2026-12-19T13:54:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/14/whatsapp-image-2026-12-14-at-13-43-17.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Última visita pastoral de León XIV a las parroquias de su diócesis. En el cuarto domingo de Adviento, se espera que el Pontífice llegue mañana, domingo 20 de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Tres nuevos mártires y cuatro venerables para la Iglesia, dos de ellos vivieron en Brasil",
+   "u": "https://www.ewtnnews.com/es/vaticano/nuevos-venerables-martires-iglesia-brasil",
+   "d": "2026-12-19T13:51:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/e57b31ca-6fc1-493e-9466-583052132376?f=auto",
+   "r": "La autorización fue concedida durante una audiencia con el Cardenal Marcello Semeraro, prefecto del Dicasterio para las Causas de los Santos."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Oración familiar para el Cuarto Domingo de Adviento 2026",
+   "u": "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-el-cuarto-domingo-de-adviento",
+   "d": "2026-12-19T13:14:05.000Z",
+   "img": "https://cdn.ewtn.com/v1/2fc5f582-83e7-4347-9665-2bafb36d5b8f?f=auto",
+   "r": "Este 20 de diciembre es el Cuarto Domingo de Adviento; la espera está por concluir y el Señor está más cerca que nunca de nosotros. Vivamos estos días que…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy recordamos al Beato Papa Urbano V, reformador de la Curia e impulsor del espíritu misionero",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-19-de-diciembre-se-celebra-al-beato-papa-urbano-v-impulsor-del-espiritu-misionero",
+   "d": "2026-12-19T13:06:50.000Z",
+   "img": "https://cdn.ewtn.com/v1/a3bb28ee-0876-4d25-be81-f686e5e7ffe5?f=auto",
+   "r": "Hoy, como cada 19 de diciembre, la Iglesia recuerda al Beato Urbano V, pontífice número 200 de la Iglesia Católica. Gobernó entre los años 1362 y 1370,…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Pizzaballa en Gaza: En medio de los escombros, dignidad y deseo de vivir",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/gaza-palestina-israel-pizzaballa-iglesia-guerra-emergencia.html",
+   "d": "2026-12-19T13:01:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/16/1797520626732.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Patriarca Latino de Jerusalén se encuentra en la Franja de Gaza en su tradicional visita pastoral en preparación para la Navidad. Se reunió con familias…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: “Que la cultura celebre la sapiencia de Dios y oriente hacia Él”",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-premio-ratzinger-benedicto-xvi-teologia.html",
+   "d": "2026-12-19T11:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/19/2026-12-19-conferimento-del-premio-ratzinger/1797681710298.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "“El estudio de la teología enseña a mirar el mundo con los ojos del Señor, a la luz de su Evangelio: este es el acto teológico por excelencia, como nos enseñó…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -142,46 +232,6 @@
    "r": "El arzobispo de Belgrado ha sido recibido en audiencia por León XIV junto con los obispos de la Conferencia Episcopal Internacional de San Cirilo y San…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Miles de fieles despiden a Wilson Tamayo en Medellín en una emotiva misa de exequias",
-   "u": "https://www.ewtnnews.com/es/mundo/america/wilson-tamayo-medellin-misa-exequias",
-   "d": "2026-12-18T16:41:44.000Z",
-   "img": "https://cdn.ewtn.com/v1/292228ac-767c-497a-aab1-f90535ec6a01?f=auto",
-   "r": "La Catedral Metropolitana de Medellín reunió a familiares, amigos y misioneros de Lazos de Amor Mariano para despedir a Wilson Tamayo."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "10 frases para meditar de la última predicación de Adviento ante León XIV",
-   "u": "https://www.ewtnnews.com/es/vaticano/frases-predicacion-adviento-leon-xiv",
-   "d": "2026-12-18T16:16:06.000Z",
-   "img": "https://cdn.ewtn.com/v1/d709548b-d23a-48bd-a487-b365ec96d834?f=auto",
-   "r": "null"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Una llama encendida en Belén recorrerá el mundo para llevar la luz de Cristo esta Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/llama-belen-luz-cristo-navidad",
-   "d": "2026-12-18T15:31:38.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/tierra-santa-nota?f=auto",
-   "r": "Cada Navidad, la “Luz de la Paz de Belén” viaja desde Tierra Santa hasta distintas ciudades de Europa gracias al compromiso de los scouts católicos de Austria."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La Catedral Santiago de Compostela estrena altar a las puertas de un nuevo Año Santo",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/catedral-santiago-altar-ano-santo",
-   "d": "2026-12-18T14:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/15d153d7-76e1-4fc3-bef8-979fded94fe9?f=auto",
-   "r": "El Arzobispo de Santiago de Compostela, Mons. Francisco José Prieto, presidió la ceremonia de dedicación del nuevo altar de la catedral, tras la renovación…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -210,56 +260,6 @@
    "d": "2026-12-18T12:32:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/18/11/1797590810811.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El número de víctimas del accidente ocurrido el domingo en una mina de carbón asciende a 42. Mientras tanto, se desvanecen las esperanzas de encontrar con…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Hermana Gónzalez: El Papa nos invita a tomar “decisiones conscientes y justas”",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/hermana-gonzalez-el-papa-nos-invita-a-tomar-decisiones-conscie.html",
-   "d": "2026-12-18T12:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/18/image-2026-12-18-at-13-21-36.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Este viernes, 18 de diciembre, en nuestro programa Estudio 9 dialogamos con la hermana Karina González Risco, FIC, Vicepostuladora de las Causas de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV a los jóvenes: «Cada uno de ustedes es una obra maestra única»",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-a-jovenes-cada-uno-de-ustedes-es-una-obra-maestra-unica.html",
-   "d": "2026-12-18T11:55:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/18/2026-12-18-ragazzi-dell-azione-cattolica-italiana/1797594717618.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa León recibió este viernes a cerca de cien miembros de la Acción Católica de Niños y Adolescentes en la Sala del Consistorio del Vaticano. Con su…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Vaticano y Armenia emiten sellos por los 350 años del nacimiento de Mekhitar",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/vaticano-sellos-350-anos-mekhitar-de-sebaste.html",
-   "d": "2026-12-18T11:33:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/screenshot-2026-12-15-alle-14-11-37aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Una iniciativa conjunta para rendir homenaje al fundador de la Congregación Mekhitarista y su contribución a la cultura, la lengua y la vida espiritual…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Hermano Sabé: Sin los cristianos, Siria perdería su identidad",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/hermano-sabe-sin-los-cristianos-siria-perderia-su-identidad.html",
-   "d": "2026-12-18T11:11:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2025/06/24/16/1750774639777.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La comunidad cristiana de Siria teme por su supervivencia en el país, ya que un persistente clima de violencia, la crisis económica y los retrasos en la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Etiopía: La guerra dificulta el acceso a la atención médica en Amhara",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/etiopia-la-guerra-dificulta-el-acceso-a-la-atencion-medica-en-a.html",
-   "d": "2026-12-18T10:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/10/20/08/1792478702944.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Las ambulancias no pueden llegar a las aldeas y muchas mujeres se ven obligadas a dar a luz en casa. El riesgo de reclutamiento forzoso de jóvenes por las…"
   },
   {
    "src": "diocesis",
