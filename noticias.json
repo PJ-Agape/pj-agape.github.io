@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:16:47.551Z",
+ "actualizado": "2026-12-19T23:59:07.735Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Sacerdote nigeriano exhorta a los cristianos a recurrir al rosario en medio de la persecución",
+   "u": "https://www.ewtnnews.com/es/mundo/africa/sacerdote-nigeriano-santo-rosario-en-medio-de-la-persecucion",
+   "d": "2026-12-19T23:22:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/26d09b5a-5bfa-448c-9e37-a482627e2ff2?f=auto",
+   "r": "El P. John-Mary Ntol Atep afirmó que el rosario ayuda a los cristianos a mantenerse enfocados en Jesucristo, mientras los ataques en partes de Nigeria dejan…"
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Con misa en la Catedral de Chillán se cerró el Año Jubilar por el centenario de la coronación de la Virgen del Carmen",
+   "u": "https://diocesisdechillan.cl/culmino-el-jubileo-por-la-coronacion-de-la-virgen/",
+   "d": "2026-12-19T22:33:04.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/DJI_20261219120442_0325_D-150x150.jpg",
+   "r": "Fieles de distintas comunidades de la Diócesis de Chillán participaron este sábado 19 de diciembre en la celebración que cerró el Año Jubilar por los cien…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Presidente de obispos cubanos: no se me borra la imagen de una madre buscando comida en la basura",
+   "u": "https://www.ewtnnews.com/es/mundo/america/obispo-arturo-gonzalez-amador-crisis-cuba",
+   "d": "2026-12-19T21:20:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/6247ca40-9f89-4eef-bfee-cf5538929304?f=auto",
+   "r": "El obispo dijo que muchas personas están regresando a la Iglesia porque la fe es lo único que permanece y lo que los sostiene en medio de la profunda crisis."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Joven venezolano “conoció el infierno” en las cárceles chavistas y la fe lo sostuvo hasta el final",
+   "u": "https://www.ewtnnews.com/es/mundo/america/joven-venezolano-carceles-chavistas-fe",
+   "d": "2026-12-19T19:54:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/44a7a958-5860-4f4c-99a3-4d7689b95eea?f=auto",
+   "r": "Santiago conoció el infierno y volvió para contarlo. Ahora, de la mano de Dios y de su familia, quiere utilizar su experiencia para ser un mejor hombre y para…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -192,36 +232,6 @@
    "r": "El purpurado afirmó que \"en Navidad, Colombia está llamada a la unidad\"."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "¿Por qué los falsos sacerdotes siguen logrando engañar a los católicos en México?",
-   "u": "https://www.ewtnnews.com/es/mundo/america/falsos-sacerdotes-enganar-catolicos-mexico",
-   "d": "2026-12-19T00:14:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/fd24588b-3f8f-43a2-9f1b-27e5bda33a84?f=auto",
-   "r": "El desconocimiento de los requisitos para recibir los sacramentos y la falta de acompañamiento de las familias en momentos de dolor pueden facilitar el engaño…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "CARF arropa a los seminaristas y sacerdotes becados que pasan lejos de su hogar la Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/carf-seminaristas-sacerdotes-becados-navidad",
-   "d": "2026-12-18T23:15:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/84c94fef-3def-4853-816f-21443b8c9323?f=auto",
-   "r": "La Fundación CARF, dedicada a facilitar la formación de sacerdotes y seminaristas de diócesis desfavorecidas, también procura arropar a quienes no pueden…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Instituciones pro-vida y cristianas identificadas en investigación de “exclusión bancaria” en EE.UU.",
-   "u": "https://www.ewtnnews.com/es/mundo/america/instituciones-pro-vida-y-cristianas-exclusion-bancaria",
-   "d": "2026-12-18T21:43:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/a4539959-f7ee-4e2c-a938-caed505728c4?f=auto",
-   "r": "Un informe de la fiscalía estadounidense documenta exclusiones bancarias durante la administración Biden."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -350,16 +360,6 @@
    "d": "2026-12-06T20:31:24.000Z",
    "img": "",
    "r": "Con el propósito de preparar a la comunidad para celebrar la solemnidad de la Inmaculada Concepción, la Parroquia Nuestra Señora del Tránsito de Pinto…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Jóvenes y acólitos de la Diócesis de Chillán se reúnen en Quillón para vivir encuentro de fe.",
-   "u": "https://diocesisdechillan.cl/jovenes-y-acolitos-de-la-diocesis-de-chillan-se-reunen-en-quillon-para-vivir-encuentro-de-fe/",
-   "d": "2026-12-05T03:52:54.000Z",
-   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/EDJ-DIA1-00000001-150x150.jpg",
-   "r": "La jornada inaugural se desarrolló en la Plaza de Armas de Quillón, frente a la Parroquia Inmaculada Concepción, donde se realizó el acto inaugural y la…"
   }
  ]
 }
