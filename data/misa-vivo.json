@@ -3,17 +3,21 @@
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
  "via": "rss",
  "vistos": [
+  "Acompaña a María de Nazaret a Belén. Día 3 | Homilía, Feria Tiempo de Adviento | P. Santiago Martín",
+  "Santa Misa de Hoy | Feria de Adviento (19-12-2026) | Pbro. Santiago Martín, FM",
   "León XIV y sus primeros cardenales: ¿continuidad con Francisco o restauración conservadora?",
   "Santa Misa de Hoy | Feria de Adviento (18-12-2026) | Pbro. Santiago Martín, FM",
   "Acompaña a María de Nazaret a Belén. Día 2. | Homilía, Feria Tiempo de Adviento | P. Santiago Martín",
   "Homilía│ Jueves, III semana de Adviento 17.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
   "La Santa Misa de Hoy | Jueves, III semana de Adviento (17-12-2026) | Pbro. Javier Martín, FM",
-  "Acompaña a María de Nazaret a Belén. Día 1. | Homilía, Feria Tiempo de Adviento | P. Santiago M",
-  "Homilía│ Martes, III semana de Adviento 15.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
-  "León XIV: conservador en los Cardenales, continuidad con Francisco en Amoris Laetitia | Más Noticias"
+  "Acompaña a María de Nazaret a Belén. Día 1. | Homilía, Feria Tiempo de Adviento | P. Santiago M"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
+  "2026-12-19": {
+   "id": "ptoOK3ryLd0",
+   "title": "Santa Misa de Hoy | Feria de Adviento (19-12-2026) | Pbro. Santiago Martín, FM"
+  },
   "2026-12-18": {
    "id": "WbW4J_fhIFs",
    "title": "Santa Misa de Hoy | Feria de Adviento (18-12-2026) | Pbro. Santiago Martín, FM"
@@ -53,10 +57,6 @@
   "2026-12-09": {
    "id": "_NbnACfkPIk",
    "title": "Santa Misa de Hoy | San Juan Diego Cuauhtlatoatzain, Memoria (09-12-2026) |Pbro. Santiago Martín, FM"
-  },
-  "2026-12-08": {
-   "id": "Mw8qK-IvAG8",
-   "title": "La Santa Misa de Hoy | Inmaculada Concepción De La Virgen María  (08-12-2026) | P. Javier Martín, FM"
   }
  }
 }
