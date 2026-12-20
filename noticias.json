@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T23:59:07.735Z",
+ "actualizado": "2026-12-20T12:49:40.312Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,56 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Esperanza por la tregua entre Rusia y Ucrania: ¡que las armas callen verdaderamente!",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-angelus-20-diciembre-rusia-ucrania-cuba-lampedusa.html",
+   "d": "2026-12-20T11:59:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797765410161.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa León XIV, al final del Ángelus, expresó su deseo de que el cese de las hostilidades con motivo de las fiestas navideñas y de Año Nuevo \"abra el camino…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV expresa su “profunda satisfacción” por el anuncio de excarcelaciones en Cuba",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-excarcelacion-cuba-709-navidad",
+   "d": "2026-12-20T11:50:26.000Z",
+   "img": "https://cdn.ewtn.com/v1/b8cdb502-1267-4508-8d7d-c3d247bba0d6?f=auto",
+   "r": "El Santo Padre también expresó su esperanza ante el anuncio de una tregua entre Rusia y Ucrania por Navidad."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: ¡No teman, viene el Señor! Él nos pide que lo recibamos en nuestra vida",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-angelus-20-diciembre-cuarto-domingo-adviento.html",
+   "d": "2026-12-20T11:23:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797765413262.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En el Ángelus del último domingo de Adviento, León XIV invitó a contemplar el misterio de la Anunciación y el “sí” de María, a través del cual Dios hizo…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa reflexiona sobre el significado de la buena noticia en el último domingo de Adviento",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-buena-noticia-domingo-adviento",
+   "d": "2026-12-20T11:08:40.000Z",
+   "img": "https://cdn.ewtn.com/v1/85be4ecf-06b6-42b2-ae35-7fa0e25bd7d9?f=auto",
+   "r": "El Pontífice rezó el Ángelus este domingo 20 de diciembre y reflexionó sobre el Evangelio del día que narra el momento en el que la Virgen María acoge el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos el Cuarto Domingo de Adviento 2026: “Y le pondrás por nombre Jesús”",
+   "u": "https://www.ewtnnews.com/es/mundo/cuarto-domingo-de-adviento",
+   "d": "2026-12-20T10:46:32.000Z",
+   "img": "https://cdn.ewtn.com/v1/451ca192-a557-41f2-bdb0-2fdb4a486c9b?f=auto",
+   "r": "Hoy celebramos el Cuarto Domingo de Adviento y la Iglesia nos invita a contemplar a María Virgen, pronta a dar a luz. El Evangelio para este último domingo de…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -182,16 +232,6 @@
    "r": "Este 20 de diciembre es el Cuarto Domingo de Adviento; la espera está por concluir y el Señor está más cerca que nunca de nosotros. Vivamos estos días que…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy recordamos al Beato Papa Urbano V, reformador de la Curia e impulsor del espíritu misionero",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-19-de-diciembre-se-celebra-al-beato-papa-urbano-v-impulsor-del-espiritu-misionero",
-   "d": "2026-12-19T13:06:50.000Z",
-   "img": "https://cdn.ewtn.com/v1/a3bb28ee-0876-4d25-be81-f686e5e7ffe5?f=auto",
-   "r": "Hoy, como cada 19 de diciembre, la Iglesia recuerda al Beato Urbano V, pontífice número 200 de la Iglesia Católica. Gobernó entre los años 1362 y 1370,…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -212,26 +252,6 @@
    "r": "“El estudio de la teología enseña a mirar el mundo con los ojos del Señor, a la luz de su Evangelio: este es el acto teológico por excelencia, como nos enseñó…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "San Giovanni: la app que lleva la adoración al Santísimo a cualquier lugar las 24 horas del día",
-   "u": "https://www.ewtnnews.com/es/mundo/san-giovanni-app-adoracion-santisimo",
-   "d": "2026-12-19T01:19:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/5f036bec-a0d9-496d-993e-e52a75fa0694?f=auto",
-   "r": "Desde Ecuador, esta plataforma católica ofrece adoración eucarística permanente, el rezo del Rosario, devociones y contenidos de formación."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Cardenal Rueda invita a los colombianos a rezar en Navidad por la unidad del país",
-   "u": "https://www.ewtnnews.com/es/mundo/america/cardenal-rueda-invita-a-rezar-en-navidad-por-la-unidad-de-colombia",
-   "d": "2026-12-19T00:36:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cardenal-luis-rueda-aparicio-1745331152?f=auto",
-   "r": "El purpurado afirmó que \"en Navidad, Colombia está llamada a la unidad\"."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -250,26 +270,6 @@
    "d": "2026-12-18T19:43:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/16/20261120-110915.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En el centenario de la coronación de la “Reina y Madre” del pueblo chileno, un grupo de mujeres trabaja incesantemente en una obra de arte litúrgico de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Indonesia. Llamado del obispo de Timika al diálogo y la paz en Papúa",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/papua-indonesia-iglesia-doctrina-social-paz-reconciliacion.html",
-   "d": "2026-12-18T16:56:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/jira-16.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Monseñor Bernardus Bopitwos Baru llama la atención sobre las dificultades de las comunidades desplazadas, las consecuencias del conflicto para la educación de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Visita ad limina. Nemet: «Somos Iglesias minoritarias, pero custodiamos la fe»",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/visita-ad-limina-serbia-montenegro-kosovo-macedonia-del-norte.html",
-   "d": "2026-12-18T16:52:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/18/2026-12-18-conferenza-episcopale-internazionale-dei-santi-cirill/1797589620519.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El arzobispo de Belgrado ha sido recibido en audiencia por León XIV junto con los obispos de la Conferencia Episcopal Internacional de San Cirilo y San…"
   },
   {
    "src": "diocesis",
