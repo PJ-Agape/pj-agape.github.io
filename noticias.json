@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:49:40.312Z",
+ "actualizado": "2026-12-20T19:33:43.832Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -22,10 +22,70 @@
  },
  "items": [
   {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Mons. Andrés Ferrada a un año de su llegada: “Una Iglesia joven es una Iglesia que quiere colaborar con el Espíritu”",
+   "u": "https://diocesisdechillan.cl/mons-andres-ferrada-a-un-ano-de-su-llegada-una-iglesia-joven-es-una-iglesia-que-quiere-colaborar-con-el-espiritu/",
+   "d": "2026-12-20T17:41:01.000Z",
+   "img": "",
+   "r": "Este 20 de diciembre se cumple un año desde que Mons. Andrés Ferrada Moreira tomó posesión de la Diócesis de San Bartolomé de Chillán. Llegó al cierre de las…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV pide una caridad \"inteligente y dinámica\"",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-pide-una-caridad-inteligente-y-dinamica",
+   "d": "2026-12-20T17:13:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/d447a797-6026-42bd-86c1-d370a9115973?f=auto",
+   "r": "Durante la visita pastoral a una parroquia de Roma, el pontífice exhortó a los cristianos a poner sus talentos al servicio de los demás y fomentar una cultura…"
+  },
+  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
-   "t": "Esperanza por la tregua entre Rusia y Ucrania: ¡que las armas callen verdaderamente!",
+   "t": "El Papa: el bienestar debe llegar a los marginados y no ser un privilegio",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-visita-pastoral-parroquia-san-roberto-bellarmino-roma.html",
+   "d": "2026-12-20T17:06:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-visita-pastorale-alla-parrocchia-di-san-roberto-bella/1797786410439.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "León XIV celebra la misa en la parroquia romana de San Roberto Bellarmino, la última de las que ha visitado durante el Adviento, dedicada al santo que lleva…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Parolin en L’Aquila, reabierta la catedral: signo de renacimiento y colaboración",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/cardenal-parolin-misa-l-aquila-reapertura-catedral-terremoto.html",
+   "d": "2026-12-20T15:37:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/20/12/1797764525359.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Después de 17 años, la catedral de los Santos Máximo y Jorge, dañada por el terremoto de 2009, vuelve a estar abierta al culto. El secretario de Estado…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Antes de Navidad, el Obispo Shomali exhorta a los peregrinos a regresar a Tierra Santa",
+   "u": "https://www.ewtnnews.com/es/mundo/medio-oriente/obispo-shomali-exhorta-a-peregrinar-a-tierra-santa",
+   "d": "2026-12-20T15:12:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/d7dc063f-a9d6-4464-897d-ecafb49cee26?f=auto",
+   "r": "Tierra Santa se prepara para celebrar la Navidad, mientras los peregrinos regresan gradualmente y los cristianos piden apoyo."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Pizzaballa en Gaza: «No están abandonados»",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/pizzaballa-en-gaza-no-estan-abandonados.html",
+   "d": "2026-12-20T14:58:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/20/12/1797765434689.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En la iglesia de la Sagrada Familia, el patriarca latino de Jerusalén presidió la misa de Navidad, en la que se celebraron la Primera Comunión y la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Esperanza por la tregua entre Rusia y Ucrania: ¡que las armas callen de verdad!",
    "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-angelus-20-diciembre-rusia-ucrania-cuba-lampedusa.html",
    "d": "2026-12-20T11:59:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797765410161.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
@@ -70,6 +130,16 @@
    "d": "2026-12-20T10:46:32.000Z",
    "img": "https://cdn.ewtn.com/v1/451ca192-a557-41f2-bdb0-2fdb4a486c9b?f=auto",
    "r": "Hoy celebramos el Cuarto Domingo de Adviento y la Iglesia nos invita a contemplar a María Virgen, pronta a dar a luz. El Evangelio para este último domingo de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Escuchar como María",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/escuchar-como-maria.html",
+   "d": "2026-12-20T07:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2021/12/17/IV-domenica-di-Avvento-1.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
+   "r": "El ángel le dijo: \"No temas, María, porque has hallado gracia ante Dios. Vas a concebir y a dar a luz un hijo y le pondrás por nombre Jesús\" (Lucas 1, 26-38).…"
   },
   {
    "src": "aci",
@@ -202,16 +272,6 @@
    "r": "Última visita pastoral de León XIV a las parroquias de su diócesis. En el cuarto domingo de Adviento, se espera que el Pontífice llegue mañana, domingo 20 de…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Tres nuevos mártires y cuatro venerables para la Iglesia, dos de ellos vivieron en Brasil",
-   "u": "https://www.ewtnnews.com/es/vaticano/nuevos-venerables-martires-iglesia-brasil",
-   "d": "2026-12-19T13:51:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/e57b31ca-6fc1-493e-9466-583052132376?f=auto",
-   "r": "La autorización fue concedida durante una audiencia con el Cardenal Marcello Semeraro, prefecto del Dicasterio para las Causas de los Santos."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -220,56 +280,6 @@
    "d": "2026-12-19T13:26:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/12/1797591752307.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Un dron ruso ha alcanzado el templo ortodoxo situado en la isla de Khortytsia, en el sureste del país. Zelensky espera que se produzcan nuevos intercambios de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Oración familiar para el Cuarto Domingo de Adviento 2026",
-   "u": "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-el-cuarto-domingo-de-adviento",
-   "d": "2026-12-19T13:14:05.000Z",
-   "img": "https://cdn.ewtn.com/v1/2fc5f582-83e7-4347-9665-2bafb36d5b8f?f=auto",
-   "r": "Este 20 de diciembre es el Cuarto Domingo de Adviento; la espera está por concluir y el Señor está más cerca que nunca de nosotros. Vivamos estos días que…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Pizzaballa en Gaza: En medio de los escombros, dignidad y deseo de vivir",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/gaza-palestina-israel-pizzaballa-iglesia-guerra-emergencia.html",
-   "d": "2026-12-19T13:01:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/16/1797520626732.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Patriarca Latino de Jerusalén se encuentra en la Franja de Gaza en su tradicional visita pastoral en preparación para la Navidad. Se reunió con familias…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: “Que la cultura celebre la sapiencia de Dios y oriente hacia Él”",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-premio-ratzinger-benedicto-xvi-teologia.html",
-   "d": "2026-12-19T11:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/19/2026-12-19-conferimento-del-premio-ratzinger/1797681710298.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "“El estudio de la teología enseña a mirar el mundo con los ojos del Señor, a la luz de su Evangelio: este es el acto teológico por excelencia, como nos enseñó…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "12 años en «casa», Domus Santa Marta: una placa en homenaje a Francisco",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/12-anos-en-casa-domus-santa-marta-placa-homenaje-francisco.html",
-   "d": "2026-12-18T21:35:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/18/2026-12-18-santa-messa-nell-anniversario-del-genetliaco-di-ss-fr/1797620520945.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Ceremonia con el cardenal Parolin en el apartamento de la Domus donde Jorge Mario Bergoglio decidió vivir durante todo su pontificado. El Secretario de Estado…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Chile: 18 bordadoras preparan manto para la Virgen del Carmen",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/chile-bordadoras-manto-virgen-carmen-arte-liturgico-fe.html",
-   "d": "2026-12-18T19:43:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/16/20261120-110915.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En el centenario de la coronación de la “Reina y Madre” del pueblo chileno, un grupo de mujeres trabaja incesantemente en una obra de arte litúrgico de…"
   },
   {
    "src": "diocesis",
@@ -350,16 +360,6 @@
    "d": "2026-12-07T01:52:19.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-12.53.03-PM-150x150.jpeg",
    "r": "La comuna de Quillón fue el punto de encuentro de jóvenes y acólitos de distintas comunidades de la Diócesis de Chillán, quienes participaron en el Encuentro…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Parroquia Nuestra Señora del Tránsito de Pinto invita a concierto dedicado a la Virgen María",
-   "u": "https://diocesisdechillan.cl/la-comunidad-de-pinto-esta-invitado-a-vivir-un-hermoso-momento-de-oracion-y-musica-en-honor-a-la-virgen-maria/",
-   "d": "2026-12-06T20:31:24.000Z",
-   "img": "",
-   "r": "Con el propósito de preparar a la comunidad para celebrar la solemnidad de la Inmaculada Concepción, la Parroquia Nuestra Señora del Tránsito de Pinto…"
   }
  ]
 }
