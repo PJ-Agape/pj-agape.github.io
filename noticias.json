@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T00:41:49.933Z",
+ "actualizado": "2026-12-21T11:09:08.362Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Tagle: la Curia Romana, hogar de comunión en un mundo dividido",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/tagle-la-curia-romana-hogar-de-comunion-en-un-mundo-dividido.html",
+   "d": "2026-12-21T10:26:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/21/2026-12-21-auguri-della-curia-romana/1797845225043.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En su primer saludo como decano del Colegio Cardenalicio, el cardenal aseguró al Papa, en la audiencia de hoy, 21 de diciembre, con motivo de los saludos…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV insta a los empleados de la Santa Sede a mejorar el mundo",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-insta-a-los-empleados-de-santa-sede-a-mejorar-el-mundo.html",
+   "d": "2026-12-21T10:20:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/21/2026-12-21-auguri-del-dipendenti-scv/1797847913268.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Santo Padre recibió esta mañana a los trabajadores de la Santa Sede y de la Gobernación del Estado de la Ciudad del Vaticano en el marco de las…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: Las instituciones de la Iglesia deben construir comunión, unidad y cohesión",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-curia-romana-navidad.html",
+   "d": "2026-12-21T09:14:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/21/2026-12-21-auguri-della-curia-romana/1797845216226.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "“Qué importante es reunirnos, no solo como en un lugar de trabajo, sino más aún como en una comunidad cristiana, donde podemos reconocer que somos…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Mons. Díaz Ruiz asume como nuevo Arzobispo de Santiago de Cuba: la fuerza está en el Señor",
+   "u": "https://www.ewtnnews.com/es/mundo/america/mons-juan-gabriel-diaz-ruiz-nuevo-arzobispo-de-santiago-de-cuba",
+   "d": "2026-12-21T00:34:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/73d146dd-b942-4d7f-8ab5-79d51934a5ce?f=auto",
+   "r": "Mons. Juan Gabriel Díaz asumió la diócesis primada de Cuba, por la que pasaron ilustres arzobispos como San Antonio María Claret."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -222,16 +262,6 @@
    "r": "Santiago conoció el infierno y volvió para contarlo. Ahora, de la mano de Dios y de su familia, quiere utilizar su experiencia para ser un mejor hombre y para…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "¿Cómo cambia el Colegio de Cardenales con los nombramientos del Papa León XIV?",
-   "u": "https://www.ewtnnews.com/es/vaticano/colegio-de-cardenales-nombramientos-del-papa-leon-xiv",
-   "d": "2026-12-19T18:54:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/en/_MAT7180_btkeyo?f=auto",
-   "r": "En el consistorio del 22 de febrero de 2027 habrá 122 cardenales electores, frente a los 135 en el momento del último cónclave en 2025. Aquí está el nuevo…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -250,36 +280,6 @@
    "d": "2026-12-19T14:59:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/19/2026-12-19-conferimento-del-premio-ratzinger/1797681123514.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El teólogo estadounidense, galardonado con el Premio Ratzinger 2026, reflexiona sobre las raíces agustinianas del pensamiento de Benedicto XVI y León XIV. En…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Lampedusa, Zuppi: salvar a todos los migrantes es un deber moral",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/lampedusa-zuppi-naufragio-migrantes-indiferencia-navidad.html",
-   "d": "2026-12-19T14:33:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/11/1797589013434.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El cardenal presidente de la CEI se pronuncia sobre la última tragedia en el Mediterráneo, con al menos 14 víctimas tras un naufragio en los escollos de la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Serán beatos dos mártires defensores de los indígenas de Brasil",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/promulgacion-decretos-dicasterio-para-las-causas-de-los-santos.html",
-   "d": "2026-12-19T14:27:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/19/don-rodolfo-lunkenbein-e-simao-bororo.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa autorizó la promulgación de los Decretos que reconocen el martirio de tres Siervos de Dios y las virtudes heroicas de dos Siervos de Dios y dos…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "San Bellarmino, la parroquia que espera al Papa y mira hacia Chiclayo",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/san-bellarmino-la-parroquia-que-espera-al-papa.html",
-   "d": "2026-12-19T13:54:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/14/whatsapp-image-2026-12-14-at-13-43-17.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Última visita pastoral de León XIV a las parroquias de su diócesis. En el cuarto domingo de Adviento, se espera que el Pontífice llegue mañana, domingo 20 de…"
   },
   {
    "src": "diocesis",
