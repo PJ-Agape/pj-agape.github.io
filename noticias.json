@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T11:09:08.362Z",
+ "actualizado": "2026-12-21T21:16:23.692Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,186 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Es ley: La ruta que une Buenos Aires y Luján se llamará “Papa Francisco”",
+   "u": "https://www.ewtnnews.com/es/mundo/america/ley-ruta-lujan-papa-francisco",
+   "d": "2026-12-21T20:31:22.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/papa-francisco-virgen-lujan-25042025-1745612569?f=auto",
+   "r": "En el día que el Papa Francisco hubiera cumplido 90 años, se aprobó el proyecto para que la Ruta Provincial N°7 que une las ciudades de Buenos Aires y Luján,…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Gratitud y compromiso con la Patria a 100 años de la Coronación de la Virgen del Carmen en Chile",
+   "u": "https://www.ewtnnews.com/es/mundo/america/coronacion-virgen-carmen-100-anos",
+   "d": "2026-12-21T19:01:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/a18b3aba-d64c-49fb-b638-7f39cc329ee7?f=auto",
+   "r": "A 100 años de la Coronación de la Virgen del Carmen, las diócesis de Chile se unieron en un mismo espíritu festivo para conmemorar esta fecha tan importante…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "¿Conocías este clásico animado de Disney que captura el sentido auténtico de la Navidad?",
+   "u": "https://www.ewtnnews.com/es/mundo/america/descubre-el-clasico-animado-de-disney-que-captura-el-autentico-espiritu-de-la-navidad",
+   "d": "2026-12-21T18:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/pequeno-231224?f=auto",
+   "r": "A puertas de la Navidad 2026, el conmovedor corto animado The Small One (El Pequeño) de 1978 resurge como un emotivo recordatorio de la verdadera esencia de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "En México, Adveniat junto a las mujeres víctimas de la trata",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/en-mexico-aveniat-junto-a-las-mujeres-victimas-de-la-trata.html",
+   "d": "2026-12-21T16:54:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/05/img-7893.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La organización católica alemana de ayuda humanitaria en América Latina, que apoya a organizaciones y asociaciones que defienden la dignidad de la mujer,…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Líbano: a seis meses de la tregua, aún hay 115 mil niños desplazados",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/libano-israel-guerra-hezbollah-ninos-desplazados.html",
+   "d": "2026-12-21T16:47:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/21/09/1797843114982.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La alerta de Save the Children por la persistencia de los ataques israelíes y la presencia de artefactos explosivos sin detonar en el sur del país. Desde…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Hospital Gemelli: Parolin bendice las obras del Centro Cardíaco dedicado a Francisco",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/hospital-gemelli-parolin-bendice-obras-centro-cardiaco-francisco.html",
+   "d": "2026-12-21T15:41:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/21/img-9431.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Esta mañana, 21 de diciembre, se celebró la ceremonia de inauguración del nuevo centro especializado en enfermedades cardiovasculares del hospital, financiado…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "India. Karnataka revisa la legislación sobre conversiones religiosas",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/india-karnataka-religion-asia-dialogo-cristianos-iglesia.html",
+   "d": "2026-12-21T15:41:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2020/06/14/15/1592143035877.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El estado sureño, uno de los principales motores de la economía india, deroga la legislación introducida en 2022 por el gobierno nacionalista hindú. En cuatro…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "¿Quiénes fueron los tres nuevos mártires reconocidos por el Papa León XIV?",
+   "u": "https://www.ewtnnews.com/es/vaticano/martires-reconocidos-papa-leon-xiv",
+   "d": "2026-12-21T15:30:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/60b42021-00a5-4631-8bac-37e6e7924eac?f=auto",
+   "r": "Un sacerdote que murió en un campo de concentración nazi y dos hombres asesinados en Brasil por defender a los indígenas figuran entre los nuevos mártires…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cisjordania. Una Navidad de esperanza en Ain Arik",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/palestina-cisjordania-cristianos-iglesia-navidad-territorio.html",
+   "d": "2026-12-21T15:13:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/18/livello-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En la pequeña comunidad cristiana de las afueras de Ramala, se están llevando a cabo los preparativos para celebrar el nacimiento de Jesús en medio de la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV invita a los trabajadores del Vaticano a vivir su labor desde la fe",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-trabajadores-vaticano-fe",
+   "d": "2026-12-21T14:56:39.000Z",
+   "img": "https://cdn.ewtn.com/v1/0a4f52f2-5ae5-4d6e-acd9-e22b3a675640?f=auto",
+   "r": "El Papa León XIV recibió este lunes en audiencia a los empleados del Vaticano, a quienes dirigió una reflexión sobre la importancia de su labor."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Mons. Munilla describe las 4 tentaciones del diablo a los sacerdotes influencers",
+   "u": "https://www.ewtnnews.com/es/mundo/america/munilla-tentaciones-diablo-sacerdotes-influencers",
+   "d": "2026-12-21T14:10:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/62070b42-3a24-497e-bbc0-bb46420fc751?f=auto",
+   "r": "Mons. José Ignacio Munilla, Obispo de Orihuela-Alicante (España), se metió en la piel del diablo Escrutopo, inventado por C.S. Lewis, para hablar sobre las…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Navidad en el sur del Líbano, entre las alegrías y temores de los habitantes",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/navidad-en-el-sur-del-libano-guerra.html",
+   "d": "2026-12-21T13:57:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/20/whatsapp-image-2026-12-19-at-16-38-17.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Aproximadamente 400.000 personas que viven en el sur de la Tierra de los Cedros permanecen desplazadas desde que se reanudó la guerra en marzo. En Marjaayoun…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Episcopado chileno exhorta a superar el miedo y la indiferencia",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/episcopado-chileno-exhorta-a-superar-el-miedo-y-la-indiferencia.html",
+   "d": "2026-12-21T13:41:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2023/12/25/10/1703497121682.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La Conferencia Episcopal de Chile difundió un comunicado con ocasión del nacimiento del Hijo de Dios, en el que invita al pueblo de Dios a ser cercanos y…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Arzobispo japonés que sobrevivió a la bomba atómica pide a los católicos “escuchar a Cristo”",
+   "u": "https://www.ewtnnews.com/es/mundo/america/arzobispo-japones-bomba-atomica-cristo",
+   "d": "2026-12-21T13:30:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/3abbd54e-6759-40d9-9cc8-32f421bfbf39?f=auto",
+   "r": "El arzobispo emérito de Nagasaki Joseph Takami estaba en Nueva York con una delegación de prelados que abogan por el desarme nuclear mundial."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV: La lucha contra los abusos es una manera irrenunciable de servir a la esperanza",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-lucha-abusos-esperanza",
+   "d": "2026-12-21T13:00:13.000Z",
+   "img": "https://cdn.ewtn.com/v1/b625c1ce-0647-47b4-b16b-9adf481373c1?f=auto",
+   "r": "En su encuentro con la curia romana, el Papa León XIV exhortó a continuar trabajando en la prevención y lucha contra los abusos en el ámbito eclesial."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Una red de ayudantes de los Reyes Magos repara y reparte miles de juguetes en Navidad",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/ayudantes-reyes-magos-juguetes-navidad",
+   "d": "2026-12-21T11:47:17.000Z",
+   "img": "https://cdn.ewtn.com/v1/78363158-e53f-415d-9916-d2b7370d2a2f?f=auto",
+   "r": "Como ayudantes de los Reyes Magos, decenas de voluntarios reparan y reparten miles de juguetes cada Navidad, impulsados en plena pandemia por una llamada del…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La Amazonía sofocada por los incendios, la denuncia de los obispos",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/amazonia-sofocada-por-los-incendios-denuncia-obispos.html",
+   "d": "2026-12-21T11:36:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2022/07/01/18/1656692534273.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La Conferencia Episcopal de la Amazonía denuncia la grave emergencia ambiental y humanitaria provocada por los incendios que devastan la selva brasileña. En…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a San Pedro Canisio, a quien debemos uno de los versos del Avemaría",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-21-de-diciembre-se-celebra-a-san-pedro-canisio-el-jesuita-que-anadio-un-verso-al-avemaria",
+   "d": "2026-12-21T11:33:02.000Z",
+   "img": "https://cdn.ewtn.com/v1/c246a95c-3066-49fe-ae05-0cce40db06d7?f=auto",
+   "r": "Cada 21 de diciembre, la Iglesia Católica conmemora a San Pedro Canisio, conocido como \"el Segundo Apóstol de Alemania\", y considerado pionero de la prensa…"
+  },
   {
    "src": "vatican",
    "fuente": "Vatican News",
@@ -72,16 +252,6 @@
    "r": "La devoción se remonta a la segunda mitad del siglo XVIII, cuando unos pescadores encontraron en la playa una caja de madera que contenía en su interior la…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "483 bebés nacieron vivos tras intentos de aborto en Reino Unido, según una revisión",
-   "u": "https://www.ewtnnews.com/es/mundo/bebes-nacidos-vivos-tras-intentos-de-aborto-en-reino-unido",
-   "d": "2026-12-20T21:32:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/mujer-embarazada-ultrasonido-shutterstock-260226-1772146205_yhuphu?f=auto",
-   "r": "Un resumen de noticias recientes sobre la defensa de la vida y temas relacionados con el aborto."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -90,16 +260,6 @@
    "d": "2026-12-20T19:49:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-visita-pastorale-alla-parrocchia-di-san-roberto-bella/1797787615316.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "León XIV sostuvo diversos encuentros con los fieles de la Parroquia San Roberto Bellarmino; a niños, adolescentes, jóvenes y al Consejo Pastoral los animó a…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Los niños de Gaza escenificaron el nacimiento de Jesús delante del Cardenal Pizzaballa",
-   "u": "https://www.ewtnnews.com/es/mundo/medio-oriente/cardenal-pizzaballa-nacimiento-viviente-navidad-gaza",
-   "d": "2026-12-20T19:15:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/8e99b6f6-8251-4299-be86-152ff92fce67?f=auto",
-   "r": "La visita culminó el domingo con la celebración de la Misa de Navidad, en la que cuatro niños recibieron la Primera Comunión y dos la Confirmación."
   },
   {
    "src": "diocesis",
@@ -112,126 +272,6 @@
    "r": "Este 20 de diciembre se cumple un año desde que Mons. Andrés Ferrada Moreira tomó posesión de la Diócesis de San Bartolomé de Chillán. Llegó al cierre de las…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV pide una caridad \"inteligente y dinámica\"",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-pide-una-caridad-inteligente-y-dinamica",
-   "d": "2026-12-20T17:13:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/d447a797-6026-42bd-86c1-d370a9115973?f=auto",
-   "r": "Durante la visita pastoral a una parroquia de Roma, el pontífice exhortó a los cristianos a poner sus talentos al servicio de los demás y fomentar una cultura…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: el bienestar debe llegar a los marginados y no ser un privilegio",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-visita-pastoral-parroquia-san-roberto-bellarmino-roma.html",
-   "d": "2026-12-20T17:06:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-visita-pastorale-alla-parrocchia-di-san-roberto-bella/1797786410439.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "León XIV celebra la misa en la parroquia romana de San Roberto Bellarmino, la última de las que ha visitado durante el Adviento, dedicada al santo que lleva…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Parolin en L’Aquila, reabierta la catedral: signo de renacimiento y colaboración",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/cardenal-parolin-misa-l-aquila-reapertura-catedral-terremoto.html",
-   "d": "2026-12-20T15:37:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/20/12/1797764525359.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Después de 17 años, la catedral de los Santos Máximo y Jorge, dañada por el terremoto de 2009, vuelve a estar abierta al culto. El secretario de Estado…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Antes de Navidad, el Obispo Shomali exhorta a los peregrinos a regresar a Tierra Santa",
-   "u": "https://www.ewtnnews.com/es/mundo/medio-oriente/obispo-shomali-exhorta-a-peregrinar-a-tierra-santa",
-   "d": "2026-12-20T15:12:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/d7dc063f-a9d6-4464-897d-ecafb49cee26?f=auto",
-   "r": "Tierra Santa se prepara para celebrar la Navidad, mientras los peregrinos regresan gradualmente y los cristianos piden apoyo."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Pizzaballa en Gaza: «No están abandonados»",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/pizzaballa-en-gaza-no-estan-abandonados.html",
-   "d": "2026-12-20T14:58:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/20/12/1797765434689.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la iglesia de la Sagrada Familia, el patriarca latino de Jerusalén presidió la misa de Navidad, en la que se celebraron la Primera Comunión y la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Esperanza por la tregua entre Rusia y Ucrania: ¡que las armas callen de verdad!",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-angelus-20-diciembre-rusia-ucrania-cuba-lampedusa.html",
-   "d": "2026-12-20T11:59:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797765410161.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa León XIV, al final del Ángelus, expresó su deseo de que el cese de las hostilidades con motivo de las fiestas navideñas y de Año Nuevo \"abra el camino…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV expresa su “profunda satisfacción” por el anuncio de excarcelaciones en Cuba",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-excarcelacion-cuba-709-navidad",
-   "d": "2026-12-20T11:50:26.000Z",
-   "img": "https://cdn.ewtn.com/v1/b8cdb502-1267-4508-8d7d-c3d247bba0d6?f=auto",
-   "r": "El Santo Padre también expresó su esperanza ante el anuncio de una tregua entre Rusia y Ucrania por Navidad."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: ¡No teman, viene el Señor! Él nos pide que lo recibamos en nuestra vida",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-angelus-20-diciembre-cuarto-domingo-adviento.html",
-   "d": "2026-12-20T11:23:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797765413262.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En el Ángelus del último domingo de Adviento, León XIV invitó a contemplar el misterio de la Anunciación y el “sí” de María, a través del cual Dios hizo…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa reflexiona sobre el significado de la buena noticia en el último domingo de Adviento",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-buena-noticia-domingo-adviento",
-   "d": "2026-12-20T11:08:40.000Z",
-   "img": "https://cdn.ewtn.com/v1/85be4ecf-06b6-42b2-ae35-7fa0e25bd7d9?f=auto",
-   "r": "El Pontífice rezó el Ángelus este domingo 20 de diciembre y reflexionó sobre el Evangelio del día que narra el momento en el que la Virgen María acoge el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy celebramos el Cuarto Domingo de Adviento 2026: “Y le pondrás por nombre Jesús”",
-   "u": "https://www.ewtnnews.com/es/mundo/cuarto-domingo-de-adviento",
-   "d": "2026-12-20T10:46:32.000Z",
-   "img": "https://cdn.ewtn.com/v1/451ca192-a557-41f2-bdb0-2fdb4a486c9b?f=auto",
-   "r": "Hoy celebramos el Cuarto Domingo de Adviento y la Iglesia nos invita a contemplar a María Virgen, pronta a dar a luz. El Evangelio para este último domingo de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Escuchar como María",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/escuchar-como-maria.html",
-   "d": "2026-12-20T07:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2021/12/17/IV-domenica-di-Avvento-1.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
-   "r": "El ángel le dijo: \"No temas, María, porque has hallado gracia ante Dios. Vas a concebir y a dar a luz un hijo y le pondrás por nombre Jesús\" (Lucas 1, 26-38).…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Sacerdote nigeriano exhorta a los cristianos a recurrir al rosario en medio de la persecución",
-   "u": "https://www.ewtnnews.com/es/mundo/africa/sacerdote-nigeriano-santo-rosario-en-medio-de-la-persecucion",
-   "d": "2026-12-19T23:22:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/26d09b5a-5bfa-448c-9e37-a482627e2ff2?f=auto",
-   "r": "El P. John-Mary Ntol Atep afirmó que el rosario ayuda a los cristianos a mantenerse enfocados en Jesucristo, mientras los ataques en partes de Nigeria dejan…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -242,44 +282,14 @@
    "r": "Fieles de distintas comunidades de la Diócesis de Chillán participaron este sábado 19 de diciembre en la celebración que cerró el Año Jubilar por los cien…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Presidente de obispos cubanos: no se me borra la imagen de una madre buscando comida en la basura",
-   "u": "https://www.ewtnnews.com/es/mundo/america/obispo-arturo-gonzalez-amador-crisis-cuba",
-   "d": "2026-12-19T21:20:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/6247ca40-9f89-4eef-bfee-cf5538929304?f=auto",
-   "r": "El obispo dijo que muchas personas están regresando a la Iglesia porque la fe es lo único que permanece y lo que los sostiene en medio de la profunda crisis."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Joven venezolano “conoció el infierno” en las cárceles chavistas y la fe lo sostuvo hasta el final",
-   "u": "https://www.ewtnnews.com/es/mundo/america/joven-venezolano-carceles-chavistas-fe",
-   "d": "2026-12-19T19:54:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/44a7a958-5860-4f4c-99a3-4d7689b95eea?f=auto",
-   "r": "Santiago conoció el infierno y volvió para contarlo. Ahora, de la mano de Dios y de su familia, quiere utilizar su experiencia para ser un mejor hombre y para…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Ucrania, Cuba, Venezuela: las cadenas rotas por la esperanza de la Navidad",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/ucrania-cuba-venezuela-las-cadenas-rotas-por-la-esperanza.html",
-   "d": "2026-12-19T15:37:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/09/1797497571054.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La liberación de decenas de prisioneros de guerra y reclusos abre nuevas posibilidades para el camino hacia la paz y la reconciliación. La Federación Rusa y…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cavadini: saber que somos amados, así se sana la humanidad",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/john-cavadini-premio-ratzinger-entrevista.html",
-   "d": "2026-12-19T14:59:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/19/2026-12-19-conferimento-del-premio-ratzinger/1797681123514.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El teólogo estadounidense, galardonado con el Premio Ratzinger 2026, reflexiona sobre las raíces agustinianas del pensamiento de Benedicto XVI y León XIV. En…"
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "«No teman, Dios está con nosotros»: El mensaje de Navidad de la Conferencia Episcopal de Chile",
+   "u": "https://diocesisdechillan.cl/no-teman-dios-esta-con-nosotros-el-mensaje-de-navidad-de-la-conferencia-episcopal-de-chile/",
+   "d": "2026-12-19T09:46:57.000Z",
+   "img": "",
+   "r": "El texto inicia citando el pasaje del Evangelio de San Mateo, contemplando así al hombre justo que, ante lo desconcertante, escuchó la voz de Dios: “José,…"
   },
   {
    "src": "diocesis",
@@ -350,16 +360,6 @@
    "d": "2026-12-09T12:19:38.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-10.09.14-AM-150x150.jpeg",
    "r": "El recorrido se desarrolló por el sector nororiente de la ciudad y contó con la participación de numerosos feligreses, entre ellos los sacerdotes Pedro…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Tres días de fe, servicio y fraternidad marcaron el Encuentro Diocesano de Jóvenes y Acólitos en Quillón",
-   "u": "https://diocesisdechillan.cl/tres-dias-de-fe-servicio-y-fraternidad-marcaron-el-encuentro-diocesano-de-jovenes-y-acolitos-en-quillon/",
-   "d": "2026-12-07T01:52:19.000Z",
-   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-12.53.03-PM-150x150.jpeg",
-   "r": "La comuna de Quillón fue el punto de encuentro de jóvenes y acólitos de distintas comunidades de la Diócesis de Chillán, quienes participaron en el Encuentro…"
   }
  ]
 }
