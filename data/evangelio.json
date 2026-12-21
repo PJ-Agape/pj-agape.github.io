@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-19": {
-   "titulo": "Feria de Adviento: Semana antes de Navidad (19 dic.)",
-   "cita": "Lc 1,5-25",
-   "frase": "No temas, Zacarías; tu súplica ha sido escuchada.",
-   "reflexion": "DWLilmXYWhU",
-   "video": "Wj9JrvfLuCg"
-  },
   "2026-12-20": {
    "titulo": "4.º domingo de Adviento",
    "cita": "Lc 1,26-38",
@@ -60,6 +53,11 @@
    "titulo": "5o día de la Octava de Navidad",
    "cita": "Lc 2,22-35",
    "frase": "Mis ojos han visto la salvación que preparaste delante de todos los pueblos."
+  },
+  "2026-12-30": {
+   "titulo": "6o día de la Octava de Navidad",
+   "cita": "Lc 2,36-40",
+   "frase": "Se presentó en ese mismo momento y se puso a dar gracias a Dios, hablando acerca del niño a todos los que esperaban la redención."
   }
  }
 }
