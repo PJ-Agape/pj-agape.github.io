@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T19:33:43.832Z",
+ "actualizado": "2026-12-21T00:41:49.933Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Pescadores de Italia se adentran en el mar con la Virgen: una tradición de fe que desafía las olas",
+   "u": "https://www.ewtnnews.com/es/mundo/pescadores-italia-virgen-tradicion-fe",
+   "d": "2026-12-20T22:04:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/30468563-d766-484e-9293-b3ee01272688?f=auto",
+   "r": "La devoción se remonta a la segunda mitad del siglo XVIII, cuando unos pescadores encontraron en la playa una caja de madera que contenía en su interior la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "483 bebés nacieron vivos tras intentos de aborto en Reino Unido, según una revisión",
+   "u": "https://www.ewtnnews.com/es/mundo/bebes-nacidos-vivos-tras-intentos-de-aborto-en-reino-unido",
+   "d": "2026-12-20T21:32:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/mujer-embarazada-ultrasonido-shutterstock-260226-1772146205_yhuphu?f=auto",
+   "r": "Un resumen de noticias recientes sobre la defensa de la vida y temas relacionados con el aborto."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "“Espíritu de misión”: La visita del Papa a la parroquia San Roberto Bellarmino en Roma",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/la-visita-del-papa-a-la-parroquia-roberto-bellarmino-en-roma.html",
+   "d": "2026-12-20T19:49:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-visita-pastorale-alla-parrocchia-di-san-roberto-bella/1797787615316.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "León XIV sostuvo diversos encuentros con los fieles de la Parroquia San Roberto Bellarmino; a niños, adolescentes, jóvenes y al Consejo Pastoral los animó a…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Los niños de Gaza escenificaron el nacimiento de Jesús delante del Cardenal Pizzaballa",
+   "u": "https://www.ewtnnews.com/es/mundo/medio-oriente/cardenal-pizzaballa-nacimiento-viviente-navidad-gaza",
+   "d": "2026-12-20T19:15:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/8e99b6f6-8251-4299-be86-152ff92fce67?f=auto",
+   "r": "La visita culminó el domingo con la celebración de la Misa de Navidad, en la que cuatro niños recibieron la Primera Comunión y dos la Confirmación."
+  },
   {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
@@ -192,16 +232,6 @@
    "r": "En el consistorio del 22 de febrero de 2027 habrá 122 cardenales electores, frente a los 135 en el momento del último cónclave en 2025. Aquí está el nuevo…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV entregó el Premio Ratzinger y remarcó el valor de la teología de Benedicto XVI",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-premio-razinger-benedicto",
-   "d": "2026-12-19T17:08:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/34e75881-4bd8-49b7-b88c-08413d5d6703?f=auto",
-   "r": "Este año, el Premio Ratzinger fue otorgado a John C. Cavadini, profesor de Teología en la Universidad de Notre Dame, en los Estados Unidos."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -210,16 +240,6 @@
    "d": "2026-12-19T15:37:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/09/1797497571054.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La liberación de decenas de prisioneros de guerra y reclusos abre nuevas posibilidades para el camino hacia la paz y la reconciliación. La Federación Rusa y…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Ataque con drones rusos destruye en Ucrania una iglesia ortodoxa dedicada a María",
-   "u": "https://www.ewtnnews.com/es/mundo/europa/ataque-con-drones-rusos-destruye-en-ucrania-iglesia-ortodoxa",
-   "d": "2026-12-19T15:05:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/06165a8c-a52e-4c76-a08f-78480a208260?f=auto",
-   "r": "El ataque sucedió a seis días del inicio de las treguas de Navidad y Año Nuevo acordadas por ambos gobiernos."
   },
   {
    "src": "vatican",
@@ -252,16 +272,6 @@
    "r": "El Papa autorizó la promulgación de los Decretos que reconocen el martirio de tres Siervos de Dios y las virtudes heroicas de dos Siervos de Dios y dos…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Oración Mariana para el sábado previo a Navidad 2026",
-   "u": "https://www.ewtnnews.com/es/mundo/oracion-mariana-para-el-sabado-anterior-a-la-navidad-2022",
-   "d": "2026-12-19T14:01:52.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/OracionMariana_181215?f=auto",
-   "r": "El sábado es tradicionalmente el día de la semana dedicado a la Virgen María. Con ese ánimo, compartimos esta Oración mariana para el sábado anterior a Navidad."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -270,16 +280,6 @@
    "d": "2026-12-19T13:54:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/14/whatsapp-image-2026-12-14-at-13-43-17.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Última visita pastoral de León XIV a las parroquias de su diócesis. En el cuarto domingo de Adviento, se espera que el Pontífice llegue mañana, domingo 20 de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Ucrania: destruyen una iglesia en Zaporizhzhia. Se espera una tregua navideña",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/ucrania-destruyen-una-iglesia-en-zaporizhzhia.html",
-   "d": "2026-12-19T13:26:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/12/1797591752307.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Un dron ruso ha alcanzado el templo ortodoxo situado en la isla de Khortytsia, en el sureste del país. Zelensky espera que se produzcan nuevos intercambios de…"
   },
   {
    "src": "diocesis",
