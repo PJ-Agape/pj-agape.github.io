@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T21:16:23.692Z",
+ "actualizado": "2026-12-22T02:51:01.458Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Tribunal francés confirma cadena perpetua para asesino de basílica en Niza",
+   "u": "https://www.ewtnnews.com/es/mundo/cadena-perpetua-asesino-basilica-niza",
+   "d": "2026-12-22T01:32:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/c7408aad-c7f1-45f1-956a-4cb7e5765bf6?f=auto",
+   "r": "El juez dijo al atacante musulmán que su \"furia ideológica\" justificaba la sentencia. La defensa anunció que llevará el caso a la Corte de Casación de Francia."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Iglesia en México pide a criminales reflexionar en Navidad sobre el dolor que causan a los niños",
+   "u": "https://www.ewtnnews.com/es/mundo/america/criminales-navidad-violencia-ninos-mexico",
+   "d": "2026-12-21T23:47:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/0660082f-e12d-4434-896a-b848265b4aef?f=auto",
+   "r": "En vísperas de Navidad, la Arquidiócesis de México pidió a criminales pensar en sus familias y reconsiderar sus decisiones ante el dolor de los niños…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "FOTOS: León XIV recibe a Kimi Antonelli, el campeón de F1 más joven de la historia",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-kimi-antonelli-f1",
+   "d": "2026-12-21T22:05:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/3073ea6b-4c90-4c38-9b76-a6480e26b51b?f=auto",
+   "r": "El joven piloto italiano se encontró con el Santo Padre, tras coronarse campeón de la Fórmula 1 con sólo 20 años."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "6 países donde no se celebra oficialmente la Navidad, entre ellos un latinoamericano",
+   "u": "https://www.ewtnnews.com/es/mundo/navidad-2024-6-paises-donde-no-se-celebra-oficialmente-la-fiesta-entre-ellos-uruguay",
+   "d": "2026-12-21T21:09:47.000Z",
+   "img": "https://cdn.ewtn.com/v1/0b7b1a47-0608-46d2-9fb5-4378133aad1a?f=auto",
+   "r": "La Navidad, celebración del nacimiento del Niño Dios que reúne a las familias del mundo, no se celebra oficialmente en algunos países. Te contamos lo que…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -172,16 +212,6 @@
    "r": "En su encuentro con la curia romana, el Papa León XIV exhortó a continuar trabajando en la prevención y lucha contra los abusos en el ámbito eclesial."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Una red de ayudantes de los Reyes Magos repara y reparte miles de juguetes en Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/ayudantes-reyes-magos-juguetes-navidad",
-   "d": "2026-12-21T11:47:17.000Z",
-   "img": "https://cdn.ewtn.com/v1/78363158-e53f-415d-9916-d2b7370d2a2f?f=auto",
-   "r": "Como ayudantes de los Reyes Magos, decenas de voluntarios reparan y reparten miles de juguetes cada Navidad, impulsados en plena pandemia por una llamada del…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -190,16 +220,6 @@
    "d": "2026-12-21T11:36:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2022/07/01/18/1656692534273.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La Conferencia Episcopal de la Amazonía denuncia la grave emergencia ambiental y humanitaria provocada por los incendios que devastan la selva brasileña. En…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy celebramos a San Pedro Canisio, a quien debemos uno de los versos del Avemaría",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-21-de-diciembre-se-celebra-a-san-pedro-canisio-el-jesuita-que-anadio-un-verso-al-avemaria",
-   "d": "2026-12-21T11:33:02.000Z",
-   "img": "https://cdn.ewtn.com/v1/c246a95c-3066-49fe-ae05-0cce40db06d7?f=auto",
-   "r": "Cada 21 de diciembre, la Iglesia Católica conmemora a San Pedro Canisio, conocido como \"el Segundo Apóstol de Alemania\", y considerado pionero de la prensa…"
   },
   {
    "src": "vatican",
@@ -230,26 +250,6 @@
    "d": "2026-12-21T09:14:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/21/2026-12-21-auguri-della-curia-romana/1797845216226.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "“Qué importante es reunirnos, no solo como en un lugar de trabajo, sino más aún como en una comunidad cristiana, donde podemos reconocer que somos…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Mons. Díaz Ruiz asume como nuevo Arzobispo de Santiago de Cuba: la fuerza está en el Señor",
-   "u": "https://www.ewtnnews.com/es/mundo/america/mons-juan-gabriel-diaz-ruiz-nuevo-arzobispo-de-santiago-de-cuba",
-   "d": "2026-12-21T00:34:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/73d146dd-b942-4d7f-8ab5-79d51934a5ce?f=auto",
-   "r": "Mons. Juan Gabriel Díaz asumió la diócesis primada de Cuba, por la que pasaron ilustres arzobispos como San Antonio María Claret."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Pescadores de Italia se adentran en el mar con la Virgen: una tradición de fe que desafía las olas",
-   "u": "https://www.ewtnnews.com/es/mundo/pescadores-italia-virgen-tradicion-fe",
-   "d": "2026-12-20T22:04:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/30468563-d766-484e-9293-b3ee01272688?f=auto",
-   "r": "La devoción se remonta a la segunda mitad del siglo XVIII, cuando unos pescadores encontraron en la playa una caja de madera que contenía en su interior la…"
   },
   {
    "src": "vatican",
