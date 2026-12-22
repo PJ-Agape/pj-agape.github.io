@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-20": {
-   "titulo": "4.º domingo de Adviento",
-   "cita": "Lc 1,26-38",
-   "frase": "Yo soy la servidora del Señor, que se cumpla en mí lo que has dicho.",
-   "reflexion": "bgtNEthWcgA",
-   "video": "xFEkPajwalE"
-  },
   "2026-12-21": {
    "titulo": "Feria de Adviento: Semana antes de Navidad (21 dic.)",
    "cita": "Lc 1,39-45",
@@ -60,6 +53,11 @@
    "titulo": "6o día de la Octava de Navidad",
    "cita": "Lc 2,36-40",
    "frase": "Se presentó en ese mismo momento y se puso a dar gracias a Dios, hablando acerca del niño a todos los que esperaban la redención."
+  },
+  "2026-12-31": {
+   "titulo": "7o día de la Octava de Navidad",
+   "cita": "Jn 1,1-18",
+   "frase": "De su plenitud, todos nosotros hemos participado y hemos recibido gracia sobre gracia."
   }
  }
 }
