@@ -3,17 +3,21 @@
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
  "via": "rss",
  "vistos": [
+  "La Santa Misa de Hoy | Feria de Adviento (22-12-2026) | Pbro. Javier Martín, FM",
   "Acompaña a María de Nazaret a Belén. Día 6 | Homilía, Feria Tiempo de Adviento | P. Santiago Martín.",
   "Homilía│ IV Domingo de Adviento 20.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
   "La Santa Misa de Hoy | Feria de Adviento (21-12-2026) | Pbro. Javier Martín, FM",
   "Acompaña a María de Nazaret a Belén. Día 5 | Homilía, Feria Tiempo de Adviento | P. Santiago M.",
   "Feliz Navidad: Con Jesús nacen el amor y la esperanza | P. Santiago Martín, Franciscanos de María",
   "La Santa Misa de Hoy | IV Domingo de Adviento | 20-12-2026 | Pbro. Javier Martín, FM",
-  "Acompaña a María de Nazaret a Belén. Día 4 | IV Domingo de Adviento | P. Santiago Martín, FM",
-  "Acompaña a María de Nazaret a Belén. Día 3 | Homilía, Feria Tiempo de Adviento | P. Santiago Martín"
+  "Acompaña a María de Nazaret a Belén. Día 4 | IV Domingo de Adviento | P. Santiago Martín, FM"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
+  "2026-12-22": {
+   "id": "iN74voLMZ7E",
+   "title": "La Santa Misa de Hoy | Feria de Adviento (22-12-2026) | Pbro. Javier Martín, FM"
+  },
   "2026-12-21": {
    "id": "TfZLLVaMwHg",
    "title": "La Santa Misa de Hoy | Feria de Adviento (21-12-2026) | Pbro. Javier Martín, FM"
