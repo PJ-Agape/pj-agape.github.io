@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T02:51:01.458Z",
+ "actualizado": "2026-12-22T10:43:57.550Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,56 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Jesuitas confían a Spadaro la \"Cátedra Francisco\" en la Gregoriana",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/catedra-francisco-pontificia-universidad-gregoriana-spadaro.html",
+   "d": "2026-12-22T09:52:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/ottobre/28/Papa-Francesco-Padre-Spadaro-1.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El superior general de la Compañía de Jesús, el padre Sosa, ha encomendado al exsubsecretario del Dicasterio para la Cultura y la Educación la tarea de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Brasil: obispos se oponen a la reducción de la edad de responsabilidad penal",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/brasil-obispos-se-oponen-reduccion-edad-penal.html",
+   "d": "2026-12-22T09:45:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2019/12/13/window-1160494.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Más de 12 mil adolescentes y jóvenes ya se encuentran en régimen restringido y para la CNBB la respuesta es invertir en formación, familias y reinserción.…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Afganistán. UNICEF: Un millón de niños reciben tratamiento por desnutrición",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/afganistan-unicef-ninos-asia-guerra-talibanes.html",
+   "d": "2026-12-22T08:57:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/08/25/21/1787685023249.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Nunca antes habían sido tantos en un solo año. La falta de fondos ha obligado al cierre de más de 300 centros de asistencia nutricional en el país asiático.…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La Virgen del Pilerio en la basílica de San Pedro en el tiempo de Navidad",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/la-virgen-del-pilerio-en-la-basilica-de-san-pedro-en-el-tiempo-d.html",
+   "d": "2026-12-22T07:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/21/madonna-del-pilerio.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El icono de la Virgen María, conservado en la Catedral de Cosenza, Italia, estará expuesto del 24 de diciembre al 6 de enero en el Altar de la Confesión de la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispo exiliado de Nicaragua: “Cuando todo parece perdido, Dios sigue cumpliendo sus promesas”",
+   "u": "https://www.ewtnnews.com/es/mundo/america/obispo-exiliado-nicaragua-dios-promesas",
+   "d": "2026-12-22T03:01:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/65cefb9f-74d2-407b-84d5-dda909d5bed0?f=auto",
+   "r": "El prelado nicaragüense dijo también que “los pobres que creen en Dios tienen una fuerza extraordinaria para esperar y vivir abiertos a los caminos de Dios”."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -202,16 +252,6 @@
    "r": "El arzobispo emérito de Nagasaki Joseph Takami estaba en Nueva York con una delegación de prelados que abogan por el desarme nuclear mundial."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV: La lucha contra los abusos es una manera irrenunciable de servir a la esperanza",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-lucha-abusos-esperanza",
-   "d": "2026-12-21T13:00:13.000Z",
-   "img": "https://cdn.ewtn.com/v1/b625c1ce-0647-47b4-b16b-9adf481373c1?f=auto",
-   "r": "En su encuentro con la curia romana, el Papa León XIV exhortó a continuar trabajando en la prevención y lucha contra los abusos en el ámbito eclesial."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -220,46 +260,6 @@
    "d": "2026-12-21T11:36:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2022/07/01/18/1656692534273.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La Conferencia Episcopal de la Amazonía denuncia la grave emergencia ambiental y humanitaria provocada por los incendios que devastan la selva brasileña. En…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Tagle: la Curia Romana, hogar de comunión en un mundo dividido",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/tagle-la-curia-romana-hogar-de-comunion-en-un-mundo-dividido.html",
-   "d": "2026-12-21T10:26:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/21/2026-12-21-auguri-della-curia-romana/1797845225043.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En su primer saludo como decano del Colegio Cardenalicio, el cardenal aseguró al Papa, en la audiencia de hoy, 21 de diciembre, con motivo de los saludos…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV insta a los empleados de la Santa Sede a mejorar el mundo",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-insta-a-los-empleados-de-santa-sede-a-mejorar-el-mundo.html",
-   "d": "2026-12-21T10:20:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/21/2026-12-21-auguri-del-dipendenti-scv/1797847913268.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Santo Padre recibió esta mañana a los trabajadores de la Santa Sede y de la Gobernación del Estado de la Ciudad del Vaticano en el marco de las…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa: Las instituciones de la Iglesia deben construir comunión, unidad y cohesión",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-curia-romana-navidad.html",
-   "d": "2026-12-21T09:14:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/21/2026-12-21-auguri-della-curia-romana/1797845216226.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "“Qué importante es reunirnos, no solo como en un lugar de trabajo, sino más aún como en una comunidad cristiana, donde podemos reconocer que somos…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "“Espíritu de misión”: La visita del Papa a la parroquia San Roberto Bellarmino en Roma",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/la-visita-del-papa-a-la-parroquia-roberto-bellarmino-en-roma.html",
-   "d": "2026-12-20T19:49:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-visita-pastorale-alla-parrocchia-di-san-roberto-bella/1797787615316.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "León XIV sostuvo diversos encuentros con los fieles de la Parroquia San Roberto Bellarmino; a niños, adolescentes, jóvenes y al Consejo Pastoral los animó a…"
   },
   {
    "src": "diocesis",
