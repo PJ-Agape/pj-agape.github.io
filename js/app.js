@@ -53,6 +53,7 @@ import { illus } from "./ilustraciones.js";
 // así la app abre más rápido, sobre todo con datos móviles. Cada una se prepara una sola vez.
 const lazy = (load, init) => { let p = null; return () => p || (p = load().then((m) => { init(m); return m; }).catch((e) => { p = null; throw e; })); };
 const mod = {
+  rueda: lazy(() => import("./rueda.js"), (m) => m.setup({ onAfterRender, onLeave })),
   emaus: lazy(() => import("./emaus.js"), (m) => m.setup({ actions, onAfterRender, onLeave })),
   memorice: lazy(() => import("./memorice.js"), (m) => m.setup({ actions, onAfterRender, onLeave })),
   mahjong: lazy(() => import("./mahjong.js"), (m) => m.setup({ actions, onAfterRender, onLeave })),
@@ -111,6 +112,7 @@ const routes = [
   [/^\/materiales(?:\?f=([a-z]+))?$/, (f) => { location.replace(`#/recursos${f ? "?f=" + f : ""}`); return null; }, "formacion"],
   [/^\/oracion$/, () => capilla.view(), "oracion"],
   [/^\/rincon$/, () => rincon.view(), "oracion"],
+  [/^\/rueda$/, () => mod.rueda().then((m) => m.view()), "formacion"],
   [/^\/mandamientos$/, () => mandamientos.view(), "formacion"],
   [/^\/lampara(?:\?q=(.*))?$/, (q) => lampara.view(q || ""), "oracion"],
   [/^\/lampara\/libro\/([a-z0-9]+)$/, (id) => lampara.viewLibro(id), "oracion"],
@@ -614,6 +616,7 @@ function viewMaterials(abrir) {
       row("#/oremus", "book", "Recemos juntos", "Nuestras oraciones y las de siempre, en un solo lugar"),
       row("#/salmos", "book", "Oremos con los salmos", "Un salmo para cada momento y cómo rezarlo paso a paso"),
       row("#/mandamientos", "sparkle", "Los Diez Mandamientos, un regalo para la vida", "No prohibiciones, sino un camino de libertad. Con infografía para compartir"),
+      row("#/rueda", "sparkle", "La Rueda: ¿qué vivimos esta semana?", "Gírala y recibe una idea con su cita y un consejo. Para ti o para abrir una reunión"),
     ]],
     ["guias", "Guías para el encuentro", "#9fd8ff", "Pautas breves para preparar y acompañar cada reunión.", [
       row("#/dinamicas", "sparkle", "Banco de dinámicas", "Rompehielos, juegos, oración y reflexión, por para qué sirven"), ...guides.map(guide)]],

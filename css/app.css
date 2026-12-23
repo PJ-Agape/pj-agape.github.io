@@ -5662,3 +5662,41 @@ dialog.cv-dlg::backdrop { background: rgba(15, 12, 28, .18); backdrop-filter: no
 .pod-home strong { font-family: var(--font-display); font-size: 1.1rem; line-height: 1.15; }
 .pod-home-go { justify-self: start; background: var(--cy); color: var(--cn); font-weight: 800; font-size: .85rem; border-radius: 999px; padding: 3px 12px; }
 .pod-home:hover .pod-home-go { background: var(--co); color: #fff; }
+
+/* ---------- La Rueda (#/rueda) ---------- */
+@font-face { font-family: "Cherry Bomb One"; src: url("../fonts/cherry-bomb-one-latin.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Patrick Hand"; src: url("../fonts/patrick-hand-latin.woff2") format("woff2"); font-display: swap; }
+.rd { --rd-k: #141414; --rd-bomb: "Cherry Bomb One", system-ui, sans-serif; --rd-pat: "Patrick Hand", system-ui, sans-serif; background: #FFD83A; color: var(--rd-k); border: 2px solid var(--rd-k); border-radius: 26px; padding: 22px 10px 24px; margin-top: 12px; display: grid; gap: 14px; justify-items: center; text-align: center; overflow: hidden; }
+.rd [font-family=Bomb] { font-family: var(--rd-bomb); } .rd [font-family=Pat] { font-family: var(--rd-pat); }
+.rd h1 { font: 400 clamp(1.8rem, 8vw, 2.9rem)/1.05 var(--rd-bomb); letter-spacing: 0; color: inherit; margin: 0; text-wrap: balance; }
+.rd header p { font: clamp(1.1rem, 5vw, 1.3rem)/1.25 var(--rd-pat); margin: 6px 0 0; color: inherit; text-wrap: balance; }
+.rd-rueda { position: relative; width: min(100%, 560px); aspect-ratio: 1; margin-top: 8px; }
+/* El dibujo que gira no recibe toques: sus esquinas taparían el botón. Solo los reciben sus partes. */
+.rd-rueda svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; user-select: none; -webkit-user-select: none; }
+.rd-disco { will-change: transform; }
+.rd-disco [role=button], .rd-centro { pointer-events: auto; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.rd-rueda.is-gira [role=button] { pointer-events: none; }
+.rd-disco [role=button]:focus { outline: none; }
+.rd-disco [role=button]:focus-visible .rd-foco { stroke: var(--rd-k); stroke-width: 3; }
+.rd-cu { transition: fill .5s; }
+.rd-btn { font: 700 1rem/1.2 var(--font-body); color: var(--rd-k); min-height: 48px; padding: 12px 22px; border: 2px solid var(--rd-k); border-radius: 14px; background: #fff; cursor: pointer; }
+.rd-btn.is-p { background: var(--rd-k); color: #fff; }
+.rd-btn:disabled { opacity: .55; cursor: default; }
+.rd-btn:focus-visible, .rd-x:focus-visible { outline: 3px solid var(--rd-k); outline-offset: 3px; }
+.rd-girar { font: 400 1.45rem/1 var(--rd-bomb); min-height: 56px; padding: 14px 38px; border-radius: 18px; }
+.rd-tuya { width: min(100%, 440px); display: flex; align-items: center; gap: 12px; text-align: left; border-radius: 18px; padding: 12px 16px; }
+.rd-tuya[hidden] { display: none; }
+.rd-tuya span { flex: 1; font-weight: 400; font-size: .88rem; } .rd-tuya b { display: block; font: 1.4rem/1.2 var(--rd-pat); } .rd-tuya svg { width: 22px; height: 22px; flex: none; }
+.rd-cuenta { margin: 0; font-size: .9rem; color: inherit; }
+.rd-hoja { border: 2px solid var(--rd-k); padding: 0; color: var(--rd-k); background: #fff; text-align: left; width: min(100%, 560px); max-width: none; max-height: 88%; margin: auto auto 0; border-radius: 26px 26px 0 0; border-bottom: 0; overflow: auto; overscroll-behavior: contain; }
+.rd-hoja::backdrop { background: rgba(20, 20, 20, .45); }
+.rd-cab { background: var(--rd-c); padding: 16px 68px 16px 20px; border-bottom: 2px solid var(--rd-k); position: relative; }
+.rd-cab p { margin: 0; font-weight: 600; font-size: .95rem; color: inherit; } .rd-cab h2 { font: 400 2rem/1.08 var(--rd-bomb); letter-spacing: 0; margin: 2px 0 0; color: inherit; outline: none; }
+.rd-x { position: absolute; right: 12px; top: 12px; width: 44px; height: 44px; padding: 0; border: 2px solid var(--rd-k); border-radius: 50%; background: #fff; color: var(--rd-k); display: grid; place-items: center; cursor: pointer; } .rd-x svg { width: 20px; height: 20px; }
+.rd-cue { padding: 18px 20px calc(20px + env(safe-area-inset-bottom, 0px)); }
+.rd-cue blockquote { margin: 0 0 18px; padding: 0; border: 0; background: none; font: 1.5rem/1.28 var(--rd-pat); color: inherit; } .rd-cue cite { display: block; font: 600 .88rem/1.4 var(--font-body); margin-top: 4px; }
+.rd-cue h3 { font: 700 1rem/1.4 var(--font-body); letter-spacing: 0; margin: 0 0 2px; color: inherit; } .rd-cue p { margin: 0 0 16px; color: inherit; }
+.rd-bot { display: flex; flex-wrap: wrap; gap: 10px; } .rd-bot .rd-btn { flex: 1 1 170px; }
+.rd-lis { display: grid; gap: 10px; } .rd-lis .rd-btn { text-align: left; font: 1.4rem/1.2 var(--rd-pat); background: var(--rd-l); } .rd-lis .rd-btn.is-v { background: var(--rd-c); }
+@media (min-width: 700px) { .rd { padding: 32px 24px; } .rd-hoja { margin: auto; border-radius: 26px; border-bottom: 2px solid var(--rd-k); } }
+@media (prefers-reduced-motion: no-preference) { .rd-hoja[open] { animation: rdSube .28s ease-out; } @keyframes rdSube { from { transform: translateY(40px); opacity: 0; } } }
