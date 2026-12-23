@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T01:42:50.298Z",
+ "actualizado": "2026-12-23T10:49:31.475Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,66 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Parolin en el hospital Bambino Gesù: «Les traigo la bendición del Papa León»",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/parolin-en-el-hospital-bambino-gesu-les-traigo-la-bendicion-de.html",
+   "d": "2026-12-23T10:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/cem/parolin-bambin-gesu-01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El cardenal Secretario de Estado visitó la tarde de este 22 de diciembre, el hospital pediátrico Bambino Gesù de Roma, para reunirse con médicos, personal…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "TEXTO COMPLETO: Catequesis de la Audiencia General de León XIV previa a la Navidad",
+   "u": "https://www.ewtnnews.com/es/vaticano/catequesis-audiencia-leon-xiv-navidad",
+   "d": "2026-12-23T10:20:15.000Z",
+   "img": "https://cdn.ewtn.com/v1/02d99964-7a8b-44c2-a660-41365a5529ba?f=auto",
+   "r": "En la Audiencia General previa a la Navidad, el Papa León XIV reflexionó sobre el misterio del nacimiento de Jesús."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV: La historia de la salvación es la incesante búsqueda que Dios hace del hombre perdido",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-salvacion-busqueda-dios",
+   "d": "2026-12-23T10:20:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/06d7f581-e3e2-4433-ad4e-96b8dac2513d?f=auto",
+   "r": "El Papa León XIV dedicó la última Audiencia General antes de la Navidad a desvelar el significado del “misterio” del nacimiento de Jesucristo."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa en la catequesis: Navidad es la manifestación radical del “Dios cercano”",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-en-la-catequesis-navidad-es-la-manifestacion-radical-de.html",
+   "d": "2026-12-23T09:25:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/23/2026-12-23-udienza-generale/1798018623872.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Este 23 de diciembre, en vísperas de la Navidad, el Papa León XIV dirigió la Audiencia General en el Aula Pablo VI del Vaticano. En su catequesis el Pontífice…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Joven de Chiclayo relata cómo el Papa León se animó a cantar Feliz Navidad en 2014",
+   "u": "https://www.ewtnnews.com/es/mundo/america/chiclayo-papa-leon-feliz-navidad",
+   "d": "2026-12-23T05:39:05.000Z",
+   "img": "https://cdn.ewtn.com/v1/8b8d3eef-bc91-4ac1-9276-94bb14e19109?f=auto",
+   "r": "Robert Prevost tenía sólo unas semanas en Chiclayo y acababa de ser ordenado obispo el 12 de diciembre de 2014, día de la Virgen de Guadalupe."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Misioneros digitales celebran Navidad con encuentro virtual de oración junto a la tumba de San Pedro",
+   "u": "https://www.ewtnnews.com/es/vaticano/misioneros-digitales-navidad-encuentro-virtual",
+   "d": "2026-12-23T02:40:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Basilica-de-San-Pedro-Vaticano_Mirko-Carnevale-Shutterstock_221026_kbalzt?f=auto",
+   "r": "Más de 400 misioneros digitales de todo el mundo participaron en el evento mundial realizado el sábado 19 de diciembre con autoridades del Vaticano."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -122,16 +182,6 @@
    "r": "El cardenal, actualmente miembro del Dicasterio para los Obispos y de la Comisión Pontificia para América Latina, es trasladado desde la Arquidiócesis…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Martyrium.org: la mayor enciclopedia online de mártires del siglo XX en España",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/martyrium-enciclopedia-online-martires-espana",
-   "d": "2026-12-22T15:46:41.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/alaez-y-companeros-martires-1766149081?f=auto",
-   "r": "Un ingeniero español creó, con ayuda de la IA, una web que reúne información de 5.777 mártires del siglo XX en España para dar a conocer sus historias y…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -140,16 +190,6 @@
    "d": "2026-12-22T15:18:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/17/arcivescovo-paul-coakleyaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Ante la escalada de tensiones entre Washington y La Habana en las últimas semanas, el arzobispo Coakley, presidente de la Conferencia de Obispos Católicos de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Piden a la UE sanciones contra los gobiernos que toleran la persecución a los cristianos",
-   "u": "https://www.ewtnnews.com/es/mundo/ue-sanciones-gobiernos-persecucion-cristianos",
-   "d": "2026-12-22T15:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/Cristo-Pixabay-071019?f=auto",
-   "r": "El Partido Popular Europeo pidió que la Unión Europea imponga sanciones a los gobiernos que permitan la persecución a los cristianos."
   },
   {
    "src": "vatican",
@@ -182,16 +222,6 @@
    "r": "En vísperas de la quinta Navidad desde el inicio de la invasión rusa, cientos de miles de niños se ven obligados a pasar gran parte de sus días en los…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Decapitan imágenes de la Virgen María en tres ataques contra lugares católicos en Bruselas",
-   "u": "https://www.ewtnnews.com/es/mundo/decapitan-virgen-maria-ataques-bruselas",
-   "d": "2026-12-22T14:10:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/653196cd-e221-441a-a578-f76561825a22?f=auto",
-   "r": "El alcalde Benoît Cerexhe calificó el ataque a la capilla de Stockel como \"muy probablemente un acto premeditado y deliberado\". La Policía abrió…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -200,16 +230,6 @@
    "d": "2026-12-22T13:51:45.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-santo-do_una-cena-para-un-hermano_02-139x300.jpg",
    "r": "Más de 50 personas participaron de esta celebración navideña organizada por la Parroquia Santo Domingo de Chillán, que contó con la presencia de monseñor…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV unifica las Pontificias Academias de las Ciencias y de las Ciencias Sociales",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-fusiona-pontificias-academias",
-   "d": "2026-12-22T13:35:24.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/PapaLeon_301026_qx3bg7?f=auto",
-   "r": "La reforma establece una estructura común para ambas academias, aunque mantienen dos secciones diferenciadas con el fin de preservar su identidad, autonomía…"
   },
   {
    "src": "vatican",
@@ -250,26 +270,6 @@
    "d": "2026-12-22T09:52:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/ottobre/28/Papa-Francesco-Padre-Spadaro-1.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El superior general de la Compañía de Jesús, el padre Sosa, ha encomendado al exsubsecretario del Dicasterio para la Cultura y la Educación la tarea de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Brasil: obispos se oponen a la reducción de la edad de responsabilidad penal",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/brasil-obispos-se-oponen-reduccion-edad-penal.html",
-   "d": "2026-12-22T09:45:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2019/12/13/window-1160494.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Más de 12 mil adolescentes y jóvenes ya se encuentran en régimen restringido y para la CNBB la respuesta es invertir en formación, familias y reinserción.…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Afganistán. UNICEF: Un millón de niños reciben tratamiento por desnutrición",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/afganistan-unicef-ninos-asia-guerra-talibanes.html",
-   "d": "2026-12-22T08:57:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/08/25/21/1787685023249.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Nunca antes habían sido tantos en un solo año. La falta de fondos ha obligado al cierre de más de 300 centros de asistencia nutricional en el país asiático.…"
   },
   {
    "src": "diocesis",
