@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T10:49:31.475Z",
+ "actualizado": "2026-12-23T19:16:30.911Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,216 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV conversa por teléfono con Zelenski en vísperas de la Navidad",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-conversa-por-telefono-con-volodimir-zelenski",
+   "d": "2026-12-23T18:33:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/zelenski1-1765279146?f=auto",
+   "r": "La anterior conversación telefónica entre ambos líderes se llevó a cabo el 19 de octubre."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Papa León insta a un alto al fuego en una llamada con Zelenski",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-insta-a-un-alto-al-fuego-en-una-llamada-con-zelenski.html",
+   "d": "2026-12-23T17:46:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2025/12/09/11/1765276012219.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En una conversación telefónica con el presidente de Ucrania, Volodímir Zelenski, en vísperas de la Navidad, el Papa León XIV reitera su solidaridad con el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Maratón solidaria \"Paraguay se levanta\" reúne más de 22 toneladas de alimentos para damnificados",
+   "u": "https://www.ewtnnews.com/es/mundo/america/maraton-solidaria-paraguay-alimentos-inundados",
+   "d": "2026-12-23T17:05:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ef45434d-6995-4d80-bb24-79a9ef347836?f=auto",
+   "r": "Con el lema \"Paraguay se levanta\", se llevó a cabo en el Seminario Metropolitano de Asunción una maratón solidaria para colaborar con las familias gravemente…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispo de Alemania pasará la Nochebuena con personas sin hogar",
+   "u": "https://www.ewtnnews.com/es/vaticano/obispo-alemania-nochebuena-personas-hogar",
+   "d": "2026-12-23T16:34:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/AnsgarPuff_DiocesisColonia_070515?f=auto",
+   "r": "Mons. Puff visita con frecuencia a las personas vulnerables que acuden a este centro, donde participa como voluntario."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "5 encantadoras películas de Navidad con contenido católico para los niños",
+   "u": "https://www.ewtnnews.com/es/mundo/america/4-peliculas-catolicas-de-navidad-para-ninos",
+   "d": "2026-12-23T16:31:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/navidad2024ninos-181224?f=auto",
+   "r": "Este 2026, sumérgete en la magia de la Navidad con 5 encantadoras películas de contenido católico, diseñadas para que los más pequeños del hogar descubran el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "\"¿Me reconoces?\": Clint Eastwood una vez se encontró con el Papa, quien quizás no sabía quién era",
+   "u": "https://www.ewtnnews.com/es/mundo/america/clint-eastwood-y-juan-pablo-ii",
+   "d": "2026-12-23T16:20:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/c6953e62-7995-49f6-9a15-2d1668a3ea27?f=auto",
+   "r": "El legendario actor falleció esta semana en su hogar en Monterey a los 96 años después de décadas en la industria cinematográfica."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La Navidad en Cuba: Luz y esperanza en la noche del pueblo cubano",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/la-navidad-en-cuba-luz-y-esperanza-en-la-noche-del-pueblo.html",
+   "d": "2026-12-23T16:17:47.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/23/26.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "\"Hay mucha creatividad y empeño para que el anuncio de la Buena Noticia del Nacimiento del Salvador\", advierte el sacerdote cubano Ariel Suárez Jáuregui sobre…"
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Mons. Ferrada llama a construir la paz y a cuidar a los adultos mayores en su mensaje de Navidad",
+   "u": "https://diocesisdechillan.cl/mons-ferrada-llama-a-construir-la-paz-y-a-cuidar-a-los-adultos-mayores-en-su-mensaje-de-navidad/",
+   "d": "2026-12-23T15:23:08.000Z",
+   "img": "",
+   "r": "El Arzobispo-Obispo de Chillán, Andrés Ferrada Moreira, entregó este miércoles 23 de diciembre su mensaje de Navidad y fin de año en un encuentro con los…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Vaticano e Italia firman acuerdo para formar a religiosas africanas como enfermeras",
+   "u": "https://www.ewtnnews.com/es/mundo/acuerdo-vaticano-e-italia-formacion-de-religiosas-africanas-como-enfermeras",
+   "d": "2026-12-23T15:20:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/140121_ReligiosaYNi%C3%B1o_OMPEspa%C3%B1a?f=auto",
+   "r": "La iniciativa, enmarcada en el Plan Mattei del Gobierno italiano, permitirá a religiosas de Costa de Marfil, Etiopía, Mozambique y Nigeria estudiar Enfermería…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Con el Papa para testimoniar que la paz viene de los pequeños gestos",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/audiencia-general-papa-para-peregrinos.html",
+   "d": "2026-12-23T15:08:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/23/2026-12-23-udienza-generale/1798019821973.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Aproximadamente trescientos niños de una escuela de Capua entraron, esta mañana, 23 de diciembre, al Aula Pablo VI, vestidos de Papá Noel, para participar en…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Jordania invita a celebrar los 2 mil años del bautismo de Jesús en 2030",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/jordania-2-mil-anos-del-bautismo-de-jesus-en-2030.html",
+   "d": "2026-12-23T14:43:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/21/sequenza-01-00-00-57-21-immagine001-png.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En una entrevista con Vatican News, el ministro de Turismo y Antigüedades de Jordania, Emad Naim Hijazeen, habla sobre los preparativos en Betania, al otro…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Etiopía, cardenal designado Gebresilasie: Oren por la paz y la reconciliación",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/etiopia-cardenal-designado-gebresilasie-oren-paz-reconciliacion.html",
+   "d": "2026-12-23T14:42:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/ottobre/28/papa-leone-e-abune-tesfaye-tadesse-gebresilasie-m-c-c-j-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Entre los nuevos cardenales designados por el Papa para el próximo Consistorio se encuentra el Metropolitano de Addis Abeba. Al concluir la Asamblea General…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "OIM: menos migrantes llegan a Europa, pero las rutas son cada vez más mortales",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/oim-menos-migrantes-llegan-a-europa-pero-las-rutas-son-mortales.html",
+   "d": "2026-12-23T14:02:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/01/14/16/1768405599209.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Entrevista con Amy Pope, directora general de la Organización Internacional para las Migraciones (OIM). «El costo de la migración está aumentando», tanto en…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispo de Lourdes pide cautela ante supuesta vidente y fundadora de “Alianza de Corazones Unidos”",
+   "u": "https://www.ewtnnews.com/es/controversias/obispo-lourdes-cautela-supuesta-vidente",
+   "d": "2026-12-23T13:19:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/obispolourdes-110225-1770856284?f=auto",
+   "r": "Mons. Micas alertó sobre esta asociación e informó que está siendo investigada por el Dicasterio para la Doctrina de la Fe."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Mattarella al Papa: la Navidad recuerda que la paz es fruto de decisiones conscientes",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/mattarella-al-papa-navidad-paz-fruto-de-decisiones-conscientes.html",
+   "d": "2026-12-23T13:03:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-visita-pastorale-alla-parrocchia-di-san-roberto-bella/1797781911599.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En el mensaje enviado a León XIV con motivo de la Natividad del Señor, el presidente de la República Italiana expresa su deseo de que, durante estos días…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Uruguay: Los frutos del Viaje Apostólico recogidos en una encuesta",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/uruguay-frutos-del-viaje-apostolico-recogidos-en-una-encuesta.html",
+   "d": "2026-12-23T12:37:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/08/2026-11-08-viaggio-apostolico-in-uruguay---santa-messa-alla-catt/1794151498100.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Tras el viaje apostólico de León XIV a Uruguay del 6 al 8 de noviembre, el éxito del encuentro del Santo Padre con el pueblo se reflejó en una investigación…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ecuador: Los esfuerzos de la Iglesia para afrontar la emergencia de El Niño",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/ecuador-los-esfuerzos-de-la-iglesia-para-afrontar-la-emergencia.html",
+   "d": "2026-12-23T12:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/21/15/1797865053954.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Las lluvias, que llegaron meses antes de lo habitual debido a las corrientes cálidas de El Niño, han afectado principalmente a la costa y las zonas agrícolas.…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Mons. Munilla denuncia una estafa en su nombre realizada con inteligencia artificial",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/munilla-denuncia-estafa-inteligencia-artificial",
+   "d": "2026-12-23T12:09:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Obispo-Munilla-Basilica-Guadalupe-250826_so6ffb?f=auto",
+   "r": "El Obispo de Orihuela-Alicante denunció ante la Policía Nacional una estafa que utiliza la IA para crear imágenes falsas del prelado y pedir dinero para una…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Mons. Marín: «Todos damos, todos recibimos, todos somos necesitados»",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/monsenor-luis-marin-limosnero-caridad-dicasterio-navidad.html",
+   "d": "2026-12-23T12:01:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/23/24.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "A las puertas de las celebraciones de la Navidad, el Limosnero de Su Santidad apela a la coherencia del amor cristiano como motivación para ir al encuentro de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El patriarca ecuménico Bartolomé: No traicionen el Evangelio de la paz",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/el-patriarca-ecumenico-bartolome-mensaje-de-navidad.html",
+   "d": "2026-12-23T11:37:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/agosto/26/Senza-titolo-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Arzobispo de Constantinopla, en un mensaje de Navidad, hace un llamamiento a la oración por la paz, insta a la protección de la familia y pide a los…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Tras su éxito en Estados Unidos, Año Zero se estrena en España por Navidad",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/ano-zero-estrena-espana-navidad",
+   "d": "2026-12-23T11:01:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/16720972-1ef2-4f18-988f-d7e91c7ad9cf?f=auto",
+   "r": "En su estreno, la película alcanzó una recaudación de más de 14 millones de dólares, lo que la colocó como la más vista de Estados Unidos y Canadá en su…"
+  },
   {
    "src": "vatican",
    "fuente": "Vatican News",
@@ -52,16 +262,6 @@
    "r": "El Papa León XIV dedicó la última Audiencia General antes de la Navidad a desvelar el significado del “misterio” del nacimiento de Jesucristo."
   },
   {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa en la catequesis: Navidad es la manifestación radical del “Dios cercano”",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-en-la-catequesis-navidad-es-la-manifestacion-radical-de.html",
-   "d": "2026-12-23T09:25:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/23/2026-12-23-udienza-generale/1798018623872.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Este 23 de diciembre, en vísperas de la Navidad, el Papa León XIV dirigió la Audiencia General en el Aula Pablo VI del Vaticano. En su catequesis el Pontífice…"
-  },
-  {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
@@ -72,156 +272,6 @@
    "r": "Robert Prevost tenía sólo unas semanas en Chiclayo y acababa de ser ordenado obispo el 12 de diciembre de 2014, día de la Virgen de Guadalupe."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Misioneros digitales celebran Navidad con encuentro virtual de oración junto a la tumba de San Pedro",
-   "u": "https://www.ewtnnews.com/es/vaticano/misioneros-digitales-navidad-encuentro-virtual",
-   "d": "2026-12-23T02:40:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Basilica-de-San-Pedro-Vaticano_Mirko-Carnevale-Shutterstock_221026_kbalzt?f=auto",
-   "r": "Más de 400 misioneros digitales de todo el mundo participaron en el evento mundial realizado el sábado 19 de diciembre con autoridades del Vaticano."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Ni el Grinch ni elfos: Artesanos de México piden preservar la tradición del nacimiento en Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/america/artesanos-mexicanos-preservar-tradicion-nacimientos",
-   "d": "2026-12-23T00:39:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ee425bf3-4cdc-4357-9ecd-4eca14f8f92c?f=auto",
-   "r": "Ante el auge de costumbres navideñas que no son católicas, artesanos mexicanos invitan a las familias a transmitir a los más jóvenes la tradición de colocar…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Solidaridad de la Iglesia en Perú por aluviones que dejan al menos 47 muertos en Huancavelica y Puno",
-   "u": "https://www.ewtnnews.com/es/mundo/america/iglesia-peru-aluviones-huancavelica-puno",
-   "d": "2026-12-22T23:15:22.000Z",
-   "img": "https://cdn.ewtn.com/v1/8b80ba25-2645-4b10-956f-18447242f2e5?f=auto",
-   "r": "El 16 de diciembre un aluvión ocurrió en Huancavelica, dejando al menos 24 muertos, mientras que en la noche del 21 un hecho similar ocurrió en Puno, dejando…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Cardenal Porras en Navidad: Venezuela ha sufrido la oscuridad pero la luz de su gente está encendida",
-   "u": "https://www.ewtnnews.com/es/mundo/america/mensaje-cardenal-porras-venezuela-oscuridad",
-   "d": "2026-12-22T22:28:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/6a696232-6b4d-40a5-978b-a9af8577a00d?f=auto",
-   "r": "Haciendo una analogía con la luz de las velas, el Cardenal Porras señaló que “la luz que buscamos es Venezuela: su gente, que sigue encendida”."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Fundación Chile Unido celebra la Navidad con las mujeres que acompaña en el embarazo y la maternidad",
-   "u": "https://www.ewtnnews.com/es/mundo/america/chile-unido-navidad-embarazo-maternidad",
-   "d": "2026-12-22T20:53:05.000Z",
-   "img": "https://cdn.ewtn.com/v1/f782d2cf-dffe-48fc-9d57-fb33fd7f2f27?f=auto",
-   "r": "Alegría, unión y esperanza marcaron la Fiesta de Navidad de la Fundación Chile Unido, organización que acompaña a mujeres en sus embarazos desde la gestación…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Cáritas Ecuador prepara respuesta humanitaria ante los efectos del fenómeno de El Niño",
-   "u": "https://www.ewtnnews.com/es/mundo/america/caritas-ecuador-respuesta-humanitaria-nino",
-   "d": "2026-12-22T18:29:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/a065cbeb-6e6b-45a7-879b-68fddf3c2bfb?f=auto",
-   "r": "La Iglesia coordina con diócesis y parroquias la recepción y distribución de donaciones en las zonas más golpeadas. El país registra más de 300.000 personas…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La Iglesia Católica ayuda a los afectados por inundaciones en Argentina: ¿Cómo colaborar?",
-   "u": "https://www.ewtnnews.com/es/mundo/america/iglesia-catolica-inundaciones-litoral-argentino",
-   "d": "2026-12-22T17:43:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/a74f606d-d6a5-4184-afb8-2ad3f68daf09?f=auto",
-   "r": "En vísperas de la Navidad, la Iglesia Católica se hizo presente con oración y solidaridad hacia los afectados por las inundaciones en las provincias de la…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Mons. Ocáriz, prelado del Opus Dei, pide rezar con León XIV por la paz esta Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/felicitacion-navidad-prelado-opus-dei",
-   "d": "2026-12-22T17:05:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/fernando-ocariz-prelado-opus-dei-flickr-ucbm-24082024-1758482920?f=auto",
-   "r": "El prelado del Opus Dei, Mons. Fernando Ocáriz, pidió en su mensaje con motivo de la Navidad unirse a los llamamientos del Papa León XIV a rezar por la paz en…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Venezuela: El presidente del episcopado espera una Navidad de reconciliación",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/presidente-episocpado-de-venezuela-espera-navidad-reconciliacion.html",
-   "d": "2026-12-22T16:32:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/20/06/1797744159570.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Seis meses después del terremoto que dejó más de 6.500 muertos, monseñor Jesús González de Zárate Salas relata la Navidad de un pueblo que encuentra esperanza…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa nombra al Cardenal Sérgio da Rocha nuevo Arzobispo de São Paulo, Brasil",
-   "u": "https://www.ewtnnews.com/es/mundo/papa-nombra-arzobispo-sao-paulo",
-   "d": "2026-12-22T16:25:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cardenal-sergio-da-rocha-1745330642?f=auto",
-   "r": "El Papa ha aceptado la renuncia del Arzobispo de São Paulo (Brasil), el Cardenal Odilo Pedro Scherer, y nombrado en su lugar al Cardenal Sérgio da Rocha."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV nombra al cardenal Rocha nuevo metropolitano de São Paulo",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-nombra-al-cardenal-rocha-nuevo-metropolitano-de-sao-pau.html",
-   "d": "2026-12-22T16:09:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2020/06/10/Posse-do-Cardeal-Dom-Sergio-da-Rocha-Fotos-Catiane-Leandro-23.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El cardenal, actualmente miembro del Dicasterio para los Obispos y de la Comisión Pontificia para América Latina, es trasladado desde la Arquidiócesis…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Tensiones Cuba-EEUU: Obispos llaman al diálogo y la asistencia humanitaria",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/tensiones-cuba-eeuu-arzobispo-coakley-dialogo-ayuda-himanitaria.html",
-   "d": "2026-12-22T15:18:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/17/arcivescovo-paul-coakleyaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Ante la escalada de tensiones entre Washington y La Habana en las últimas semanas, el arzobispo Coakley, presidente de la Conferencia de Obispos Católicos de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cuatro monjas y 481.215 estrellas, la historia olvidada del mapeo del cielo",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/sisters-project-monjas-observatorio-vaticano-carte-du-ciel.html",
-   "d": "2026-12-22T14:27:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/23/20160428t1148-2979-cns-vatican-letter-astronomy-sisters-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Sor Emilia Ponzoni, sor Regina Colombo, sor Concetta Finardi y sor Luigia Panceri. Son los nombres de las religiosas que, entre 1910 y 1921, contribuyeron a…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Shevchuk agradece al Papa sus llamados: Bajo los escombros, un destello de luz",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/shevchuk-agradece-al-papa-llamamientos-fin-de-la-guerra-ucrania.html",
-   "d": "2026-12-22T14:22:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/22/10/1797932815119.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El jefe de la Iglesia greco-católica ucraniana, Sviatoslav Shevchuk, habla del valor silencioso de quienes, como los niños, a pesar de la guerra y la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Ucrania, la alerta de UNICEF: una infancia pasada bajo tierra",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/ucrania-la-alerta-de-unicef-una-infancia-pasada-bajo-tierra.html",
-   "d": "2026-12-22T14:10:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/21/16/1797865923196.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En vísperas de la quinta Navidad desde el inicio de la invasión rusa, cientos de miles de niños se ven obligados a pasar gran parte de sus días en los…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -230,46 +280,6 @@
    "d": "2026-12-22T13:51:45.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-santo-do_una-cena-para-un-hermano_02-139x300.jpg",
    "r": "Más de 50 personas participaron de esta celebración navideña organizada por la Parroquia Santo Domingo de Chillán, que contó con la presencia de monseñor…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Viola: No desperdiciemos la gracia de la Navidad en medio de la agitación del mundo",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/vittorio-viola-no-desperdiciemos-la-gracia-de-la-navidad.html",
-   "d": "2026-12-22T13:31:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/22/2026-12-22-santa-messa-dipendenti-scv/1797929530537.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la homilía de la misa de preparación para la Natividad de Jesús, celebrada esta mañana, 22 de diciembre, en el altar de la Cátedra de la basílica de San…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa fusiona la Pontificia Academia de las Ciencias y la de las Ciencias Sociales",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-pontificia-academia-de-las-ciencias-y-ciencias-sociales.html",
-   "d": "2026-12-22T13:14:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/22/adobestock-773438809-editorial-use-only.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Hoy, 22 de diciembre, se han publicado los nuevos estatutos de ambas academias, aprobados por León XIV, quien los ha acompañado de un quirógrafo en el que…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La Navidad y la historia",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/la-navidad-y-la-historia.html",
-   "d": "2026-12-22T13:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/dicembre/09/039.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El nacimiento de un «judío marginal», Dios hecho Hombre que dividió en dos partes la historia de la humanidad. Las investigaciones sobre la celebración en…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Jesuitas confían a Spadaro la \"Cátedra Francisco\" en la Gregoriana",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/catedra-francisco-pontificia-universidad-gregoriana-spadaro.html",
-   "d": "2026-12-22T09:52:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/ottobre/28/Papa-Francesco-Padre-Spadaro-1.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El superior general de la Compañía de Jesús, el padre Sosa, ha encomendado al exsubsecretario del Dicasterio para la Cultura y la Educación la tarea de…"
   },
   {
    "src": "diocesis",
@@ -350,16 +360,6 @@
    "d": "2026-12-10T00:10:10.000Z",
    "img": "",
    "r": "La actividad se realizará el sábado 12 de diciembre, a las 19:00 horas, y contará con la participación del Grupo Licarayen y el Coro Silla del Sol. La…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Parroquia Inmaculada Concepción de Quillón celebró su fiesta patronal junto a la comunidad",
-   "u": "https://diocesisdechillan.cl/parroquia-inmaculada-concepcion-de-quillon-celebro-su-fiesta-patronal-junto-a-la-comunidad/",
-   "d": "2026-12-09T15:38:09.000Z",
-   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-9.39.08-AM-1-150x150.jpeg",
-   "r": "La Parroquia Inmaculada Concepción de Quillón celebró este 8 de diciembre su fiesta patronal, solemnidad de la Inmaculada Concepción de la Santísima Virgen…"
   }
  ]
 }
