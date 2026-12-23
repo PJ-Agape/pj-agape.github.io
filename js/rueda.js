@@ -9,7 +9,7 @@ import { DISCO, EJE } from "./rueda-dibujo.js";
 let ctx = null; // { onAfterRender, onLeave }
 export function setup(c) { ctx = c; }
 
-const P = [["Reza", "#FFD83A", "#FFF1A8"], ["Respeta", "#8DCFF5", "#D3ECFC"], ["Escucha", "#F0591C", "#FFD2BD"], ["Cuídate", "#FFD83A", "#FFF1A8"], ["Comparte", "#8DCFF5", "#D3ECFC"]];
+const P = [["Reza", "#FFD83A", "#FFF1A8"], ["Respeta", "#8DCFF5", "#D3ECFC"], ["Escucha", "#F0591C", "#FFD2BD"], ["Cuídate", "#7CCB7A", "#D6F0D3"], ["Comparte", "#B79CE8", "#E6DBFA"]];
 const N = 20, KEY = "agape_rueda";
 const de = (n) => Math.floor(n / 4), idea = (n) => IDEAS[de(n)].ideas[n % 4];
 const ang = (n) => de(n) * 72 - 27 + (n % 4) * 18; // grados desde arriba, en el sentido del reloj
