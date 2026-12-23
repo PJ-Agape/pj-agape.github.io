@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T19:36:49.950Z",
+ "actualizado": "2026-12-23T01:42:50.298Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Ni el Grinch ni elfos: Artesanos de México piden preservar la tradición del nacimiento en Navidad",
+   "u": "https://www.ewtnnews.com/es/mundo/america/artesanos-mexicanos-preservar-tradicion-nacimientos",
+   "d": "2026-12-23T00:39:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ee425bf3-4cdc-4357-9ecd-4eca14f8f92c?f=auto",
+   "r": "Ante el auge de costumbres navideñas que no son católicas, artesanos mexicanos invitan a las familias a transmitir a los más jóvenes la tradición de colocar…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Solidaridad de la Iglesia en Perú por aluviones que dejan al menos 47 muertos en Huancavelica y Puno",
+   "u": "https://www.ewtnnews.com/es/mundo/america/iglesia-peru-aluviones-huancavelica-puno",
+   "d": "2026-12-22T23:15:22.000Z",
+   "img": "https://cdn.ewtn.com/v1/8b80ba25-2645-4b10-956f-18447242f2e5?f=auto",
+   "r": "El 16 de diciembre un aluvión ocurrió en Huancavelica, dejando al menos 24 muertos, mientras que en la noche del 21 un hecho similar ocurrió en Puno, dejando…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Cardenal Porras en Navidad: Venezuela ha sufrido la oscuridad pero la luz de su gente está encendida",
+   "u": "https://www.ewtnnews.com/es/mundo/america/mensaje-cardenal-porras-venezuela-oscuridad",
+   "d": "2026-12-22T22:28:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/6a696232-6b4d-40a5-978b-a9af8577a00d?f=auto",
+   "r": "Haciendo una analogía con la luz de las velas, el Cardenal Porras señaló que “la luz que buscamos es Venezuela: su gente, que sigue encendida”."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Fundación Chile Unido celebra la Navidad con las mujeres que acompaña en el embarazo y la maternidad",
+   "u": "https://www.ewtnnews.com/es/mundo/america/chile-unido-navidad-embarazo-maternidad",
+   "d": "2026-12-22T20:53:05.000Z",
+   "img": "https://cdn.ewtn.com/v1/f782d2cf-dffe-48fc-9d57-fb33fd7f2f27?f=auto",
+   "r": "Alegría, unión y esperanza marcaron la Fiesta de Navidad de la Fundación Chile Unido, organización que acompaña a mujeres en sus embarazos desde la gestación…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -200,46 +240,6 @@
    "d": "2026-12-22T13:00:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/dicembre/09/039.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El nacimiento de un «judío marginal», Dios hecho Hombre que dividió en dos partes la historia de la humanidad. Las investigaciones sobre la celebración en…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Jimmy Lai habría sido hospitalizado en Hong Kong",
-   "u": "https://www.ewtnnews.com/es/mundo/jimmy-lai-hospitalizado-hong-kong",
-   "d": "2026-12-22T13:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/images/jimmylaibradleyprize1053025?f=auto",
-   "r": "El fundador de Apple Daily, de 79 años, cumple una condena de 20 años por delitos relacionados con la seguridad nacional. Según informes, habría sido…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Conferencia de obispos de EE.UU. pide paz, diálogo con Cuba y ayuda humanitaria",
-   "u": "https://www.ewtnnews.com/es/mundo/america/paz-dialogo-cuba-ayuda-humanitaria",
-   "d": "2026-12-22T12:34:39.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/en/CMN_Justice_Reimagined_2026_MF-8694_z8rato?f=auto",
-   "r": "“Insto al Presidente Trump y a los líderes cubanos a que se comprometan activamente en un diálogo efectivo y honesto para el bien del pueblo cubano”, expresó…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy se celebra a Santa Clotilde, patrona de los huérfanos y de las familias",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-22-de-diciembre-se-celebra-a-santa-clotilde-patrona-de-los-huerfanos-y-de-las-familias",
-   "d": "2026-12-22T12:29:22.000Z",
-   "img": "https://cdn.ewtn.com/v1/0be5a56f-1c6b-4c40-994f-1a13f75a316b?f=auto",
-   "r": "Cada 22 de diciembre recordamos a Santa Clotilde, la primera matriarca de la corona francesa que logró la conversión de uno de sus reyes, Clodoveo I, su…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La Misa de Navidad del Papa León XIV tendrá oraciones en cinco idiomas y villancicos tradicionales",
-   "u": "https://www.ewtnnews.com/es/vaticano/villancicos-idiomas-navidad-leon-xiv",
-   "d": "2026-12-22T11:51:47.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/papa2-1766658213?f=auto",
-   "r": "El libreto de la Misa de Navidad que presidirá León XIV en el Vaticano incluye oraciones en cinco idiomas y cantos tradicionales de la celebración."
   },
   {
    "src": "vatican",
