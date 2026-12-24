@@ -615,6 +615,7 @@ function viewMaterials(abrir) {
     ["oracion", "Oración", "#3d6bf0", "Para rezar solos o en el encuentro.", [
       row("#/oremus", "book", "Recemos juntos", "Nuestras oraciones y las de siempre, en un solo lugar"),
       row("#/salmos", "book", "Oremos con los salmos", "Un salmo para cada momento y cómo rezarlo paso a paso"),
+      row("https://pj-agape.github.io/Mi_ruta/#/curso/en-que-creemos", "cross", "¿En qué creemos? Introducción al Catecismo", "Una historia en cápsulas de un minuto y cinco encuentros breves, en Mi Ruta", true),
       row("#/mandamientos", "sparkle", "Los Diez Mandamientos, un regalo para la vida", "No prohibiciones, sino un camino de libertad. Con infografía para compartir"),
       row("#/rueda", "sparkle", "La Rueda: ¿qué vivimos esta semana?", "Gírala y recibe una idea con su cita y un consejo. Para ti o para abrir una reunión"),
     ]],
