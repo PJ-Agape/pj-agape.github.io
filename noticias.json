@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:16:30.911Z",
+ "actualizado": "2026-12-24T01:50:23.781Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "\"Me enamoré de Cristo\": la leyenda del rock Alice Cooper comparte su fe con EWTN News",
+   "u": "https://www.ewtnnews.com/es/mundo/america/alice-cooper-comparte-su-fe-con-ewtn-news",
+   "d": "2026-12-24T01:17:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/a97ee9f2-1819-45ca-85fc-c0e52dcf9815?f=auto",
+   "r": "La leyenda del rock and roll, Alice Cooper, comparte sus luchas contra el alcoholismo y el abuso de drogas, su eventual recuperación y aceptación de Cristo,…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Pareja se compromete a los pies de la Virgen de Guadalupe para volver a recibir la Eucaristía",
+   "u": "https://www.ewtnnews.com/es/mundo/america/pareja-compromete-virgen-guadalupe-eucaristia",
+   "d": "2026-12-23T22:38:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/5a7eb7df-50a8-49f3-a7f5-5b2519fd2fdf?f=auto",
+   "r": "Tras casi 24 años juntos, una pareja de colombianos se comprometieron a los pies de la Virgen de Guadalupe en Ciudad de México, movidos por el anhelo de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Una aplicación china obligaría a sacerdotes a registrar ubicaciones y la asistencia de los fieles",
+   "u": "https://www.ewtnnews.com/es/mundo/asia/aplicacion-china-registro-de-sacerdotes",
+   "d": "2026-12-23T22:24:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/images/Teen_on_phone_Credit_Davizro_Photography__Shutterstock?f=auto",
+   "r": "El mini-programa de WeChat, en desarrollo en Wuhan, también permitiría a los usuarios denunciar a personas que violen normas religiosas, con fotos como…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Arzobispo destaca la profunda fe y amor a Dios de la posible primera santa de la generación Z",
+   "u": "https://www.ewtnnews.com/es/mundo/america/maria-middleton-posible-primera-santa-de-generacion-z",
+   "d": "2026-12-23T20:23:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/a5747d28-0018-4590-8e62-4fcf861f636b?f=auto",
+   "r": "El Arzobispo Nelson Pérez de Filadelfia, quien impulsa la causa de canonización de Maria Middleton, compartió recuerdos de la fe \"vibrante\" de la adolescente."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -222,16 +262,6 @@
    "r": "El Arzobispo de Constantinopla, en un mensaje de Navidad, hace un llamamiento a la oración por la paz, insta a la protección de la familia y pide a los…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Tras su éxito en Estados Unidos, Año Zero se estrena en España por Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/ano-zero-estrena-espana-navidad",
-   "d": "2026-12-23T11:01:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/16720972-1ef2-4f18-988f-d7e91c7ad9cf?f=auto",
-   "r": "En su estreno, la película alcanzó una recaudación de más de 14 millones de dólares, lo que la colocó como la más vista de Estados Unidos y Canadá en su…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -240,36 +270,6 @@
    "d": "2026-12-23T10:30:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/cem/parolin-bambin-gesu-01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El cardenal Secretario de Estado visitó la tarde de este 22 de diciembre, el hospital pediátrico Bambino Gesù de Roma, para reunirse con médicos, personal…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "TEXTO COMPLETO: Catequesis de la Audiencia General de León XIV previa a la Navidad",
-   "u": "https://www.ewtnnews.com/es/vaticano/catequesis-audiencia-leon-xiv-navidad",
-   "d": "2026-12-23T10:20:15.000Z",
-   "img": "https://cdn.ewtn.com/v1/02d99964-7a8b-44c2-a660-41365a5529ba?f=auto",
-   "r": "En la Audiencia General previa a la Navidad, el Papa León XIV reflexionó sobre el misterio del nacimiento de Jesús."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV: La historia de la salvación es la incesante búsqueda que Dios hace del hombre perdido",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-salvacion-busqueda-dios",
-   "d": "2026-12-23T10:20:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/06d7f581-e3e2-4433-ad4e-96b8dac2513d?f=auto",
-   "r": "El Papa León XIV dedicó la última Audiencia General antes de la Navidad a desvelar el significado del “misterio” del nacimiento de Jesucristo."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Joven de Chiclayo relata cómo el Papa León se animó a cantar Feliz Navidad en 2014",
-   "u": "https://www.ewtnnews.com/es/mundo/america/chiclayo-papa-leon-feliz-navidad",
-   "d": "2026-12-23T05:39:05.000Z",
-   "img": "https://cdn.ewtn.com/v1/8b8d3eef-bc91-4ac1-9276-94bb14e19109?f=auto",
-   "r": "Robert Prevost tenía sólo unas semanas en Chiclayo y acababa de ser ordenado obispo el 12 de diciembre de 2014, día de la Virgen de Guadalupe."
   },
   {
    "src": "diocesis",
