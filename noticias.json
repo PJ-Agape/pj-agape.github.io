@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T01:50:23.781Z",
+ "actualizado": "2026-12-24T10:53:05.235Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,36 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Mensajes de Navidad de los vicarios de Arabia del Norte y del Sur: trabajar por la paz",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/navidad-mensajes-vicarios-arabia-norte-sur-trabajar-paz.html",
+   "d": "2026-12-24T10:04:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2021/12/10/Our-Lady-of-Arabia-Cathedral-in-Bahrain--copy--rsz.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En su carta de Navidad, el vicario apostólico de Arabia del Norte, Berardi, pide orar por los líderes mundiales para que elijan el diálogo, la justicia y la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Tierra Santa: el sentido de la Navidad es redescubrir el deseo de volver a empezar",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/tierra-santa-el-sentido-de-la-navidad-pizzaballa-ielpo-jerusalen.html",
+   "d": "2026-12-24T09:10:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/17/1797523646327.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En su tradicional mensaje para las fiestas, el Patriarca de Jerusalén -cardenal Pierbattista Pizzaballa- anima a los cristianos a tener esperanza en que un…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cisjordania: los cristianos de Taybeh esperan la Navidad, arraigados en la fe",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/cisjordania-cristianos-aybeh-navidad-arraigados-fe.html",
+   "d": "2026-12-24T08:34:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/22/jira-24.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Los habitantes de la aldea en el Estado de Palestina, recientemente afectada por los colonos, se preparan para las fiestas, firmes en la fe. El párroco de la…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -240,36 +270,6 @@
    "d": "2026-12-23T12:09:00.000Z",
    "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Obispo-Munilla-Basilica-Guadalupe-250826_so6ffb?f=auto",
    "r": "El Obispo de Orihuela-Alicante denunció ante la Policía Nacional una estafa que utiliza la IA para crear imágenes falsas del prelado y pedir dinero para una…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Mons. Marín: «Todos damos, todos recibimos, todos somos necesitados»",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/monsenor-luis-marin-limosnero-caridad-dicasterio-navidad.html",
-   "d": "2026-12-23T12:01:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/23/24.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "A las puertas de las celebraciones de la Navidad, el Limosnero de Su Santidad apela a la coherencia del amor cristiano como motivación para ir al encuentro de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El patriarca ecuménico Bartolomé: No traicionen el Evangelio de la paz",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/el-patriarca-ecumenico-bartolome-mensaje-de-navidad.html",
-   "d": "2026-12-23T11:37:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/agosto/26/Senza-titolo-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Arzobispo de Constantinopla, en un mensaje de Navidad, hace un llamamiento a la oración por la paz, insta a la protección de la familia y pide a los…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Parolin en el hospital Bambino Gesù: «Les traigo la bendición del Papa León»",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/parolin-en-el-hospital-bambino-gesu-les-traigo-la-bendicion-de.html",
-   "d": "2026-12-23T10:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/cem/parolin-bambin-gesu-01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El cardenal Secretario de Estado visitó la tarde de este 22 de diciembre, el hospital pediátrico Bambino Gesù de Roma, para reunirse con médicos, personal…"
   },
   {
    "src": "diocesis",
