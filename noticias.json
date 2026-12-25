@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:44:02.571Z",
+ "actualizado": "2026-12-25T11:01:55.309Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,36 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa en Navidad: El Niño es el rostro de una humanidad que no puede ser violentada",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-misa-de-navidad-basilica-vaticana.html",
+   "d": "2026-12-25T10:02:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/25/2026-12-25-natale-del-signore--santa-messa-del-giorno/1798190511987.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En la Misa de Navidad, León XIV reiteró que, frente a las guerras e injusticias, ante el desconocimiento de la dignidad de la persona y la pretensión de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "TEXTO COMPLETO: Homilía del Papa León XIV en la Misa de Navidad",
+   "u": "https://www.ewtnnews.com/es/vaticano/homilia-papa-leon-xiv-navidad",
+   "d": "2026-12-25T09:52:36.000Z",
+   "img": "https://cdn.ewtn.com/v1/9d9d8987-270e-4c0d-9c84-386b4fd5ca48?f=auto",
+   "r": "León XIV presidió este viernes 25 de diciembre la Misa del día de Navidad en la Basílica de San Pedro del Vaticano en la que invitó a contemplar la fragilidad…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV invita en Navidad a contemplar la fragilidad del Niño Jesús, ajena a toda “lógica de poder”",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-navidad-fragilidad-nino-jesus",
+   "d": "2026-12-25T09:40:47.000Z",
+   "img": "https://cdn.ewtn.com/v1/018d587c-ac07-462e-9faf-1dfd82b0db57?f=auto",
+   "r": "León XIV recordó durante la Misa del día de Navidad que la responsabilidad de los cristianos es anunciar “al mundo que nuestra humanidad tiene un rostro que…"
+  },
   {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
@@ -202,26 +232,6 @@
    "r": "La leyenda del rock and roll, Alice Cooper, comparte sus luchas contra el alcoholismo y el abuso de drogas, su eventual recuperación y aceptación de Cristo,…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Pareja se compromete a los pies de la Virgen de Guadalupe para volver a recibir la Eucaristía",
-   "u": "https://www.ewtnnews.com/es/mundo/america/pareja-compromete-virgen-guadalupe-eucaristia",
-   "d": "2026-12-23T22:38:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/5a7eb7df-50a8-49f3-a7f5-5b2519fd2fdf?f=auto",
-   "r": "Tras casi 24 años juntos, una pareja de colombianos se comprometieron a los pies de la Virgen de Guadalupe en Ciudad de México, movidos por el anhelo de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Una aplicación china obligaría a sacerdotes a registrar ubicaciones y la asistencia de los fieles",
-   "u": "https://www.ewtnnews.com/es/mundo/asia/aplicacion-china-registro-de-sacerdotes",
-   "d": "2026-12-23T22:24:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/images/Teen_on_phone_Credit_Davizro_Photography__Shutterstock?f=auto",
-   "r": "El mini-programa de WeChat, en desarrollo en Wuhan, también permitiría a los usuarios denunciar a personas que violen normas religiosas, con fotos como…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -270,16 +280,6 @@
    "d": "2026-12-23T14:43:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/21/sequenza-01-00-00-57-21-immagine001-png.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En una entrevista con Vatican News, el ministro de Turismo y Antigüedades de Jordania, Emad Naim Hijazeen, habla sobre los preparativos en Betania, al otro…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Etiopía, cardenal designado Gebresilasie: Oren por la paz y la reconciliación",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/etiopia-cardenal-designado-gebresilasie-oren-paz-reconciliacion.html",
-   "d": "2026-12-23T14:42:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/ottobre/28/papa-leone-e-abune-tesfaye-tadesse-gebresilasie-m-c-c-j-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Entre los nuevos cardenales designados por el Papa para el próximo Consistorio se encuentra el Metropolitano de Addis Abeba. Al concluir la Asamblea General…"
   },
   {
    "src": "diocesis",
