@@ -1,19 +1,12 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-23": {
-   "titulo": "Feria de Adviento: Semana antes de Navidad (23 dic.)",
-   "cita": "Lc 1,57-66",
-   "frase": "Al enterarse sus vecinos y parientes de la gran misericordia con que Dios la había tratado, se alegraban con ella.",
-   "reflexion": "GKXqOsCWZCs",
-   "video": "rSRvouBn1ZY"
-  },
   "2026-12-24": {
    "titulo": "La Natividad del Señor (Misa de medianoche)",
    "cita": "Lc 2,1-14",
    "frase": "Y esto les servirá de señal: encontrarán a un niño recién nacido envuelto en pañales y acostado en un pesebre.",
-   "reflexion": "dKwGQkKqEJI",
-   "video": "iUtswXx8-aM"
+   "video": "iUtswXx8-aM",
+   "reflexion": "dKwGQkKqEJI"
   },
   "2026-12-25": {
    "titulo": "La Natividad del Señor (Misa de día)",
@@ -60,6 +53,11 @@
    "titulo": "Feria de tiempo de Navidad (2 ene.)",
    "cita": "Jn 1,19-28",
    "frase": "Yo soy una voz que grita en el desierto: allanen el camino del Señor."
+  },
+  "2027-01-03": {
+   "titulo": "2.º domingo de Navidad",
+   "cita": "Jn 1,1-18",
+   "frase": "Y nosotros hemos visto su gloria, la gloria que recibe del Padre como Hijo único, lleno de gracia y de verdad."
   }
  }
 }
