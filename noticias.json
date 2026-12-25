@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T19:13:09.224Z",
+ "actualizado": "2026-12-25T01:44:02.571Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Mons. Ferrada en Nochebuena: «Con el Reino de Dios pasa todo lo contrario que con el glamour mundial»",
+   "u": "https://diocesisdechillan.cl/mons-ferrada-en-nochebuena-con-el-reino-de-dios-pasa-todo-lo-contrario-que-con-el-glamour-mundial/",
+   "d": "2026-12-25T01:39:10.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/16_acolitos_IMG_2084-150x150.jpg",
+   "r": "La celebración comenzó con la procesión de entrada, encabezada por niños y niñas con velas encendidas. Al llegar al pesebre, Mons. Ferrada se inclinó ante la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV llama a que la paz de la Navidad llegue a todo el mundo",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-misa-de-nochebuena-2026",
+   "d": "2026-12-24T22:59:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/a4988d1b-3b44-4a49-9432-a5fbfbc838a8?f=auto",
+   "r": "El Pontífice afirmó que \"la celebración de esta Noche Santa nos recuerda que ya no estamos solos, que el Señor está con nosotros”."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "TEXTO COMPLETO: Homilía del Papa León XIV en la Misa de Nochebuena",
+   "u": "https://www.ewtnnews.com/es/vaticano/homilia-papa-leon-xiv-misa-de-nochebuena-2026",
+   "d": "2026-12-24T22:08:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/c4d5b5b1-a847-468b-b61a-d6c55ecd39fb?f=auto",
+   "r": "El Papa León XIV celebró en la Basílica de San Pedro la segunda Misa de Nochebuena de su pontificado."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Este año las celebraciones navideñas fueron más alegres en Belén",
+   "u": "https://www.ewtnnews.com/es/mundo/medio-oriente/navidad-en-belen",
+   "d": "2026-12-24T20:30:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
+   "r": "A diferencia de los tres años anteriores, cuando las celebraciones públicas fueron primero canceladas y luego permitidas, pero con restricciones, el ambiente…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -115,6 +155,16 @@
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
+   "t": "Papa León en Navidad: Hallar en el Niño Dios la invitación a vivir como sus hijos",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-navidad-hallar-en-nino-dios-invitacion-a-vivir-como-hijos.html",
+   "d": "2026-12-24T10:10:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/24/2026-12-24-natale-del-signore--santa-messa-nella-notte/1798148516192.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La noche de este 24 de diciembre el Papa León recordó a los fieles durante su predicación que la Natividad del Señor se transforma en un «signo» que debe…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
    "t": "Mensajes de Navidad de los vicarios de Arabia del Norte y del Sur: trabajar por la paz",
    "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/navidad-mensajes-vicarios-arabia-norte-sur-trabajar-paz.html",
    "d": "2026-12-24T10:04:00.000Z",
@@ -172,26 +222,6 @@
    "r": "El mini-programa de WeChat, en desarrollo en Wuhan, también permitiría a los usuarios denunciar a personas que violen normas religiosas, con fotos como…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Arzobispo destaca la profunda fe y amor a Dios de la posible primera santa de la generación Z",
-   "u": "https://www.ewtnnews.com/es/mundo/america/maria-middleton-posible-primera-santa-de-generacion-z",
-   "d": "2026-12-23T20:23:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/a5747d28-0018-4590-8e62-4fcf861f636b?f=auto",
-   "r": "El Arzobispo Nelson Pérez de Filadelfia, quien impulsa la causa de canonización de Maria Middleton, compartió recuerdos de la fe \"vibrante\" de la adolescente."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV conversa por teléfono con Zelenski en vísperas de la Navidad",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-conversa-por-telefono-con-volodimir-zelenski",
-   "d": "2026-12-23T18:33:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/zelenski1-1765279146?f=auto",
-   "r": "La anterior conversación telefónica entre ambos líderes se llevó a cabo el 19 de octubre."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -200,16 +230,6 @@
    "d": "2026-12-23T17:46:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2025/12/09/11/1765276012219.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En una conversación telefónica con el presidente de Ucrania, Volodímir Zelenski, en vísperas de la Navidad, el Papa León XIV reitera su solidaridad con el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Maratón solidaria \"Paraguay se levanta\" reúne más de 22 toneladas de alimentos para damnificados",
-   "u": "https://www.ewtnnews.com/es/mundo/america/maraton-solidaria-paraguay-alimentos-inundados",
-   "d": "2026-12-23T17:05:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ef45434d-6995-4d80-bb24-79a9ef347836?f=auto",
-   "r": "Con el lema \"Paraguay se levanta\", se llevó a cabo en el Seminario Metropolitano de Asunción una maratón solidaria para colaborar con las familias gravemente…"
   },
   {
    "src": "vatican",
@@ -260,16 +280,6 @@
    "d": "2026-12-23T14:42:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/ottobre/28/papa-leone-e-abune-tesfaye-tadesse-gebresilasie-m-c-c-j-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Entre los nuevos cardenales designados por el Papa para el próximo Consistorio se encuentra el Metropolitano de Addis Abeba. Al concluir la Asamblea General…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "OIM: menos migrantes llegan a Europa, pero las rutas son cada vez más mortales",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/oim-menos-migrantes-llegan-a-europa-pero-las-rutas-son-mortales.html",
-   "d": "2026-12-23T14:02:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/01/14/16/1768405599209.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Entrevista con Amy Pope, directora general de la Organización Internacional para las Migraciones (OIM). «El costo de la migración está aumentando», tanto en…"
   },
   {
    "src": "diocesis",
@@ -350,16 +360,6 @@
    "d": "2026-12-10T03:48:53.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-san-bern_solemnidad-de-la-inmacul_02-225x300.jpg",
    "r": "Comunidad Peregrino desde convento Hermanas Sacramentinas hasta templó parroquial San Bernardo The post Solemnidad de la Inmaculada Concepción en Chillán…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Movimiento de profesionales católicos invita a concierto de navidad.",
-   "u": "https://diocesisdechillan.cl/movimiento-de-profesionales-catolicos-invita-a-concierto-de-navidad/",
-   "d": "2026-12-10T00:10:10.000Z",
-   "img": "",
-   "r": "La actividad se realizará el sábado 12 de diciembre, a las 19:00 horas, y contará con la participación del Grupo Licarayen y el Coro Silla del Sol. La…"
   }
  ]
 }
