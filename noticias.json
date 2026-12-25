@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T11:01:55.309Z",
+ "actualizado": "2026-12-25T18:57:48.242Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -22,6 +22,76 @@
  },
  "items": [
   {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Patriarca de Jerusalén en Navidad: “Dios no ha abandonado nuestra historia”",
+   "u": "https://www.ewtnnews.com/es/mundo/patriarca-jerusalen-navidad-dios-historia",
+   "d": "2026-12-25T17:30:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/7580ca15-65dc-48db-9e79-56ed7d57ae69?f=auto",
+   "r": "En la Misa de Nochebuena en Belén, el Cardenal Pierbattista Pizzaballa recordó a las familias desplazadas de Gaza y animó a los cristianos de Tierra Santa a…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La tregua de Navidad de 1914: Cuando los enemigos dejaron de dispararse en plena guerra",
+   "u": "https://www.ewtnnews.com/es/mundo/tregua-navidena-1914-realmente-sucedio",
+   "d": "2026-12-25T16:10:34.000Z",
+   "img": "https://cdn.ewtn.com/v1/images/default-1?f=auto",
+   "r": "En una helada mañana de Navidad durante la Primera Guerra Mundial, soldados de ambos lados de las trincheras se lanzaron sobre el alambre de púas, con los…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "De los Belenes a las reuniones familiares: así celebran la Navidad en el Líbano",
+   "u": "https://www.ewtnnews.com/es/mundo/belenes-reuniones-familiares-navidad-libano",
+   "d": "2026-12-25T15:08:39.000Z",
+   "img": "https://cdn.ewtn.com/v1/images/nativity2?f=auto",
+   "r": "La temporada navideña en el Líbano es una celebración de la fe y tradiciones que han perdurado durante generaciones."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "TEXTO COMPLETO: Bendición Urbi et Orbi del Papa León XIV",
+   "u": "https://www.ewtnnews.com/es/vaticano/bendicion-urbi-orbi-leon-xiv",
+   "d": "2026-12-25T11:35:11.000Z",
+   "img": "https://cdn.ewtn.com/v1/6c98cba4-2e5d-4694-9ec8-6fb78bd87292?f=auto",
+   "r": "El Pontífice se asomó al balcón central de la basílica vaticana para dirigir al mundo su mensaje navideño e impartir la tradicional bendición Urbi et Orbi."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy se inicia la Octava de Navidad: ocho días para celebrar el nacimiento de Jesús",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-25-de-diciembre-inicia-la-octava-de-navidad-ocho-dias-para-celebrar-el-nacimiento-de-jesus",
+   "d": "2026-12-25T11:23:52.000Z",
+   "img": "https://cdn.ewtn.com/v1/c347a1e1-6a16-4082-8e0b-2e4467988c8a?f=auto",
+   "r": "La noche del 24 de diciembre se empieza a celebrar de manera solemne la Natividad del Señor. Al día siguiente, el 25 de diciembre, día central de las…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Urbi et Orbi: El Papa León XIV clama contra las “graves violaciones del derecho humanitario”",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-navidad-violaciones-derecho-humanitario",
+   "d": "2026-12-25T11:13:32.000Z",
+   "img": "https://cdn.ewtn.com/v1/16553b19-f019-468b-a746-23809a7b58ac?f=auto",
+   "r": "El Pontífice se asomó al balcón central de la basílica vaticana para dirigir al mundo su mensaje navideño e impartir la tradicional bendición Urbi et Orbi."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Urbi et Orbi: León XIV llama a “despertar” las conciencias y a actuar con humanidad",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/mensaje-urbi-et-orbi-leon-xiv-despertar-de-las-conciencias.html",
+   "d": "2026-12-25T11:02:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/25/2026-12-25-natale-del-signore--benedizione-urbi-et-orbi/1798199260475.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En su mensaje a la ciudad y al mundo, en la solemnidad de la Natividad del Señor, el Papa exhortó a recuperar la humanidad, la plena dignidad y la…"
+  },
+  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -38,7 +108,7 @@
    "t": "TEXTO COMPLETO: Homilía del Papa León XIV en la Misa de Navidad",
    "u": "https://www.ewtnnews.com/es/vaticano/homilia-papa-leon-xiv-navidad",
    "d": "2026-12-25T09:52:36.000Z",
-   "img": "https://cdn.ewtn.com/v1/9d9d8987-270e-4c0d-9c84-386b4fd5ca48?f=auto",
+   "img": "https://cdn.ewtn.com/v1/b10498b0-8337-42b3-bb8b-7f4fea129221?f=auto",
    "r": "León XIV presidió este viernes 25 de diciembre la Misa del día de Navidad en la Basílica de San Pedro del Vaticano en la que invitó a contemplar la fragilidad…"
   },
   {
@@ -48,7 +118,7 @@
    "t": "León XIV invita en Navidad a contemplar la fragilidad del Niño Jesús, ajena a toda “lógica de poder”",
    "u": "https://www.ewtnnews.com/es/vaticano/papa-navidad-fragilidad-nino-jesus",
    "d": "2026-12-25T09:40:47.000Z",
-   "img": "https://cdn.ewtn.com/v1/018d587c-ac07-462e-9faf-1dfd82b0db57?f=auto",
+   "img": "https://cdn.ewtn.com/v1/e0f36214-990a-4167-bcfa-bf98575993cc?f=auto",
    "r": "León XIV recordó durante la Misa del día de Navidad que la responsabilidad de los cristianos es anunciar “al mundo que nuestra humanidad tiene un rostro que…"
   },
   {
@@ -102,26 +172,6 @@
    "r": "Los episcopados de algunos países de América Latina emitieron mensajes navideños en el que coincidieron en la urgencia de la reconciliación, la unidad y la…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Evangelización a través del arte: jóvenes responden al llamado de León XIV en Navidad Junto al Lago",
-   "u": "https://www.ewtnnews.com/es/mundo/america/evangelizacion-arte-jovenes-navidad-lago",
-   "d": "2026-12-24T16:07:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/f0b9e5c9-7c79-4ce1-a0c8-ff0924559b29?f=auto",
-   "r": "Navidad Junto al Lago, el espectáculo a cielo abierto que cada año presenta su propuesta de evangelización a través del arte, tendrá su 39.ª edición los…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV nombra un obispo auxiliar para la diócesis boliviana de El Alto",
-   "u": "https://www.ewtnnews.com/es/mundo/america/nuevo-obispo-auxiliar-diocesis-boliviana-el-alto",
-   "d": "2026-12-24T14:28:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/95deff1f-aac4-443a-8933-cce36aa52af5?f=auto",
-   "r": "En Bolivia, el nombramiento fue comunicado a la Conferencia Episcopal a través de la Nunciatura Apostólica."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -130,26 +180,6 @@
    "d": "2026-12-24T13:28:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/44-edizione-quotidiana-del-23-dicembre-2026-l-osservatore-r.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La Iglesia espera el nacimiento de Jesús; en el Vaticano, todo está listo para las celebraciones navideñas presididas por el Pontífice. Esta noche, 24 de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Sigue en vivo las celebraciones del Papa León XIV por la Navidad 2026",
-   "u": "https://www.ewtnnews.com/es/mundo/sigue-en-vivo-las-celebraciones-del-papa-leon-xiv-por-la-navidad",
-   "d": "2026-12-24T13:08:18.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/papa2-1766658213?f=auto",
-   "r": "El Papa León XIV presidirá, del jueves 24 al domingo 27 de diciembre, las celebraciones de la Navidad en la Basílica de San Pedro, en el Vaticano."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Oración para bendecir la mesa en Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/oracion-para-bendecir-la-mesa-en-nochebuena-y-navidad",
-   "d": "2026-12-24T11:20:54.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/oracionparabendecirlamesa?f=auto",
-   "r": "Las fiestas de Navidad suelen ser ocasión para reunir en casa a familiares y amigos. Compartir los alimentos -lo poco o mucho que se tenga- es siempre gesto…"
   },
   {
    "src": "vatican",
@@ -172,20 +202,10 @@
    "r": "La iniciativa surgió hace cuatro años cuando trasladaron a la provincia toscana, desde Asti, a un recluso que se había destacado por sus habilidades…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Oración familiar para poner al Niño en el pesebre",
-   "u": "https://www.ewtnnews.com/es/mundo/oracion-familiar-para-poner-al-nino-en-el-pesebre",
-   "d": "2026-12-24T10:47:10.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/Pesebre_DominioPublico?f=auto",
-   "r": "La siguiente oración puede ser rezada tanto la noche del 24 de diciembre, Nochebuena, como a lo largo del día 25, día de Navidad, cuando esté reunida la…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
-   "t": "Papa León en Navidad: Hallar en el Niño Dios la invitación a vivir como sus hijos",
+   "t": "León XIV: En Jesús recién nacido la invitación a vivir como hijos de Dios",
    "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-navidad-hallar-en-nino-dios-invitacion-a-vivir-como-hijos.html",
    "d": "2026-12-24T10:10:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/24/2026-12-24-natale-del-signore--santa-messa-nella-notte/1798148516192.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
@@ -220,16 +240,6 @@
    "d": "2026-12-24T08:34:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/22/jira-24.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Los habitantes de la aldea en el Estado de Palestina, recientemente afectada por los colonos, se preparan para las fiestas, firmes en la fe. El párroco de la…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "\"Me enamoré de Cristo\": la leyenda del rock Alice Cooper comparte su fe con EWTN News",
-   "u": "https://www.ewtnnews.com/es/mundo/america/alice-cooper-comparte-su-fe-con-ewtn-news",
-   "d": "2026-12-24T01:17:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/a97ee9f2-1819-45ca-85fc-c0e52dcf9815?f=auto",
-   "r": "La leyenda del rock and roll, Alice Cooper, comparte sus luchas contra el alcoholismo y el abuso de drogas, su eventual recuperación y aceptación de Cristo,…"
   },
   {
    "src": "vatican",
@@ -270,16 +280,6 @@
    "d": "2026-12-23T15:08:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/23/2026-12-23-udienza-generale/1798019821973.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Aproximadamente trescientos niños de una escuela de Capua entraron, esta mañana, 23 de diciembre, al Aula Pablo VI, vestidos de Papá Noel, para participar en…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Jordania invita a celebrar los 2 mil años del bautismo de Jesús en 2030",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/jordania-2-mil-anos-del-bautismo-de-jesus-en-2030.html",
-   "d": "2026-12-23T14:43:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/21/sequenza-01-00-00-57-21-immagine001-png.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En una entrevista con Vatican News, el ministro de Turismo y Antigüedades de Jordania, Emad Naim Hijazeen, habla sobre los preparativos en Betania, al otro…"
   },
   {
    "src": "diocesis",
