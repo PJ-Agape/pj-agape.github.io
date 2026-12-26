@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T01:42:10.866Z",
+ "actualizado": "2026-12-26T17:49:50.396Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,106 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "“Los colores también predican”: Sacerdote explica por qué hoy se viste de rojo en Misa",
+   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-explica-rojo-misa",
+   "d": "2026-12-26T16:40:52.000Z",
+   "img": "https://cdn.ewtn.com/v1/3f0570cb-6330-4e6e-a167-1d93b14ef291?f=auto",
+   "r": "El color de la casulla de los sacerdotes indica qué está celebrando la Iglesia, como cuando en casa “la mamá pone el mantel bonito, todos saben que hay fiesta”."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La Navidad no termina la Nochebuena el 24 ni tampoco el 25 de diciembre, precisa arzobispo",
+   "u": "https://www.ewtnnews.com/es/mundo/america/navidad-no-termina-nochebuena-arzobispo",
+   "d": "2026-12-26T15:23:43.000Z",
+   "img": "https://cdn.ewtn.com/v1/b0971ec8-f743-43f0-b34c-28c1e33a84c1?f=auto",
+   "r": "El tiempo de Navidad concluye en la fiesta del Bautismo del Señor en enero, después de la Epifanía; mientras que la Octava de Navidad se celebra del 25 de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa lamenta la muerte del Cardenal Rigali, arzobispo que dedicó \"años de servicio\" a la Iglesia",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-lamenta-muerte-cardenal-rigali",
+   "d": "2026-12-26T14:26:12.000Z",
+   "img": "https://cdn.ewtn.com/v1/a550b104-1da6-48a5-80c7-a85defe7ce07?f=auto",
+   "r": "El purpurado de Filadelfia falleció el día de Navidad a los 91 años."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "México: Comunidades indígenas de Oaxaca entre desechos tóxicos y abusos",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/mexico-indigenas-oaxaca-resisten-desechos-toxicos-abusos-advenia.html",
+   "d": "2026-12-26T13:52:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/05/img-8142.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Adveniat, que apoya a organizaciones y asociaciones que defienden la dignidad humana, realizó un viaje a México antes de Navidad. Medios de comunicación del…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Kulbokas: Termina la tregua en Ucrania, caen misiles sobre Kyiv",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/kulbokas-tregua-en-ucrania-ha-terminado-hay-misiles-sobre-kiev.html",
+   "d": "2026-12-26T13:36:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/26/11/1798279916859.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El nuncio apostólico en Ucrania describe a los medios vaticanos una capital sin agua, electricidad ni calefacción. A continuación, relata su visita a…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Condolencias de León XIV por el fallecimiento del cardenal Justin Rigali",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/condolencias-de-leon-xiv-por-el-fallecimiento-del-cardenal-justi.html",
+   "d": "2026-12-26T13:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/26/06.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa envió un telegrama al arzobispo de Filadelfia, Nelson Jesús Pérez con motivo del fallecimiento del Purpurado acaecido ayer, 25 de diciembre. Rigali…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV sobre San Esteban: “La santidad de los mártires brilla como luz de esperanza y conversión”",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-martires-esperanza-conversion",
+   "d": "2026-12-26T12:30:50.000Z",
+   "img": "https://cdn.ewtn.com/v1/807db876-9856-44bd-998b-88d317ab9036?f=auto",
+   "r": "El Papa recuerda que la Iglesia está en la Octava de Navidad y que hoy se celebra la fiesta de San Esteban, el primer mártir, que murió apedreado en presencia…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: Sigan el ejemplo de san Esteban para ser promotores de paz y diálogo",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-sigan-el-ejemplo-de-san-esteban-para-ser-promotores-de.html",
+   "d": "2026-12-26T11:29:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/26/2026-12-26-angelus/1798283814448.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Este 26 de diciembre, después de rezar la oración mariana del ángelus en la fiesta de san Esteban, protomártir, el Papa León XIV dirigió sus saludos a los…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a San Esteban Protomártir, el primero en dar la vida por Cristo",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-26-de-diciembre-se-celebra-a-san-esteban-protomartir-el-primero-que-dio-su-vida-por-cristo",
+   "d": "2026-12-26T11:24:35.000Z",
+   "img": "https://cdn.ewtn.com/v1/234cb3df-8273-462c-8c5f-09dd6b8686ac?f=auto",
+   "r": "Cada 26 de diciembre la Iglesia Católica celebra a su primer mártir, San Esteban. Precisamente por haber sido el primero en derramar su sangre por Cristo se…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: La memoria de san Esteban nos enseña que Dios siempre saca el bien del mal",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-angelus-fiesta-san-esteban-protomartir-26-diciembr.html",
+   "d": "2026-12-26T11:05:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/26/12/1798284420577.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Este 26 de diciembre, fiesta de san Esteban, protomártir, el Papa León XIV dirigió la oración del ángelus desde la ventana del Palacio Apostólico. En su…"
+  },
   {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
@@ -85,7 +185,7 @@
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Hoy se inicia la Octava de Navidad: ocho días para celebrar el nacimiento de Jesús",
+   "t": "Octava de Navidad: ocho días para celebrar el nacimiento de Jesús",
    "u": "https://www.ewtnnews.com/es/mundo/cada-25-de-diciembre-inicia-la-octava-de-navidad-ocho-dias-para-celebrar-el-nacimiento-de-jesus",
    "d": "2026-12-25T11:23:52.000Z",
    "img": "https://cdn.ewtn.com/v1/c347a1e1-6a16-4082-8e0b-2e4467988c8a?f=auto",
@@ -122,26 +222,6 @@
    "r": "En la Misa de Navidad, León XIV reiteró que, frente a las guerras e injusticias, ante el desconocimiento de la dignidad de la persona y la pretensión de…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "TEXTO COMPLETO: Homilía del Papa León XIV en la Misa de Navidad",
-   "u": "https://www.ewtnnews.com/es/vaticano/homilia-papa-leon-xiv-navidad",
-   "d": "2026-12-25T09:52:36.000Z",
-   "img": "https://cdn.ewtn.com/v1/b10498b0-8337-42b3-bb8b-7f4fea129221?f=auto",
-   "r": "León XIV presidió este viernes 25 de diciembre la Misa del día de Navidad en la Basílica de San Pedro del Vaticano en la que invitó a contemplar la fragilidad…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV invita en Navidad a contemplar la fragilidad del Niño Jesús, ajena a toda “lógica de poder”",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-navidad-fragilidad-nino-jesus",
-   "d": "2026-12-25T09:40:47.000Z",
-   "img": "https://cdn.ewtn.com/v1/e0f36214-990a-4167-bcfa-bf98575993cc?f=auto",
-   "r": "León XIV recordó durante la Misa del día de Navidad que la responsabilidad de los cristianos es anunciar “al mundo que nuestra humanidad tiene un rostro que…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -150,36 +230,6 @@
    "d": "2026-12-25T01:39:10.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/16_acolitos_IMG_2084-150x150.jpg",
    "r": "La celebración comenzó con la procesión de entrada, encabezada por niños y niñas con velas encendidas. Al llegar al pesebre, Mons. Ferrada se inclinó ante la…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV llama a que la paz de la Navidad llegue a todo el mundo",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-misa-de-nochebuena-2026",
-   "d": "2026-12-24T22:59:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/a4988d1b-3b44-4a49-9432-a5fbfbc838a8?f=auto",
-   "r": "El Pontífice afirmó que \"la celebración de esta Noche Santa nos recuerda que ya no estamos solos, que el Señor está con nosotros”."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "TEXTO COMPLETO: Homilía del Papa León XIV en la Misa de Nochebuena",
-   "u": "https://www.ewtnnews.com/es/vaticano/homilia-papa-leon-xiv-misa-de-nochebuena-2026",
-   "d": "2026-12-24T22:08:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/c4d5b5b1-a847-468b-b61a-d6c55ecd39fb?f=auto",
-   "r": "El Papa León XIV celebró en la Basílica de San Pedro la segunda Misa de Nochebuena de su pontificado."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Este año las celebraciones navideñas fueron más alegres en Belén",
-   "u": "https://www.ewtnnews.com/es/mundo/medio-oriente/navidad-en-belen",
-   "d": "2026-12-24T20:30:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
-   "r": "A diferencia de los tres años anteriores, cuando las celebraciones públicas fueron primero canceladas y luego permitidas, pero con restricciones, el ambiente…"
   },
   {
    "src": "vatican",
@@ -232,46 +282,6 @@
    "r": "En su carta de Navidad, el vicario apostólico de Arabia del Norte, Berardi, pide orar por los líderes mundiales para que elijan el diálogo, la justicia y la…"
   },
   {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Tierra Santa: el sentido de la Navidad es redescubrir el deseo de volver a empezar",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/tierra-santa-el-sentido-de-la-navidad-pizzaballa-ielpo-jerusalen.html",
-   "d": "2026-12-24T09:10:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/17/1797523646327.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En su tradicional mensaje para las fiestas, el Patriarca de Jerusalén -cardenal Pierbattista Pizzaballa- anima a los cristianos a tener esperanza en que un…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cisjordania: los cristianos de Taybeh esperan la Navidad, arraigados en la fe",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/cisjordania-cristianos-aybeh-navidad-arraigados-fe.html",
-   "d": "2026-12-24T08:34:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/22/jira-24.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Los habitantes de la aldea en el Estado de Palestina, recientemente afectada por los colonos, se preparan para las fiestas, firmes en la fe. El párroco de la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Papa León insta a un alto al fuego en una llamada con Zelenski",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-insta-a-un-alto-al-fuego-en-una-llamada-con-zelenski.html",
-   "d": "2026-12-23T17:46:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2025/12/09/11/1765276012219.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En una conversación telefónica con el presidente de Ucrania, Volodímir Zelenski, en vísperas de la Navidad, el Papa León XIV reitera su solidaridad con el…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La Navidad en Cuba: Luz y esperanza en la noche del pueblo cubano",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/la-navidad-en-cuba-luz-y-esperanza-en-la-noche-del-pueblo.html",
-   "d": "2026-12-23T16:17:47.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/23/26.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "\"Hay mucha creatividad y empeño para que el anuncio de la Buena Noticia del Nacimiento del Salvador\", advierte el sacerdote cubano Ariel Suárez Jáuregui sobre…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -280,16 +290,6 @@
    "d": "2026-12-23T15:23:08.000Z",
    "img": "",
    "r": "El Arzobispo-Obispo de Chillán, Andrés Ferrada Moreira, entregó este miércoles 23 de diciembre su mensaje de Navidad y fin de año en un encuentro con los…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Con el Papa para testimoniar que la paz viene de los pequeños gestos",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/audiencia-general-papa-para-peregrinos.html",
-   "d": "2026-12-23T15:08:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/23/2026-12-23-udienza-generale/1798019821973.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Aproximadamente trescientos niños de una escuela de Capua entraron, esta mañana, 23 de diciembre, al Aula Pablo VI, vestidos de Papá Noel, para participar en…"
   },
   {
    "src": "diocesis",
