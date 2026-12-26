@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T17:49:50.396Z",
+ "actualizado": "2026-12-26T22:22:43.257Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,36 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispo Báez en Navidad: Dios brilla en las tinieblas de los sistemas injustos como Nicaragua",
+   "u": "https://www.ewtnnews.com/es/mundo/america/baez-navidad-dios-tinieblas-nicaragua",
+   "d": "2026-12-26T20:09:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/0ae68a05-0d7d-48eb-baca-6251d6da9483?f=auto",
+   "r": "“A veces la llama parece débil y la tiniebla nos llena de miedo, pero la luz permanece”, afirma el prelado desde el exilio."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Concierto de Navidad en el Vaticano: grandes artistas por la paz",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/el-concierto-de-navidad-en-el-vaticano-grandes-artistas.html",
+   "d": "2026-12-26T19:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-concerto-con-i-poveri/1796491017860.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El 25 de diciembre se emitió en Canale 5 de Italia —y que reproducimos en nuestro portal— la 34.ª edición de este evento, en el que celebridades italianas e…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispos de Venezuela llaman a la esperanza, la reconstrucción y la paz en sus mensajes de Navidad",
+   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-venezuela-esperanza-paz-navidad",
+   "d": "2026-12-26T18:15:49.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/presidente-cev-entrevista-1778268220?f=auto",
+   "r": "El presidente del episcopado remarcó que la esperanza cristiana sostiene al país en las dificultades y reiteró el compromiso de los obispos de “seguir…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -95,7 +125,7 @@
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
-   "t": "El Papa: Sigan el ejemplo de san Esteban para ser promotores de paz y diálogo",
+   "t": "El Papa reza por la perseverancia de los cristianos que sufren persecución",
    "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-sigan-el-ejemplo-de-san-esteban-para-ser-promotores-de.html",
    "d": "2026-12-26T11:29:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/26/2026-12-26-angelus/1798283814448.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
@@ -182,26 +212,6 @@
    "r": "El Pontífice se asomó al balcón central de la basílica vaticana para dirigir al mundo su mensaje navideño e impartir la tradicional bendición Urbi et Orbi."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Octava de Navidad: ocho días para celebrar el nacimiento de Jesús",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-25-de-diciembre-inicia-la-octava-de-navidad-ocho-dias-para-celebrar-el-nacimiento-de-jesus",
-   "d": "2026-12-25T11:23:52.000Z",
-   "img": "https://cdn.ewtn.com/v1/c347a1e1-6a16-4082-8e0b-2e4467988c8a?f=auto",
-   "r": "La noche del 24 de diciembre se empieza a celebrar de manera solemne la Natividad del Señor. Al día siguiente, el 25 de diciembre, día central de las…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Urbi et Orbi: El Papa León XIV clama contra las “graves violaciones del derecho humanitario”",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-navidad-violaciones-derecho-humanitario",
-   "d": "2026-12-25T11:13:32.000Z",
-   "img": "https://cdn.ewtn.com/v1/16553b19-f019-468b-a746-23809a7b58ac?f=auto",
-   "r": "El Pontífice se asomó al balcón central de la basílica vaticana para dirigir al mundo su mensaje navideño e impartir la tradicional bendición Urbi et Orbi."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -270,16 +280,6 @@
    "d": "2026-12-24T10:10:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/24/2026-12-24-natale-del-signore--santa-messa-nella-notte/1798148516192.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La noche de este 24 de diciembre el Papa León recordó a los fieles durante su predicación que la Natividad del Señor se transforma en un «signo» que debe…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Mensajes de Navidad de los vicarios de Arabia del Norte y del Sur: trabajar por la paz",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/navidad-mensajes-vicarios-arabia-norte-sur-trabajar-paz.html",
-   "d": "2026-12-24T10:04:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2021/12/10/Our-Lady-of-Arabia-Cathedral-in-Bahrain--copy--rsz.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En su carta de Navidad, el vicario apostólico de Arabia del Norte, Berardi, pide orar por los líderes mundiales para que elijan el diálogo, la justicia y la…"
   },
   {
    "src": "diocesis",
