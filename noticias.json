@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T18:57:48.242Z",
+ "actualizado": "2026-12-26T01:42:10.866Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,26 @@
   }
  },
  "items": [
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "San Bernardo en Chillan Viejo celebro Misa de Noche Buena de Navidad",
+   "u": "https://diocesisdechillan.cl/san-bernardo-en-chillan-viejo-celebro-misa-de-noche-buena-de-navidad/",
+   "d": "2026-12-25T23:16:37.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-san-bern_san-bernardo-en-chillan_02-300x200.jpg",
+   "r": "Con gran alegría y gozo y emotividad templo parroquial San Bernardo celebro misa de Noche Buena de Navidad The post San Bernardo en Chillan Viejo celebro Misa…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Sacerdote cubano en Navidad: “Somos un pueblo cansado del discurso”",
+   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-cubano-navidad-pueblo-cansado",
+   "d": "2026-12-25T19:30:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/5e5595e4-2941-4de5-a0b6-70d1cb32bd8e?f=auto",
+   "r": "En Nochebuena, el P. Leandro Naun Hung recordó las promesas incumplidas en Cuba y planteó cómo anunciar la esperanza cristiana a un pueblo cansado de esperar."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -160,16 +180,6 @@
    "d": "2026-12-24T20:30:00.000Z",
    "img": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
    "r": "A diferencia de los tres años anteriores, cuando las celebraciones públicas fueron primero canceladas y luego permitidas, pero con restricciones, el ambiente…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispos de América Latina llaman a la unidad, reconciliación y paz en sus mensajes de Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-unidad-reconciliacion-paz-navidad",
-   "d": "2026-12-24T18:36:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/a966a4a5-d11c-4b76-a1d9-029ca6775c94?f=auto",
-   "r": "Los episcopados de algunos países de América Latina emitieron mensajes navideños en el que coincidieron en la urgencia de la reconciliación, la unidad y la…"
   },
   {
    "src": "vatican",
@@ -350,16 +360,6 @@
    "d": "2026-12-15T14:42:44.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/vicaria-para-la-ed_vicaria-educacion-chilla_02-300x220.jpg",
    "r": "Estudiantes de tres establecimientos educacionales católicos de Ñuble fueron reconocidos por sus propuestas artísticas, elaboradas con materiales reciclados e…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Solemnidad de la Inmaculada Concepción en Chillán Viejo",
-   "u": "https://diocesisdechillan.cl/solemnidad-de-la-inmaculada-concepcion-en-chillan-viejo/",
-   "d": "2026-12-10T03:48:53.000Z",
-   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-san-bern_solemnidad-de-la-inmacul_02-225x300.jpg",
-   "r": "Comunidad Peregrino desde convento Hermanas Sacramentinas hasta templó parroquial San Bernardo The post Solemnidad de la Inmaculada Concepción en Chillán…"
   }
  ]
 }
