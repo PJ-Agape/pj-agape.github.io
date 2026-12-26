@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-24": {
-   "titulo": "La Natividad del Señor (Misa de medianoche)",
-   "cita": "Lc 2,1-14",
-   "frase": "Y esto les servirá de señal: encontrarán a un niño recién nacido envuelto en pañales y acostado en un pesebre.",
-   "reflexion": "dKwGQkKqEJI",
-   "video": "iUtswXx8-aM"
-  },
   "2026-12-25": {
    "titulo": "La Natividad del Señor (Misa de día)",
    "cita": "Jn 1,1-18",
@@ -60,6 +53,11 @@
    "titulo": "2.º domingo de Navidad",
    "cita": "Jn 1,1-18",
    "frase": "Y nosotros hemos visto su gloria, la gloria que recibe del Padre como Hijo único, lleno de gracia y de verdad."
+  },
+  "2027-01-04": {
+   "titulo": "Feria de tiempo de Navidad (4 ene.)",
+   "cita": "Jn 1,35-42",
+   "frase": "Tú eres Simón, el hijo de Juan: tú te llamarás Cefas."
   }
  }
 }
