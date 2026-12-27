@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T06:27:45.739Z",
+ "actualizado": "2026-12-27T13:54:50.446Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV a los jóvenes de Taizé: Que el Encuentro en Łódź traiga paz y fraternidad",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-jovenes-de-taize-encuentro-europeo-polonia-paz-fraternidad.html",
+   "d": "2026-12-27T12:04:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/settembre/10/taize-lodz-2026-z-logo-lodz-pd.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Entre los saludos a los peregrinos congregados en la Plaza de San Pedro procedentes de todo el mundo, el Papa dirigió un saludo especial a quienes, a partir…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: La familia debe ofrecer a los jóvenes modelos de vida confiables y sólidos",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/angelus-papa-sagrada-familia-presentacion-de-jesus-en-el-templo.html",
+   "d": "2026-12-27T11:42:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/27/2026-12-27-angelus/1798369910190.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En la Fiesta de la Sagrada Familia, León XIV reflexionó sobre cómo la presentación de Jesús en el Templo es un mensaje de salvación, donde la identidad de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "León XIV subraya lo “importante” que es vivir la fe en nuestras familias",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-vivir-fe-familias",
+   "d": "2026-12-27T11:07:31.000Z",
+   "img": "https://cdn.ewtn.com/v1/92f27b86-c658-4776-9872-dd49c329b9d8?f=auto",
+   "r": "“Nuestros hogares son un lugar privilegiado de la presencia de Dios, en el que Jesús vuelve a nacer cada día”, señaló."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "¡Feliz fiesta de la Sagrada Familia!",
+   "u": "https://www.ewtnnews.com/es/mundo/fiesta-de-la-sagrada-familia",
+   "d": "2026-12-27T10:57:59.000Z",
+   "img": "https://cdn.ewtn.com/v1/f7d54189-c97c-4ac9-a759-cdc7edcf7207?f=auto",
+   "r": "Hoy se celebra la fiesta de la Sagrada Familia y la Iglesia nos invita a contemplar a José, María y al Niño Jesús como modelos para la vida cotidiana. Los…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -192,26 +232,6 @@
    "r": "Con gran alegría y gozo y emotividad templo parroquial San Bernardo celebro misa de Noche Buena de Navidad The post San Bernardo en Chillan Viejo celebro Misa…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Sacerdote cubano en Navidad: “Somos un pueblo cansado del discurso”",
-   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-cubano-navidad-pueblo-cansado",
-   "d": "2026-12-25T19:30:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/5e5595e4-2941-4de5-a0b6-70d1cb32bd8e?f=auto",
-   "r": "En Nochebuena, el P. Leandro Naun Hung recordó las promesas incumplidas en Cuba y planteó cómo anunciar la esperanza cristiana a un pueblo cansado de esperar."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Patriarca de Jerusalén en Navidad: “Dios no ha abandonado nuestra historia”",
-   "u": "https://www.ewtnnews.com/es/mundo/patriarca-jerusalen-navidad-dios-historia",
-   "d": "2026-12-25T17:30:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/7580ca15-65dc-48db-9e79-56ed7d57ae69?f=auto",
-   "r": "En la Misa de Nochebuena en Belén, el Cardenal Pierbattista Pizzaballa recordó a las familias desplazadas de Gaza y animó a los cristianos de Tierra Santa a…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -260,26 +280,6 @@
    "d": "2026-12-24T11:02:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En la ciudad ucraniana, duramente castigada por los ataques rusos antes de la tregua navideña, la vida de las comunidades no se detiene. En Nochebuena, el…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cárceles: en Livorno, el arte de los pesebres que hace sentir libres",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/carceles-livorno-el-arte-de-los-pesebres-que-hace-sentir-libres.html",
-   "d": "2026-12-24T10:53:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/22/photo-2026-12-14-12-21-51-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La iniciativa surgió hace cuatro años cuando trasladaron a la provincia toscana, desde Asti, a un recluso que se había destacado por sus habilidades…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV: En Jesús recién nacido la invitación a vivir como hijos de Dios",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-navidad-hallar-en-nino-dios-invitacion-a-vivir-como-hijos.html",
-   "d": "2026-12-24T10:10:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/24/2026-12-24-natale-del-signore--santa-messa-nella-notte/1798148516192.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La noche de este 24 de diciembre el Papa León recordó a los fieles durante su predicación que la Natividad del Señor se transforma en un «signo» que debe…"
   },
   {
    "src": "diocesis",
