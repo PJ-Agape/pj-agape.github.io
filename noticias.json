@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T22:22:43.257Z",
+ "actualizado": "2026-12-27T06:27:45.739Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,36 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Nueva app católica de citas Zelie coloca la oración al centro de la experiencia",
+   "u": "https://www.ewtnnews.com/es/mundo/america/app-catolica-citas-zelie-oracion",
+   "d": "2026-12-27T01:42:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/images/shutterstock_66722119?f=auto",
+   "r": "Una nueva app católica de citas llamada Zelie coloca la oración en el centro de las citas, ayudando a los solteros a construir relaciones enraizadas en la fe…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Turbas atacan a cristianos que celebran Navidad en Bengala Occidental, India",
+   "u": "https://www.ewtnnews.com/es/mundo/turbas-atacan-cristianos-navidad-india",
+   "d": "2026-12-26T22:43:27.000Z",
+   "img": "https://cdn.ewtn.com/v1/8405bf87-8084-4c2a-94cc-c4cbc4a20ad9?f=auto",
+   "r": "El pastor Nitai Pandit afirma que la policía no aceptó formalmente su denuncia después de que hombres enmascarados irrumpieron en su iglesia. Grupos…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Episcopado venezolano pide la liberación de todos los presos políticos y una reforma judicial",
+   "u": "https://www.ewtnnews.com/es/mundo/america/liberacion-presos-politicos-reforma-judicial",
+   "d": "2026-12-26T22:16:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/presos-politicos-3-1772056554?f=auto",
+   "r": "El presidente del episcopado reconoció la lucha perseverante de los familiares, las organizaciones de derechos humanos y la ciudadanía en favor de los…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -180,36 +210,6 @@
    "d": "2026-12-25T17:30:00.000Z",
    "img": "https://cdn.ewtn.com/v1/7580ca15-65dc-48db-9e79-56ed7d57ae69?f=auto",
    "r": "En la Misa de Nochebuena en Belén, el Cardenal Pierbattista Pizzaballa recordó a las familias desplazadas de Gaza y animó a los cristianos de Tierra Santa a…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La tregua de Navidad de 1914: Cuando los enemigos dejaron de dispararse en plena guerra",
-   "u": "https://www.ewtnnews.com/es/mundo/tregua-navidena-1914-realmente-sucedio",
-   "d": "2026-12-25T16:10:34.000Z",
-   "img": "https://cdn.ewtn.com/v1/images/default-1?f=auto",
-   "r": "En una helada mañana de Navidad durante la Primera Guerra Mundial, soldados de ambos lados de las trincheras se lanzaron sobre el alambre de púas, con los…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "De los Belenes a las reuniones familiares: así celebran la Navidad en el Líbano",
-   "u": "https://www.ewtnnews.com/es/mundo/belenes-reuniones-familiares-navidad-libano",
-   "d": "2026-12-25T15:08:39.000Z",
-   "img": "https://cdn.ewtn.com/v1/images/nativity2?f=auto",
-   "r": "La temporada navideña en el Líbano es una celebración de la fe y tradiciones que han perdurado durante generaciones."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "TEXTO COMPLETO: Bendición Urbi et Orbi del Papa León XIV",
-   "u": "https://www.ewtnnews.com/es/vaticano/bendicion-urbi-orbi-leon-xiv",
-   "d": "2026-12-25T11:35:11.000Z",
-   "img": "https://cdn.ewtn.com/v1/6c98cba4-2e5d-4694-9ec8-6fb78bd87292?f=auto",
-   "r": "El Pontífice se asomó al balcón central de la basílica vaticana para dirigir al mundo su mensaje navideño e impartir la tradicional bendición Urbi et Orbi."
   },
   {
    "src": "vatican",
