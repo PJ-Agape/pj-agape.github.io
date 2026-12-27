@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T13:54:50.446Z",
+ "actualizado": "2026-12-27T19:59:22.488Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Carmelitas de Singapur clausuran el doble jubileo de San Juan de la Cruz",
+   "u": "https://www.ewtnnews.com/es/mundo/carmelitas-singapur-clausuran-doble-jubileo",
+   "d": "2026-12-27T18:29:22.000Z",
+   "img": "https://cdn.ewtn.com/v1/14493b73-8b1c-4524-80ba-d7cc542be40e?f=auto",
+   "r": "Un sacerdote formado en la comunidad carmelita de Singapur dijo que el místico y santo español tiene una lección para los católicos: la riqueza no debe…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Mons. Rolando Álvarez y 7 sacerdotes exiliados de Nicaragua celebran Navidad y a San Esteban en Roma",
+   "u": "https://www.ewtnnews.com/es/mundo/alvarez-exiliados-nicaragua-navidad-roma",
+   "d": "2026-12-27T16:04:29.000Z",
+   "img": "https://cdn.ewtn.com/v1/e6dd5211-050f-467c-aa20-279f140535de?f=auto",
+   "r": "Escuchar y cantar los villancicos de Nicaragua “fue como llevar un pedacito de nuestra patria hasta este rincón de Roma”, afirma uno de los sacerdotes."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ucrania, más víctimas. Putin dispuesto a una apertura diplomática",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/ucrania-mas-victimas-putin-dispuesto-a-una-apertura-diplomatica.html",
+   "d": "2026-12-27T14:25:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/27/09/1798361843455.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "«Espero que la paz llegue a Ucrania, y cuanto antes mejor», declaró el líder del Kremlin, quien afirmó estar abierto a restablecer las relaciones con Europa.…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "México: Navidad de los migrante a las puertas de Estados Unidos",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/mexico-navidad-de-los-migrante-a-las-puertas-de-estados-unidos.html",
+   "d": "2026-12-27T13:54:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/05/img-7753.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Marijose dejó a sus cuatro hijos en Guatemala, mientras que Raimelys cruzó la selva con sus tres hijos. Compartían el sueño de llegar a Estados Unidos, un…"
+  },
   {
    "src": "vatican",
    "fuente": "Vatican News",
@@ -60,6 +100,16 @@
    "d": "2026-12-27T10:57:59.000Z",
    "img": "https://cdn.ewtn.com/v1/f7d54189-c97c-4ac9-a759-cdc7edcf7207?f=auto",
    "r": "Hoy se celebra la fiesta de la Sagrada Familia y la Iglesia nos invita a contemplar a José, María y al Niño Jesús como modelos para la vida cotidiana. Los…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La tienda de la Sagrada Familia",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/la-tienda-de-la-sagrada-familia-navidad.html",
+   "d": "2026-12-27T08:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2021/07/09/st-joseph-nazareth.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "\"Llevaron al niño a Jerusalén para presentarlo al Señor\" Leer todo"
   },
   {
    "src": "aci",
@@ -182,16 +232,6 @@
    "r": "El Papa envió un telegrama al arzobispo de Filadelfia, Nelson Jesús Pérez con motivo del fallecimiento del Purpurado acaecido ayer, 25 de diciembre. Rigali…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV sobre San Esteban: “La santidad de los mártires brilla como luz de esperanza y conversión”",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-martires-esperanza-conversion",
-   "d": "2026-12-26T12:30:50.000Z",
-   "img": "https://cdn.ewtn.com/v1/807db876-9856-44bd-998b-88d317ab9036?f=auto",
-   "r": "El Papa recuerda que la Iglesia está en la Octava de Navidad y que hoy se celebra la fiesta de San Esteban, el primer mártir, que murió apedreado en presencia…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -200,16 +240,6 @@
    "d": "2026-12-26T11:29:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/26/2026-12-26-angelus/1798283814448.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Este 26 de diciembre, después de rezar la oración mariana del ángelus en la fiesta de san Esteban, protomártir, el Papa León XIV dirigió sus saludos a los…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy celebramos a San Esteban Protomártir, el primero en dar la vida por Cristo",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-26-de-diciembre-se-celebra-a-san-esteban-protomartir-el-primero-que-dio-su-vida-por-cristo",
-   "d": "2026-12-26T11:24:35.000Z",
-   "img": "https://cdn.ewtn.com/v1/234cb3df-8273-462c-8c5f-09dd6b8686ac?f=auto",
-   "r": "Cada 26 de diciembre la Iglesia Católica celebra a su primer mártir, San Esteban. Precisamente por haber sido el primero en derramar su sangre por Cristo se…"
   },
   {
    "src": "vatican",
@@ -242,16 +272,6 @@
    "r": "En su mensaje a la ciudad y al mundo, en la solemnidad de la Natividad del Señor, el Papa exhortó a recuperar la humanidad, la plena dignidad y la…"
   },
   {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa en Navidad: El Niño es el rostro de una humanidad que no puede ser violentada",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-misa-de-navidad-basilica-vaticana.html",
-   "d": "2026-12-25T10:02:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/25/2026-12-25-natale-del-signore--santa-messa-del-giorno/1798190511987.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la Misa de Navidad, León XIV reiteró que, frente a las guerras e injusticias, ante el desconocimiento de la dignidad de la persona y la pretensión de…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -260,26 +280,6 @@
    "d": "2026-12-25T01:39:10.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/16_acolitos_IMG_2084-150x150.jpg",
    "r": "La celebración comenzó con la procesión de entrada, encabezada por niños y niñas con velas encendidas. Al llegar al pesebre, Mons. Ferrada se inclinó ante la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La Navidad del Papa León XIV y el mensaje de paz de Cristo",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/la-navidad-del-papa-leon-xiv-y-el-mensaje-de-paz-de-cristo.html",
-   "d": "2026-12-24T13:28:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/44-edizione-quotidiana-del-23-dicembre-2026-l-osservatore-r.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La Iglesia espera el nacimiento de Jesús; en el Vaticano, todo está listo para las celebraciones navideñas presididas por el Pontífice. Esta noche, 24 de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Navidad en Ucrania: en tiempos de guerra, la gente se acerca a los sacerdotes",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/navidad-en-ucrania-obispo-en-tiempos-de-guerra-jarkov.html",
-   "d": "2026-12-24T11:02:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la ciudad ucraniana, duramente castigada por los ataques rusos antes de la tregua navideña, la vida de las comunidades no se detiene. En Nochebuena, el…"
   },
   {
    "src": "diocesis",
