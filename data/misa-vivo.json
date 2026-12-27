@@ -1,16 +1,16 @@
 {
  "handle": "@magnificat.tv-fm",
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
- "via": "rss",
+ "via": "streams (rss 503)",
  "vistos": [
+  "⚡✝️ ESTRENO León XIV planta cara al cisma lefebvriano: ¿son ellos los únicos católicos verdaderos?",
+  "“Paga el precio de tener familia si no quieres perderla” | Homilía, Sagrada Familia | P. Santiago M",
   "Homilía│ La Natividad del Señor 25.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
   "“Perdonar nos hace Discípulos de Cristo” | Homilía, San Esteban, Protomártir | P. Santiago M",
   "Santa Misa de Hoy | San Esteban, Protomártir, Fiesta (26-12-2026) | Pbro. Santiago Martín, FM",
   "Agradecimiento, el mensaje del Papa León XIV sobre la Navidad | P. Santiago Martín FM | Act. Com",
   "“Jesús es tu Salvador, pero también es tu hijo” | Homilía, Natividad del Señor | P. Santiago M",
-  "La Santa Misa de Hoy | La Natividad del Señor (25-12-2026) | Pbro. Javier Martín, FM",
-  "Santa Misa de Hoy | Feria de Adviento (24-12-2026) | Pbro. Santiago Martín, FM",
-  "María es la Sombra para que Brille Jesús. Haz Tú lo mismo | Homilía, Feria de Adviento | P. Santiago"
+  "La Santa Misa de Hoy | La Natividad del Señor (25-12-2026) | Pbro. Javier Martín, FM"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
@@ -53,10 +53,6 @@
   "2026-12-17": {
    "id": "xSLcW-INPEg",
    "title": "La Santa Misa de Hoy | Jueves, III semana de Adviento (17-12-2026) | Pbro. Javier Martín, FM"
-  },
-  "2026-12-16": {
-   "id": "h5BRAzffNbs",
-   "title": "Santa Misa de Hoy | Miércoles III Semana de Adviento (16-12-2026) | Pbro. Santiago Martín, FM"
   }
  }
 }

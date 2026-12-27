@@ -1,19 +1,12 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-25": {
-   "titulo": "La Natividad del Señor (Misa de día)",
-   "cita": "Jn 1,1-18",
-   "frase": "Y la Palabra se hizo carne y habitó entre nosotros.",
-   "reflexion": "EGWEg7_Ppoo",
-   "video": "eAHYWGinJ9c"
-  },
   "2026-12-26": {
    "titulo": "San Esteban, promártir",
    "cita": "Mt 10,17-22",
    "frase": "No se preocupen de cómo van a hablar o qué van a decir: lo que deban decir se les dará en ese momento.",
-   "reflexion": "TZhQcveYGsw",
-   "video": "wWRNI6RqSAI"
+   "video": "wWRNI6RqSAI",
+   "reflexion": "TZhQcveYGsw"
   },
   "2026-12-27": {
    "titulo": "La Sagrada Familia de Jesús, María y José",
@@ -60,6 +53,11 @@
    "titulo": "Feria de tiempo de Navidad (4 ene.)",
    "cita": "Jn 1,35-42",
    "frase": "Tú eres Simón, el hijo de Juan: tú te llamarás Cefas."
+  },
+  "2027-01-05": {
+   "titulo": "Feria de tiempo de Navidad (5 ene.)",
+   "cita": "Jn 1,43-51",
+   "frase": "Hemos hallado a aquel de quien se habla en la Ley de Moisés y en los Profetas."
   }
  }
 }
