@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:59:22.488Z",
+ "actualizado": "2026-12-28T01:38:41.521Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,26 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El bautismo de Navidad que cambió el curso de la historia de Francia",
+   "u": "https://www.ewtnnews.com/es/mundo/bautismo-navidad-cambio-historia-francia",
+   "d": "2026-12-28T00:20:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/71a72bf8-9097-4f27-a5f5-ca1d96b3228c?f=auto",
+   "r": "El 25 de diciembre marcó el aniversario bautismal del primer rey de Francia, Clodoveo I, Rey de los Francos, quien se convirtió a la fe católica después de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Una familia que se ama y reza unida es una verdadera Iglesia doméstica, dice el obispo Silvio Báez",
+   "u": "https://www.ewtnnews.com/es/mundo/america/familia-reza-unida-iglesia-domestica",
+   "d": "2026-12-27T21:22:01.000Z",
+   "img": "https://cdn.ewtn.com/v1/3fc94b11-fb42-4b3f-a080-86a5979a7be5?f=auto",
+   "r": "“Hoy recordamos que Jesús creció en una familia que lo acogió con amor, lo educó con sabiduría y le transmitió la fe de su pueblo”, afirma el obispo en la…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -180,26 +200,6 @@
    "d": "2026-12-26T16:40:52.000Z",
    "img": "https://cdn.ewtn.com/v1/3f0570cb-6330-4e6e-a167-1d93b14ef291?f=auto",
    "r": "El color de la casulla de los sacerdotes indica qué está celebrando la Iglesia, como cuando en casa “la mamá pone el mantel bonito, todos saben que hay fiesta”."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La Navidad no termina la Nochebuena el 24 ni tampoco el 25 de diciembre, precisa arzobispo",
-   "u": "https://www.ewtnnews.com/es/mundo/america/navidad-no-termina-nochebuena-arzobispo",
-   "d": "2026-12-26T15:23:43.000Z",
-   "img": "https://cdn.ewtn.com/v1/b0971ec8-f743-43f0-b34c-28c1e33a84c1?f=auto",
-   "r": "El tiempo de Navidad concluye en la fiesta del Bautismo del Señor en enero, después de la Epifanía; mientras que la Octava de Navidad se celebra del 25 de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa lamenta la muerte del Cardenal Rigali, arzobispo que dedicó \"años de servicio\" a la Iglesia",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-lamenta-muerte-cardenal-rigali",
-   "d": "2026-12-26T14:26:12.000Z",
-   "img": "https://cdn.ewtn.com/v1/a550b104-1da6-48a5-80c7-a85defe7ce07?f=auto",
-   "r": "El purpurado de Filadelfia falleció el día de Navidad a los 91 años."
   },
   {
    "src": "vatican",
