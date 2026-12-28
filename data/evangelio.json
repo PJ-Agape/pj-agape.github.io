@@ -1,24 +1,18 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-26": {
-   "titulo": "San Esteban, promártir",
-   "cita": "Mt 10,17-22",
-   "frase": "No se preocupen de cómo van a hablar o qué van a decir: lo que deban decir se les dará en ese momento.",
-   "video": "wWRNI6RqSAI",
-   "reflexion": "TZhQcveYGsw"
-  },
   "2026-12-27": {
    "titulo": "La Sagrada Familia de Jesús, María y José",
    "cita": "Lc 2,22-40",
    "frase": "El niño iba creciendo y se fortalecía, lleno de sabiduría, y la gracia de Dios estaba con él.",
-   "video": "lHrKS-XnprA",
-   "reflexion": "g1XzGlk02js"
+   "reflexion": "g1XzGlk02js",
+   "video": "lHrKS-XnprA"
   },
   "2026-12-28": {
    "titulo": "Los Santos Inocentes",
    "cita": "Mt 2,13-18",
    "frase": "Levántate, toma al niño y a su madre, y huye a Egipto.",
+   "reflexion": "sZUMCco3uG8",
    "video": "tdxCHl3O2pw"
   },
   "2026-12-29": {
@@ -60,6 +54,11 @@
    "titulo": "Feria de tiempo de Navidad (5 ene.)",
    "cita": "Jn 1,43-51",
    "frase": "Hemos hallado a aquel de quien se habla en la Ley de Moisés y en los Profetas."
+  },
+  "2027-01-06": {
+   "titulo": "Epifanía del Señor",
+   "cita": "Mt 2,1-12",
+   "frase": "Porque vimos su estrella en Oriente y hemos venido a adorarlo."
   }
  }
 }
