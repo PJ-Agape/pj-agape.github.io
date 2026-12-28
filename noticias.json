@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T01:38:41.521Z",
+ "actualizado": "2026-12-28T12:21:50.978Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,36 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "LO ÚLTIMO: Estados Unidos lanza ataque a Cuba",
+   "u": "https://www.ewtnnews.com/es/mundo/america/estados-unidos-lanza-ataque-cuba",
+   "d": "2026-12-28T11:41:22.000Z",
+   "img": "https://cdn.ewtn.com/v1/9c1be0be-c48b-4170-9b53-9f118cb407dc?f=auto",
+   "r": "Estados Unidos bombardeó el puerto de La Habana este lunes 28 de diciembre. Sigue aquí las últimas noticias y las reacciones al ataque contra Cuba."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Trump anuncia un “bombardeo de precisión” de EE.UU. contra Cuba",
+   "u": "https://www.ewtnnews.com/es/mundo/america/bombardeo-ataque-eeuu-cuba",
+   "d": "2026-12-28T10:42:17.000Z",
+   "img": "https://cdn.ewtn.com/v1/31cad2d8-7d83-4b9b-83cb-f170b1aea965?f=auto",
+   "r": "Estados Unidos atacó el puerto de La Habana (Cuba) en la madrugada del 28 de diciembre de 2026 con un \"bombardeo de precisión\" para “eliminar su programa de…"
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Misa del gallo y carros bíblicos",
+   "u": "https://diocesisdechillan.cl/misa-del-gallo-y-carros-biblicos/",
+   "d": "2026-12-28T10:07:40.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-inmacula_misa-de-gallo-y-carros-b_02-300x169.jpg",
+   "r": "Con gran alegría la comunidad parroquial celebró la tradicional Misa de Noche Buena en que se celebra el nacimiento de Jesús el Mesías nuestro Salvador, con…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -182,26 +212,6 @@
    "r": "El 25 de diciembre se emitió en Canale 5 de Italia —y que reproducimos en nuestro portal— la 34.ª edición de este evento, en el que celebridades italianas e…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispos de Venezuela llaman a la esperanza, la reconstrucción y la paz en sus mensajes de Navidad",
-   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-venezuela-esperanza-paz-navidad",
-   "d": "2026-12-26T18:15:49.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/presidente-cev-entrevista-1778268220?f=auto",
-   "r": "El presidente del episcopado remarcó que la esperanza cristiana sostiene al país en las dificultades y reiteró el compromiso de los obispos de “seguir…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "“Los colores también predican”: Sacerdote explica por qué hoy se viste de rojo en Misa",
-   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-explica-rojo-misa",
-   "d": "2026-12-26T16:40:52.000Z",
-   "img": "https://cdn.ewtn.com/v1/3f0570cb-6330-4e6e-a167-1d93b14ef291?f=auto",
-   "r": "El color de la casulla de los sacerdotes indica qué está celebrando la Iglesia, como cuando en casa “la mamá pone el mantel bonito, todos saben que hay fiesta”."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -350,16 +360,6 @@
    "d": "2026-12-16T13:17:46.000Z",
    "img": "",
    "r": "Los cursos se realizarán del 12 al 14 de enero de 2027 en el Colegio San Vicente de Chillán. Las inscripciones se realizan en línea y el valor es de $5.000.…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Vicaría Educación Chillán da a conocer a los ganadores del concurso artístico «Cuidado de la Casa Común»",
-   "u": "https://diocesisdechillan.cl/vicaria-educacion-chillan-da-a-conocer-a-los-ganadores-del-concurso-artistico-cuidado-de-la-casa-comun/",
-   "d": "2026-12-15T14:42:44.000Z",
-   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/vicaria-para-la-ed_vicaria-educacion-chilla_02-300x220.jpg",
-   "r": "Estudiantes de tres establecimientos educacionales católicos de Ñuble fueron reconocidos por sus propuestas artísticas, elaboradas con materiales reciclados e…"
   }
  ]
 }
