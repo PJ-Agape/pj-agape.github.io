@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T07:38:01.287Z",
+ "actualizado": "2026-12-29T17:30:17.885Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,176 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispos argentinos se unen a la oración de Cuba y claman por el bienestar de su pueblo",
+   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-argentinos-oracion-cuba-bienestar",
+   "d": "2026-12-29T17:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cuba-shutterstock-290126-1783000426?f=auto",
+   "r": "En comunión con los obispos cubanos, la Iglesia argentina pidió priorizar la dignidad y el bienestar del pueblo de Cuba y evitar nuevas confrontaciones."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hakuna construye una maternidad en Burundi, el país más pobre del mundo",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/hakuna-construye-maternidad-burundi",
+   "d": "2026-12-29T16:36:15.000Z",
+   "img": "https://cdn.ewtn.com/v1/361b227a-9469-467c-a5e8-69a171740b6d?f=auto",
+   "r": "El movimiento Hakuna, fundado por el sacerdote José Pedro Manglano, se ha propuesto construir una maternidad en Burundi, el país más pobre del mundo, donde…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "EE. UU.-Cuba, Guterres: Abstenerse de cualquier nueva acción militar",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/eeuu-onu-cuba-guterres-abstenerse-otras-accciones-militares.html",
+   "d": "2026-12-29T16:31:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2024/10/21/05/1729482198447.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La Habana ha roto relaciones diplomáticas con Washington. Trump: «Queremos una Cuba libre y la tendremos». Mientras tanto, en Estados Unidos crece la polémica…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cuba y Estados Unidos: El compromiso de la Santa Sede con el diálogo",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/cuba-y-estados-unidos-el-compromiso-de-la-santa-sede-con-el-dia.html",
+   "d": "2026-12-29T15:08:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2022/12/04/02833_CUBA1998.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Poco más de diez años después de los hechos que definieron aquel proceso, las renovadas tensiones entre Cuba y Estados Unidos generan preocupación por el…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La “JMJ” de Chad. Bani: Los jóvenes, un recurso para construir la paz y la justicia",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/chad-foro-nacional-jovenes-obispos.html",
+   "d": "2026-12-29T14:49:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/whatsapp-image-2026-12-28-at-16-55-13-5-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Casi 2 mil jóvenes se han reunido en Doba, en el sur del país, en el 5.º Foro Nacional. Entre cantos, oraciones y diálogos con nueve prelados de la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Lesoto, sor Julia y las abejas que siembran esperanza",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/sisters-project-lesoto-sor-julia-abejas-iglesia-esperanza.html",
+   "d": "2026-12-29T14:42:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/21/ps212-foto-copertina.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "A través de la empresa JMM Beekeeping, sor Julia ‘Masina Mafike, de la Congregación de las Siervas de Cristo Sacerdote, ofrece oportunidades de trabajo a…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Mozambique, el arzobispo Saúre: la persecución contra los cristianos va en aumento",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/mozambique-arzobispo-persecucion-cristianos-aumento-entrevista.html",
+   "d": "2026-12-29T14:15:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2024/02/28/08/1709104663917.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En el norte del país, la violencia yihadista se está extendiendo, lo que sigue provocando el desplazamiento de la población y debilitando a las comunidades…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El secreto de un sacerdote para atender 63 parroquias: “Hago mucha pastoral de bar”",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/sacerdote-63-parroquias-pastoral-bar",
+   "d": "2026-12-29T13:15:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/bd94911c-eef7-48fe-be55-b26ab7700a2b?f=auto",
+   "r": "German Martínez, sacerdote de la Archidiócesis de Pamplona, tiene 63 parroquias a su cargo. Es posiblemente el que más en España. Cuenta con otros presbíteros…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Arquidiócesis de México: Fortalecer a las familias debe ser prioridad en las políticas públicas",
+   "u": "https://www.ewtnnews.com/es/vida-y-familia/mexico-fortalecer-familias-prioridad-politicas-publicas",
+   "d": "2026-12-29T12:37:02.000Z",
+   "img": "https://cdn.ewtn.com/v1/810a2b87-8cb4-4662-a130-08f342e18983?f=auto",
+   "r": "La Arquidiócesis Primada de México pidió que toda decisión en materia de educación, vivienda, empleo, salud o seguridad tenga en cuenta cómo afecta a las…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Fallece el Cardenal español Julián Herranz, el canonista de dos Papas",
+   "u": "https://www.ewtnnews.com/es/vaticano/fallece-cardenal-julian-herranz-canonista",
+   "d": "2026-12-29T12:23:42.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/ppherranz240510?f=auto",
+   "r": "El purpurado español, miembro del Opus Dei y estrecho colaborador de San Josemaría Escrivá, ha fallecido en Roma a los 96 años."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Niño. Al menos 200 muertos en Latinoamérica",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/el-nino-damnificados-latinoamerica-iglesia-solidaridad.html",
+   "d": "2026-12-29T12:17:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/27/20/1798401421114.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Paraguay, Ecuador y Bolivia registran las emergencias más graves. Ante los efectos del fenómeno en diferentes países del continente, la Iglesia se ha…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Condolencias del Papa: el cardenal Herranz, testigo de amor a la Iglesia",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/condolencias-del-papa-el-cardenal-herranz-testigo-de-la-iglesia.html",
+   "d": "2026-12-29T12:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/10/26/00045_21032004.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa León XIV envía condolencias a los familiares del cardenal Julián Herranz Casado, fallecido este 29 de diciembre: “uniéndome a todos para encomendar a…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a Santo Tomás Becket, el político inglés que se convirtió en arzobispo",
+   "u": "https://www.ewtnnews.com/es/mundo/cada-29-de-diciembre-se-celebra-a-santo-tomas-becket-el-politico-ingles-que-fue-arzobispo",
+   "d": "2026-12-29T11:15:22.000Z",
+   "img": "https://cdn.ewtn.com/v1/d6990c49-fac9-44f3-a7b8-2fa0daa4a6de?f=auto",
+   "r": "Cada 29 de diciembre la Iglesia recuerda a Santo Tomás Becket, político y religioso inglés; Canciller del Reino de Inglaterra (1155-1162) y Arzobispo de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "«2026» del Papa León XIV: misionero entre la fragilidad y belleza del mundo",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/2026-del-papa-leon-xiv-misionero-fragilidad-y-belleza.html",
+   "d": "2026-12-29T11:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/06/10/2026-06-10-viaggio-apostolico-in-spagna---visita-al-centro-penit/1781083570203.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Desde el cierre de la Puerta Santa del Jubileo hasta la bendición «Urbi et Orbi» de Navidad: doce meses repletos de compromisos y viajes, en los que León XIV…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Estas son las primeras fotos de Max, el perro que llegó al Vaticano como regalo al Papa León XIV",
+   "u": "https://www.ewtnnews.com/es/vaticano/vaticano-publica-fotos-max-cachorro",
+   "d": "2026-12-29T10:30:06.000Z",
+   "img": "https://cdn.ewtn.com/v1/36f12032-6058-4d97-8cc0-fec3e9a374bf?f=auto",
+   "r": "El pequeño chow chow llegó como un regalo anónimo destinado al Papa León XIV, quien ha permitido que los miembros de la Casa Pontificia lo acojan y compartan…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cuba, la noche de las explosiones en La Habana y el temor a una escalada",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/cuba-noche-explosiones-la-habana-temor-escalada.html",
+   "d": "2026-12-29T10:08:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/28/12/1798458111123.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El testimonio desde la capital cubana de Paola Larghi, representante del Comité Internacional para el Desarrollo de los Pueblos (CISP). En un país que ya se…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Max, un cachorro acogido en la familia pontificia",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/max-un-cachorro-acogido-en-la-familia-pontificia.html",
+   "d": "2026-12-29T09:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/asset-jpgil-cucciolo-di-chow-chow-di-sei-mesi-affidato-alle-cure-della-famiglia-pontificia.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Como regalo anónimo destinado al Papa León XIV, un chow chow de seis meses llamado Max ha sido confiado al cuidado de toda la familia papal. Vatican News…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -72,36 +242,6 @@
    "r": "Ante la escalada de tensiones entre Estados Unidos y Cuba, la Iglesia Católica en México pidió privilegiar el diálogo para alcanzar la paz, dignidad y libertad."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Más del 70% de los uruguayos siguió la visita del Papa León XIV y la valoran positivamente",
-   "u": "https://www.ewtnnews.com/es/mundo/america/uruguayos-visita-papa-leon-xiv",
-   "d": "2026-12-28T21:02:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/261106_URU05_CELEBRATION_OF_VESPERS_WITH_BISHOPS_PRIESTS_DEACONS_CONSECRATED_MEN_AND_WOMEN_AND_SEMINARIANS_AT_THE_METROPOLITAN_CATHEDRAL_OF_THE_IMMACULATE_CONCEPTION_AND_SAINTS_PHILIP_AND_JAMES_Daniel_Iba%CC%81n%CC%83ez_15_tqow9a?f=auto",
-   "r": "Un estudio realizado en Uruguay reveló los efectos de la visita apostólica del Papa León XIV al país, qué valoración tuvo la población y qué sensaciones…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El fin de la tiranía de Cuba acercaría a Nicaragua a la libertad, afirman líderes nicaragüenses",
-   "u": "https://www.ewtnnews.com/es/mundo/america/fin-tirania-cuba-libertad-nicaragua",
-   "d": "2026-12-28T18:05:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/4fdcbd85-6b93-4552-8c4d-f695ddbfbb62?f=auto",
-   "r": "“Las campanas de la libertad están sonando en América Latina” y hoy fue el turno de Cuba, un año después de Venezuela, afirma uno de ellos."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispos de Cuba y EE.UU. piden priorizar el bienestar del pueblo cubano tras ataque a La Habana",
-   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-cuba-bienestar-pueblo-cubano",
-   "d": "2026-12-28T17:40:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/748e3b81-1736-46de-9dbf-1c86cc0c18ed?f=auto",
-   "r": "Los episcopados de Cuba y Estados Unidos llamaron a rezar por la paz y expresaron su preocupación por la situación de los más vulnerables tras el ataque a La…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -110,16 +250,6 @@
    "d": "2026-12-28T17:17:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/25/13/1798201612902.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Más de 7.000 personas han fallecido desde el inicio de la epidemia, la segunda más mortífera registrada hasta la fecha. En el este del país, los…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Dar a conocer a Jesucristo: la invitación del Papa a jóvenes europeos",
-   "u": "https://www.ewtnnews.com/es/vaticano/jesucristo-invitacion-papa-jovenes-europeos",
-   "d": "2026-12-28T17:15:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/261112_PRAYER_VIGIL_WITH_YOUNG_PEOPLE_AND_COLLEGE_STUDENTS_Daniel_Iba%CC%81n%CC%83ez_28_bzvwtb?f=auto",
-   "r": "El Papa León XIV envió un mensaje, firmado por el Cardenal Pietro Parolin, a los jóvenes europeos reunidos en el Encuentro Europeo de la comunidad Taizé en…"
   },
   {
    "src": "vatican",
@@ -132,26 +262,6 @@
    "r": "El cardenal arzobispo emérito de Cracovia presidió la misa el 27 de diciembre en la ciudad natal de Karol Wojtyla: la familia sufre hoy heridas y divisiones,…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Mozambique: hallan decapitados a 34 cristianos secuestrados durante ataque contra una iglesia",
-   "u": "https://www.ewtnnews.com/es/mundo/mozambique-34-cristianos-secuestrados-decapitados",
-   "d": "2026-12-28T16:45:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/201555d1-3fc5-49fe-b6ff-2a165b947ccd?f=auto",
-   "r": "Al menos 34 cristianos fueron hallados decapitados en el norte de Mozambique tras un ataque yihadista. El obispo de Lichinga condenó los asesinatos y pidió…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Obispos de Cuba: prioricen el bienestar del pueblo por encima de todo",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/obispos-de-cuba-prioricen-el-bienestar-del-pueblo-estados-unidos.html",
-   "d": "2026-12-28T16:30:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/17/1798473716642.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El episcopado cubano expresa a través de una Nota su preocupación por la situación en la isla, y pide a los gobernantes de Cuba y de EE. UU. que \"coloquen el…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -162,86 +272,6 @@
    "r": "Pedir posada; es también abrir el corazón para hacer espacio a Jesús que llega... The post Primera Posada Navideña reúne a la comunidad en torno al encuentro…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Mons. Claudio Castricone es el nuevo Obispo de Orán en Argentina",
-   "u": "https://www.ewtnnews.com/es/mundo/america/claudio-castricone-obispo-oran-argentina",
-   "d": "2026-12-28T16:10:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/claudio-castricone-10042026-1775833876?f=auto",
-   "r": "El Papa León XIV aceptó la renuncia por edad de Mons. Luis Antonio Scozzina al gobierno pastoral de la Diócesis de Orán, en Argentina, y lo sucederá Mons.…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Movimiento Cristiano Liberación acusa a la dictadura cubana de usar al pueblo “como escudo”",
-   "u": "https://www.ewtnnews.com/es/mundo/america/liberacion-dictadura-cubana-pueblo-escudo",
-   "d": "2026-12-28T15:46:40.000Z",
-   "img": "https://cdn.ewtn.com/v1/362a878b-9385-4bcc-8c3b-e024c6854318?f=auto",
-   "r": "La organización cofundada por el disidente católico Oswaldo Payá pidió a los gobiernos democráticos retirar sus misiones diplomáticas de La Habana y exigir la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Mozambique: Mas de 30 muertos en ataque a una comunidad cristiana en Manlia",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/mozambique-30-muertosataque-a-una-comunidad-cristiana-en-manlia.html",
-   "d": "2026-12-28T14:53:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/22/23/1797977563365.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "«Encontramos a 34 hombres decapitados, pero desconocemos el paradero de los demás. Esto es lo que está ocurriendo. Llevamos nueve años viviendo en esta…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La Fundación Juan Pablo II premia al hospicio de Vilna",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/fundacion-juan-pablo-premia-al-hospicio-de-vilna.html",
-   "d": "2026-12-28T14:04:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/jira-10.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La Fundación Vaticana anuncia que el Premio San Juan Pablo II 2026 ha sido otorgado al Hospicio del Beato Padre Michał Sopoćko en Vilna. Fundado y dirigido…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Sudán: reunión del Consejo de Seguridad de la ONU por las tensiones con Etiopía",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/sudan-reunion-consejo-seguridad-onu-tensiones-etiopia.html",
-   "d": "2026-12-28T14:02:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/08/1798444311365.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Jartum acusa a Adís Abeba de apoyar a los paramilitares de las Fuerzas de Apoyo Rápido y retira a su embajador. Más de 6.000 desplazados en las últimas…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Inicia en Łódź el encuentro de Taizé con 9 mil jóvenes de toda Europa",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/lodz-encuentro-taize-9-mil-jovenes-europa.html",
-   "d": "2026-12-28T13:10:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/jira-08.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Ha comenzado en Polonia la 49ª edición del encuentro de oración y comunión. Participan 58 parroquias y están presentes 500 voluntarios que han rezado juntos y…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Ataque de EE. UU. a Cuba: Incursión contra una instalación militar",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/ataque-de-eeuu-a-cuba-incursion-contra-instalacion-militar.html",
-   "d": "2026-12-28T13:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/13/1798462615218.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La operación, llevada a cabo durante la noche, tuvo como objetivo el puerto de La Habana y dejó una persona herida. Trump: «Éxito total». Díaz-Canel: ataque…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La sencillez, signo de Dios",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/la-sencillez-signo-de-dios.html",
-   "d": "2026-12-28T12:24:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/stampe-iv-175-fa-0001r-2.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En colaboración con la Biblioteca Apostólica Vaticana, para vivir el tiempo de Navidad, Vatican News propone durante las fiestas una obra maestra de las…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -250,36 +280,6 @@
    "d": "2026-12-28T10:07:40.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-inmacula_misa-de-gallo-y-carros-b_02-300x169.jpg",
    "r": "Con gran alegría la comunidad parroquial celebró la tradicional Misa de Noche Buena en que se celebra el nacimiento de Jesús el Mesías nuestro Salvador, con…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Ucrania, más víctimas. Putin dispuesto a una apertura diplomática",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/ucrania-mas-victimas-putin-dispuesto-a-una-apertura-diplomatica.html",
-   "d": "2026-12-27T14:25:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/27/09/1798361843455.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "«Espero que la paz llegue a Ucrania, y cuanto antes mejor», declaró el líder del Kremlin, quien afirmó estar abierto a restablecer las relaciones con Europa.…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "México: Navidad de los migrante a las puertas de Estados Unidos",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/mexico-navidad-de-los-migrante-a-las-puertas-de-estados-unidos.html",
-   "d": "2026-12-27T13:54:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/05/img-7753.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Marijose dejó a sus cuatro hijos en Guatemala, mientras que Raimelys cruzó la selva con sus tres hijos. Compartían el sueño de llegar a Estados Unidos, un…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV a los jóvenes de Taizé: Que el Encuentro en Łódź traiga paz y fraternidad",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-jovenes-de-taize-encuentro-europeo-polonia-paz-fraternidad.html",
-   "d": "2026-12-27T12:04:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/settembre/10/taize-lodz-2026-z-logo-lodz-pd.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Entre los saludos a los peregrinos congregados en la Plaza de San Pedro procedentes de todo el mundo, el Papa dirigió un saludo especial a quienes, a partir…"
   },
   {
    "src": "diocesis",
