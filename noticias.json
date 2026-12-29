@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T22:56:29.148Z",
+ "actualizado": "2026-12-29T07:38:01.287Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Vietnam invita al Papa León mientras somete el culto en línea al control estatal",
+   "u": "https://www.ewtnnews.com/es/mundo/vietnam-papa-leon-control-estatal",
+   "d": "2026-12-29T02:40:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/1eee2802-cbd6-445d-8c13-12b4ab016887?f=auto",
+   "r": "A partir del 1 de enero, las iglesias deben notificar u obtener aprobación estatal para servicios en línea y dar cinco días hábiles de aviso para trasladar el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La religiosa que fundó el primer hospicio de Lituania recibirá el Premio Vaticano San Juan Pablo II",
+   "u": "https://www.ewtnnews.com/es/mundo/religiosa-hospicio-lituania-premio-vaticano",
+   "d": "2026-12-29T01:06:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/f5bf38b7-3123-4e3a-a7f3-e13e8d2a4140?f=auto",
+   "r": "La religiosa recibirá personalmente del Papa León XIV el galardón por su servicio a los enfermos terminales y sus familias en Lituania."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "7 claves para entender la crisis entre Estados Unidos y Cuba",
+   "u": "https://www.ewtnnews.com/es/mundo/america/claves-crisis-estados-unidos-cuba",
+   "d": "2026-12-28T23:40:33.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/la-habana-jonny-wardle-unsplash-310326-1779828246?f=auto",
+   "r": "Estados Unidos atacó La Habana en la madrugada de este lunes y aquí te ofrecemos siete claves para entender mejor lo que está sucediendo."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV nombra al primer obispo de origen africano en Canadá",
+   "u": "https://www.ewtnnews.com/es/mundo/america/leon-xiv-obispo-africano-canada",
+   "d": "2026-12-28T23:04:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/3e5ae780-bba0-4c42-9e40-c510c80c4299?f=auto",
+   "r": "El nombramiento del sacerdote de origen africano como nuevo Obispo Auxiliar de la Arquidiócesis de Quebec se dio a conocer este 28 de diciembre."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -152,16 +192,6 @@
    "r": "«Encontramos a 34 hombres decapitados, pero desconocemos el paradero de los demás. Esto es lo que está ocurriendo. Llevamos nueve años viviendo en esta…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Vaticano: El Papa León XIV “sigue con atención” la situación en Cuba",
-   "u": "https://www.ewtnnews.com/es/vaticano/vaticano-papa-leon-xiv-cuba",
-   "d": "2026-12-28T14:42:11.000Z",
-   "img": "https://cdn.ewtn.com/v1/10d05d30-be32-4026-adb9-a962a113ef32?f=auto",
-   "r": "La Santa Sede informó que León XIV sigue de cerca la situación en Cuba tras el ataque aéreo anunciado por Donald Trump, mientras el Gobierno cubano advirtió…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -182,16 +212,6 @@
    "r": "Jartum acusa a Adís Abeba de apoyar a los paramilitares de las Fuerzas de Apoyo Rápido y retira a su embajador. Más de 6.000 desplazados en las últimas…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Sacerdote en Cuba tras ataque de Estados Unidos: “La primera bomba parecía un trueno”",
-   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-cuba-ataque-estados-unidos",
-   "d": "2026-12-28T13:39:59.000Z",
-   "img": "https://cdn.ewtn.com/v1/3357ef38-c217-4e64-8703-df610d19d21a?f=auto",
-   "r": "El P. Yosvany Carvajal describió desde La Habana a la Cadena COPE cómo vivió el ataque realizado por los EE.UU. en la madrugada del 28 de diciembre de 2026:…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -202,16 +222,6 @@
    "r": "Ha comenzado en Polonia la 49ª edición del encuentro de oración y comunión. Participan 58 parroquias y están presentes 500 voluntarios que han rezado juntos y…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Marcos Pereda, experto en Tierra Santa: Sin los cristianos, los Santos Lugares serán museos",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/cristianos-santos-lugares-seran-museos",
-   "d": "2026-12-28T13:01:40.000Z",
-   "img": "https://cdn.ewtn.com/v1/b2355af3-8372-49f2-a5d7-b90dd011b839?f=auto",
-   "r": "Marcos Pereda alerta con su novela Huellas perdidas que, sin la presencia de cristianos, los Santos Lugares se convertirán en museos “en el mejor de los casos”."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -220,16 +230,6 @@
    "d": "2026-12-28T13:00:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/13/1798462615218.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La operación, llevada a cabo durante la noche, tuvo como objetivo el puerto de La Habana y dejó una persona herida. Trump: «Éxito total». Díaz-Canel: ataque…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy celebramos a los Santos Inocentes, los niños asesinados a causa de Cristo, el Mesías",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-28-de-diciembre-se-celebra-a-los-santos-inocentes-los-ninos-sacrificados-por-cristo",
-   "d": "2026-12-28T12:38:39.000Z",
-   "img": "https://cdn.ewtn.com/v1/2ea6087c-e17d-4f35-8b02-384bf9322b8d?f=auto",
-   "r": "Cada 28 de diciembre la Iglesia Católica celebra la fiesta de los Santos Inocentes, aquellos niños que murieron asesinados por órdenes del rey Herodes."
   },
   {
    "src": "vatican",
