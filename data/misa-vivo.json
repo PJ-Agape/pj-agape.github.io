@@ -1,19 +1,23 @@
 {
  "handle": "@magnificat.tv-fm",
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
- "via": "streams (rss 503)",
+ "via": "rss",
  "vistos": [
-  "⚡✝️ ESTRENO León XIV planta cara al cisma lefebvriano: ¿son ellos los únicos católicos verdaderos?",
+  "La Santa Misa de Hoy | V día dentro de la octava de Navidad (29-12-2026) | P. Alberto Hernandez, FM",
+  "“No le Hagas Sufrir a la Virgen” | Homilía, Octava de Navidad (29-12-2026) | P. Santiago Martín, FM",
   "Homilía│ Sagrada Familia: Jesús, María y José 27.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
   "La Santa Misa de Hoy | Fiesta de los Santos Inocentes, mártires (28-12-2026) | P. Javier Martín, FM",
   "El aborto Demuestra la maldad de la Sociedad que lo Admite | Homilía, Santos Inocentes | P. Santiago",
   "La Santa Misa de Hoy | Sagrada Familia: Jesús, María y José (27-12-2026) | Pbro. Javier Martín, FM",
   "“Paga el precio de tener familia si no quieres perderla” | Homilía, Sagrada Familia | P. Santiago M",
-  "Homilía│ La Natividad del Señor 25.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
-  "“Perdonar nos hace Discípulos de Cristo” | Homilía, San Esteban, Protomártir | P. Santiago M"
+  "Homilía│ La Natividad del Señor 25.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
+  "2026-12-29": {
+   "id": "0bqnKM9lBcI",
+   "title": "La Santa Misa de Hoy | V día dentro de la octava de Navidad (29-12-2026) | P. Alberto Hernandez, FM"
+  },
   "2026-12-28": {
    "id": "ueJEurOQHEw",
    "title": "La Santa Misa de Hoy | Fiesta de los Santos Inocentes, mártires (28-12-2026) | P. Javier Martín, FM"
