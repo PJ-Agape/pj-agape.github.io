@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:30:17.885Z",
+ "actualizado": "2026-12-29T23:54:27.866Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,96 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Fallece el cardenal mexicano Felipe Arizmendi Esquivel, defensor de los indígenas",
+   "u": "https://www.ewtnnews.com/es/mundo/america/fallece-cardenal-felipe-arizmendi-esquivel",
+   "d": "2026-12-29T23:29:15.000Z",
+   "img": "https://cdn.ewtn.com/v1/6ac9d221-0b32-4fc9-be40-e2365dc8668c?f=auto",
+   "r": "El Cardenal Felipe Arizmendi, Obispo Emérito de San Cristóbal de las Casas y defensor de los pueblos indígenas, falleció a los 86 años tras varias semanas…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Arzobispo de Miami por la crisis en Cuba: \"¡No más sangre! ¡No más luto!\"",
+   "u": "https://www.ewtnnews.com/es/mundo/america/arzobispo-miami-crisis-cuba-sangre",
+   "d": "2026-12-29T22:52:31.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/en/WenskiMiamiFundCuts041726_xciudb?f=auto",
+   "r": "Mons. Thomas Wenski encomendó a Cuba a la Virgen de la Caridad del Cobre y pidió a los gobernantes abrir caminos de diálogo y reconciliación."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Al menos 118 iglesias católicas desacralizadas en Alemania en 2 años",
+   "u": "https://www.ewtnnews.com/es/mundo/118-iglesias-catolicas-desacralizadas-alemania",
+   "d": "2026-12-29T21:57:32.000Z",
+   "img": "https://cdn.ewtn.com/v1/a018aba4-2cb3-4efa-b203-587589a1ce12?f=auto",
+   "r": "Desde el inicio del siglo XX, el culto ha cesado en 674 iglesias católicas en Alemania. Los obispos señalan que no todas las desacralizaciones se anuncian en…"
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Cien años de historia y fe.",
+   "u": "https://diocesisdechillan.cl/cien-anos-de-historia-y-fe/",
+   "d": "2026-12-29T20:42:53.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-nuestra_cien-anos-de-historia-y_02.jpg",
+   "r": "NUESTRA COMUNIDAD MERCEDARIA CELEBRÓ SU CENTENARIO. The post Cien años de historia y fe. appeared first on Diócesis San Bartolomé de Chillán ."
+  },
+  {
+   "src": "diocesis",
+   "fuente": "Diócesis de Chillán",
+   "sec": "diocesis",
+   "t": "Primera Comunión en Cristo Rey: Niños y niñas de la comunidad recibieron por primera vez a Jesús Eucaristía en la fiesta de la Sagrada…",
+   "u": "https://diocesisdechillan.cl/primera-comunion-en-cristo-rey-ninos-y-ninas-de-la-comunidad-recibieron-por-primera-vez-a-jesus-eucaristia-en-la-fiesta-de-la-sagrada-familia/",
+   "d": "2026-12-29T20:34:23.000Z",
+   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-cristo-r_primera-comunion-en-cris_02-225x300.jpg",
+   "r": "En el marco del domingo en que la Iglesia celebra la fiesta de la Sagrada Familia, en el tiempo de Navidad, veinticinco niños y niñas de la comunidad de la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Salta tiene un nuevo santuario arquidiocesano",
+   "u": "https://www.ewtnnews.com/es/mundo/america/salta-nuevo-santuario-arquidiocesano",
+   "d": "2026-12-29T20:29:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/cbe49389-41b0-449c-91f3-7b857e6addad?f=auto",
+   "r": "Al cumplirse 300 años de la canonización de San Francisco Solano, la parroquia dedicada a él en la localidad de El Galpón, de la Arquidiócesis de Salta, fue…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "En estas diócesis de California hay dispensa de la obligación de asistir a Misa el 1 de enero",
+   "u": "https://www.ewtnnews.com/es/mundo/america/diocesis-california-dispensa-misa-enero",
+   "d": "2026-12-29T19:15:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cathedral-of-our-lady-of-the-angels-seat-of-the-roman-catholic-archdiocese-of-los-angeles-credit-david-castor-public-domain-cna-1745456838?f=auto",
+   "r": "Varios obispos de California han dispensado a sus fieles de la obligación de asistir a Misa el 1 de enero de 2027, Solemnidad de Santa María, Madre de Dios."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El pueblo de Cuba no quiere guerra pero el ataque de EE.UU. le dio esperanza, dice sacerdote cubano",
+   "u": "https://www.ewtnnews.com/es/mundo/america/testimonio-sacerdote-cuba-ataque-eeuu",
+   "d": "2026-12-29T18:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/5f4f533c-4840-45c9-9a18-c4425890b779?f=auto",
+   "r": "Desde Camagüey, el P. Alberto Reyes, precisa que el ataque ha demostrado que hay una “voluntad real” de ayudar para abrir un camino de libertad y democracia…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Haití: La ONU destina 7,5 millones de dólares mientras continúa la emergencia",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/haiti-la-onu-destina-7-5-millones-de-dolares.html",
+   "d": "2026-12-29T17:23:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/25/03/1798164734033.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Las Naciones Unidas siguen haciendo un llamamiento a la comunidad internacional para que aporte más recursos y establezca corredores humanitarios seguros, de…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -162,16 +252,6 @@
    "r": "Desde el cierre de la Puerta Santa del Jubileo hasta la bendición «Urbi et Orbi» de Navidad: doce meses repletos de compromisos y viajes, en los que León XIV…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Estas son las primeras fotos de Max, el perro que llegó al Vaticano como regalo al Papa León XIV",
-   "u": "https://www.ewtnnews.com/es/vaticano/vaticano-publica-fotos-max-cachorro",
-   "d": "2026-12-29T10:30:06.000Z",
-   "img": "https://cdn.ewtn.com/v1/36f12032-6058-4d97-8cc0-fec3e9a374bf?f=auto",
-   "r": "El pequeño chow chow llegó como un regalo anónimo destinado al Papa León XIV, quien ha permitido que los miembros de la Casa Pontificia lo acojan y compartan…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -192,56 +272,6 @@
    "r": "Como regalo anónimo destinado al Papa León XIV, un chow chow de seis meses llamado Max ha sido confiado al cuidado de toda la familia papal. Vatican News…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Vietnam invita al Papa León mientras somete el culto en línea al control estatal",
-   "u": "https://www.ewtnnews.com/es/mundo/vietnam-papa-leon-control-estatal",
-   "d": "2026-12-29T02:40:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/1eee2802-cbd6-445d-8c13-12b4ab016887?f=auto",
-   "r": "A partir del 1 de enero, las iglesias deben notificar u obtener aprobación estatal para servicios en línea y dar cinco días hábiles de aviso para trasladar el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La religiosa que fundó el primer hospicio de Lituania recibirá el Premio Vaticano San Juan Pablo II",
-   "u": "https://www.ewtnnews.com/es/mundo/religiosa-hospicio-lituania-premio-vaticano",
-   "d": "2026-12-29T01:06:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/f5bf38b7-3123-4e3a-a7f3-e13e8d2a4140?f=auto",
-   "r": "La religiosa recibirá personalmente del Papa León XIV el galardón por su servicio a los enfermos terminales y sus familias en Lituania."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "7 claves para entender la crisis entre Estados Unidos y Cuba",
-   "u": "https://www.ewtnnews.com/es/mundo/america/claves-crisis-estados-unidos-cuba",
-   "d": "2026-12-28T23:40:33.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/la-habana-jonny-wardle-unsplash-310326-1779828246?f=auto",
-   "r": "Estados Unidos atacó La Habana en la madrugada de este lunes y aquí te ofrecemos siete claves para entender mejor lo que está sucediendo."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV nombra al primer obispo de origen africano en Canadá",
-   "u": "https://www.ewtnnews.com/es/mundo/america/leon-xiv-obispo-africano-canada",
-   "d": "2026-12-28T23:04:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/3e5ae780-bba0-4c42-9e40-c510c80c4299?f=auto",
-   "r": "El nombramiento del sacerdote de origen africano como nuevo Obispo Auxiliar de la Arquidiócesis de Quebec se dio a conocer este 28 de diciembre."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Paz, dignidad y plena libertad: los deseos para Cuba de la Iglesia Católica en México",
-   "u": "https://www.ewtnnews.com/es/mundo/america/paz-dignidad-libertad-cuba-mexico",
-   "d": "2026-12-28T22:27:02.000Z",
-   "img": "https://cdn.ewtn.com/v1/98daa58e-c215-4366-9f4c-18f2a233126f?f=auto",
-   "r": "Ante la escalada de tensiones entre Estados Unidos y Cuba, la Iglesia Católica en México pidió privilegiar el diálogo para alcanzar la paz, dignidad y libertad."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -250,16 +280,6 @@
    "d": "2026-12-28T17:17:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/25/13/1798201612902.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Más de 7.000 personas han fallecido desde el inicio de la epidemia, la segunda más mortífera registrada hasta la fecha. En el este del país, los…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Dziwisz: Juan Pablo II merece el título de \"Papa de las Familias\"",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/dziwisz-juan-pablo-ii-merece-el-titulo-de-papa-de-las-familias.html",
-   "d": "2026-12-28T16:51:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/jira-26.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El cardenal arzobispo emérito de Cracovia presidió la misa el 27 de diciembre en la ciudad natal de Karol Wojtyla: la familia sufre hoy heridas y divisiones,…"
   },
   {
    "src": "diocesis",
@@ -340,26 +360,6 @@
    "d": "2026-12-19T22:33:04.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/DJI_20261219120442_0325_D-150x150.jpg",
    "r": "Fieles de distintas comunidades de la Diócesis de Chillán participaron este sábado 19 de diciembre en la celebración que cerró el Año Jubilar por los cien…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "«No teman, Dios está con nosotros»: El mensaje de Navidad de la Conferencia Episcopal de Chile",
-   "u": "https://diocesisdechillan.cl/no-teman-dios-esta-con-nosotros-el-mensaje-de-navidad-de-la-conferencia-episcopal-de-chile/",
-   "d": "2026-12-19T09:46:57.000Z",
-   "img": "",
-   "r": "El texto inicia citando el pasaje del Evangelio de San Mateo, contemplando así al hombre justo que, ante lo desconcertante, escuchó la voz de Dios: “José,…"
-  },
-  {
-   "src": "diocesis",
-   "fuente": "Diócesis de Chillán",
-   "sec": "diocesis",
-   "t": "Cena de Navidad 2026: alrededor de 200 personas recibieron una muestra de fraternidad y esperanza en la Catedral de Chillán",
-   "u": "https://diocesisdechillan.cl/cena-de-navidad-2026-alrededor-de-200-personas-recibieron-una-muestra-de-fraternidad-y-esperanza-en-la-catedral-de-chillan/",
-   "d": "2026-12-17T13:22:17.000Z",
-   "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-el-sagra_cena-de-navidad-2026-alr_02-300x168.jpg",
-   "r": "Una jornada de encuentro, solidaridad y servicio permitió concretar los objetivos de esta iniciativa, que reunió a instituciones, voluntarios y colaboradores…"
   }
  ]
 }
