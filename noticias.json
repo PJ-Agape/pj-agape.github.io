@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T23:54:27.866Z",
+ "actualizado": "2026-12-30T07:10:50.271Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Párroco cubano narra los momentos de tensión vividos durante el ataque en La Habana",
+   "u": "https://www.ewtnnews.com/es/mundo/america/parroco-cubano-tension-ataque-habana",
+   "d": "2026-12-30T02:04:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/016c2a91-b609-46f3-9ea0-31bb22127f70?f=auto",
+   "r": "El P. Kenny Fernández Delgado contó cómo las explosiones despertaron a los vecinos de Casablanca y lo obligaron a buscar refugio en su vivienda."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Formosa se une en oración a la Virgen para que bajen las aguas del río Paraguay",
+   "u": "https://www.ewtnnews.com/es/mundo/america/formosa-oracion-virgen-rio-paraguay",
+   "d": "2026-12-30T01:02:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/d7236a2c-8984-424f-8273-abf0213a6b9b?f=auto",
+   "r": "Con una procesión y una Misa celebrada por el obispo, la comunidad de Formosa (Argentina) se unió en oración por las familias afectadas por las inundaciones y…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Un leopardo, un loro parlanchín o un elefante: la insólita historia de los animales de los Papas",
+   "u": "https://www.ewtnnews.com/es/vaticano/animales-papas-leopardo-loro-elefante",
+   "d": "2026-12-30T00:05:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/papa-elefante?f=auto",
+   "r": "El historiador Agostino Paravicini Bagliani, profesor emérito de Historia Medieval de la Universidad de Lausana, ha estudiado la relación entre los animales y…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Arzobispo de Mozambique: “Los cristianos han sido blanco explícito de los ataques”",
+   "u": "https://www.ewtnnews.com/es/mundo/arzobispo-mozambique-cristianos-blanco-ataques",
+   "d": "2026-12-30T00:03:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/f7355bff-eaa5-499d-802b-0568f84ad7cc?f=auto",
+   "r": "El Arzobispo Inácio Saúre denunció que los cristianos son blanco de ataques yihadistas en el norte de Mozambique y pidió ayuda para cerca de mil desplazados."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -182,36 +222,6 @@
    "r": "En el norte del país, la violencia yihadista se está extendiendo, lo que sigue provocando el desplazamiento de la población y debilitando a las comunidades…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El secreto de un sacerdote para atender 63 parroquias: “Hago mucha pastoral de bar”",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/sacerdote-63-parroquias-pastoral-bar",
-   "d": "2026-12-29T13:15:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/bd94911c-eef7-48fe-be55-b26ab7700a2b?f=auto",
-   "r": "German Martínez, sacerdote de la Archidiócesis de Pamplona, tiene 63 parroquias a su cargo. Es posiblemente el que más en España. Cuenta con otros presbíteros…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Arquidiócesis de México: Fortalecer a las familias debe ser prioridad en las políticas públicas",
-   "u": "https://www.ewtnnews.com/es/vida-y-familia/mexico-fortalecer-familias-prioridad-politicas-publicas",
-   "d": "2026-12-29T12:37:02.000Z",
-   "img": "https://cdn.ewtn.com/v1/810a2b87-8cb4-4662-a130-08f342e18983?f=auto",
-   "r": "La Arquidiócesis Primada de México pidió que toda decisión en materia de educación, vivienda, empleo, salud o seguridad tenga en cuenta cómo afecta a las…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Fallece el Cardenal español Julián Herranz, el canonista de dos Papas",
-   "u": "https://www.ewtnnews.com/es/vaticano/fallece-cardenal-julian-herranz-canonista",
-   "d": "2026-12-29T12:23:42.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/ppherranz240510?f=auto",
-   "r": "El purpurado español, miembro del Opus Dei y estrecho colaborador de San Josemaría Escrivá, ha fallecido en Roma a los 96 años."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -230,16 +240,6 @@
    "d": "2026-12-29T12:00:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/10/26/00045_21032004.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El Papa León XIV envía condolencias a los familiares del cardenal Julián Herranz Casado, fallecido este 29 de diciembre: “uniéndome a todos para encomendar a…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hoy celebramos a Santo Tomás Becket, el político inglés que se convirtió en arzobispo",
-   "u": "https://www.ewtnnews.com/es/mundo/cada-29-de-diciembre-se-celebra-a-santo-tomas-becket-el-politico-ingles-que-fue-arzobispo",
-   "d": "2026-12-29T11:15:22.000Z",
-   "img": "https://cdn.ewtn.com/v1/d6990c49-fac9-44f3-a7b8-2fa0daa4a6de?f=auto",
-   "r": "Cada 29 de diciembre la Iglesia recuerda a Santo Tomás Becket, político y religioso inglés; Canciller del Reino de Inglaterra (1155-1162) y Arzobispo de…"
   },
   {
    "src": "vatican",
