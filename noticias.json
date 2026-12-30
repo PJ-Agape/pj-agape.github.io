@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T07:10:50.271Z",
+ "actualizado": "2026-12-30T17:16:25.662Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -25,81 +25,231 @@
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Párroco cubano narra los momentos de tensión vividos durante el ataque en La Habana",
-   "u": "https://www.ewtnnews.com/es/mundo/america/parroco-cubano-tension-ataque-habana",
-   "d": "2026-12-30T02:04:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/016c2a91-b609-46f3-9ea0-31bb22127f70?f=auto",
-   "r": "El P. Kenny Fernández Delgado contó cómo las explosiones despertaron a los vecinos de Casablanca y lo obligaron a buscar refugio en su vivienda."
+   "t": "Hombre armado huye tras disparar contra un sacerdote católico en Goa, India, durante un apagón",
+   "u": "https://www.ewtnnews.com/es/mundo/disparar-sacerdote-catolico-goa-apagon",
+   "d": "2026-12-30T17:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/662bd51f-2b72-424e-b790-8b5cf25f76d3?f=auto",
+   "r": "El P. Pradeep Correia ha trabajado con personas que luchan contra la adicción durante más de 15 años; la policía aún no ha establecido por qué alguien atacó…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "León XIV sobre el cardenal Herranz: Insigne canonista y devoto servidor de la Iglesia",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-exsequias-cardenal-herranzinsigne-canonista-servidor.html",
+   "d": "2026-12-30T16:39:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/30/2026-12-30-cappella-papale-per-le-esequie-del-signor-cardinale-j/1798648057339.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa León XIV celebró, esta tarde, en la basílica de San Pedro, la Misa de exequias del cardenal español Julián Herranz Casado, presidente emérito del…"
   },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Formosa se une en oración a la Virgen para que bajen las aguas del río Paraguay",
-   "u": "https://www.ewtnnews.com/es/mundo/america/formosa-oracion-virgen-rio-paraguay",
-   "d": "2026-12-30T01:02:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/d7236a2c-8984-424f-8273-abf0213a6b9b?f=auto",
-   "r": "Con una procesión y una Misa celebrada por el obispo, la comunidad de Formosa (Argentina) se unió en oración por las familias afectadas por las inundaciones y…"
+   "t": "León XIV elogia el ejemplo “discreto y sin aparecer” del Cardenal Herranz",
+   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-elogia-cardenal-herranz",
+   "d": "2026-12-30T16:15:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/33634bc5-0c7f-44ed-bc92-57421dbc3dc8?f=auto",
+   "r": "Durante la Misa funeral del Cardenal Herranz, el Papa León XIV recordó su estrecha colaboración con 7 Pontífices desde San Juan XXIII y su dedicación discreta…"
   },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Un leopardo, un loro parlanchín o un elefante: la insólita historia de los animales de los Papas",
-   "u": "https://www.ewtnnews.com/es/vaticano/animales-papas-leopardo-loro-elefante",
-   "d": "2026-12-30T00:05:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/papa-elefante?f=auto",
-   "r": "El historiador Agostino Paravicini Bagliani, profesor emérito de Historia Medieval de la Universidad de Lausana, ha estudiado la relación entre los animales y…"
+   "t": "Conozca a los beatos y venerables católicos de 2026 de las Américas",
+   "u": "https://www.ewtnnews.com/es/mundo/america/beatos-venerables-catolicos-2026-americas",
+   "d": "2026-12-30T16:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/9a8e6c3f-6a28-48d8-9ded-bf221999d557?f=auto",
+   "r": "Diez católicos que evangelizaron las Américas fueron declarados \"venerables\" o \"beatos\" este año, hitos en el proceso de canonización."
   },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Arzobispo de Mozambique: “Los cristianos han sido blanco explícito de los ataques”",
-   "u": "https://www.ewtnnews.com/es/mundo/arzobispo-mozambique-cristianos-blanco-ataques",
-   "d": "2026-12-30T00:03:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/f7355bff-eaa5-499d-802b-0568f84ad7cc?f=auto",
-   "r": "El Arzobispo Inácio Saúre denunció que los cristianos son blanco de ataques yihadistas en el norte de Mozambique y pidió ayuda para cerca de mil desplazados."
+   "t": "El presidente Milei destacó el diálogo con los obispos y valoró la labor social de la Iglesia",
+   "u": "https://www.ewtnnews.com/es/mundo/america/milei-dialogo-obispos-labor-social",
+   "d": "2026-12-30T15:30:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/javier-milei-matias-lynch-shutterstock?f=auto",
+   "r": "El mandatario destacó el aporte de la Iglesia a los sectores vulnerables y expresó su voluntad de mantener la cooperación institucional."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "La Natividad Barberini, la Navidad tejida para el Papa",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/la-natividad-barberini-la-navidad-tejida-para-el-papa.html",
+   "d": "2026-12-30T15:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/29/image002aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En Castel Gandolfo se expone el tapiz del siglo XVII encargado por Urbano VIII para la capilla pontificia. En los Museos Vaticanos, el misterio de Belén ocupa…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Con León soñando con viajar en un mundo sin guerra",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/con-leo-sonando-con-viajar-en-un-mundo-sin-guerra.html",
+   "d": "2026-12-30T14:53:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/foto-ugaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En la última audiencia general de 2026, los niños de la parroquia de la Sagrada Familia en el distrito de Salinella, en Tarento, donaron una caja con cartas y…"
   },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Fallece el cardenal mexicano Felipe Arizmendi Esquivel, defensor de los indígenas",
-   "u": "https://www.ewtnnews.com/es/mundo/america/fallece-cardenal-felipe-arizmendi-esquivel",
-   "d": "2026-12-29T23:29:15.000Z",
-   "img": "https://cdn.ewtn.com/v1/6ac9d221-0b32-4fc9-be40-e2365dc8668c?f=auto",
-   "r": "El Cardenal Felipe Arizmendi, Obispo Emérito de San Cristóbal de las Casas y defensor de los pueblos indígenas, falleció a los 86 años tras varias semanas…"
+   "t": "¿Ya tienes tus propósitos para 2027? El Papa León XIV propone incluir estas intenciones de oración",
+   "u": "https://www.ewtnnews.com/es/vaticano/intenciones-oracion-papa-leon-xiv",
+   "d": "2026-12-30T14:33:32.000Z",
+   "img": "https://cdn.ewtn.com/v1/d7c1891f-293a-47f1-ab2f-67ff7d25945b?f=auto",
+   "r": "El Santo Padre compartió un momento de oración con los peregrinos y, en unas palabras improvisadas en español, les deseó un feliz Año Nuevo."
   },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Arzobispo de Miami por la crisis en Cuba: \"¡No más sangre! ¡No más luto!\"",
-   "u": "https://www.ewtnnews.com/es/mundo/america/arzobispo-miami-crisis-cuba-sangre",
-   "d": "2026-12-29T22:52:31.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/en/WenskiMiamiFundCuts041726_xciudb?f=auto",
-   "r": "Mons. Thomas Wenski encomendó a Cuba a la Virgen de la Caridad del Cobre y pidió a los gobernantes abrir caminos de diálogo y reconciliación."
+   "t": "El Papa lamenta la muerte del Cardenal Arizmendi y destaca su “afecto de padre” hacia los indígenas",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-muerte-cardenal-arizmendi",
+   "d": "2026-12-30T13:59:08.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/ARIZMENDI17926_s8gyuy?f=auto",
+   "r": "El Papa León XIV encomendó a la intercesión de Nuestra Señora de Guadalupe al Cardenal mexicano Felipe Arizmendi Esquivel, fallecido el 29 de diciembre a los…"
   },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
-   "t": "Al menos 118 iglesias católicas desacralizadas en Alemania en 2 años",
-   "u": "https://www.ewtnnews.com/es/mundo/118-iglesias-catolicas-desacralizadas-alemania",
-   "d": "2026-12-29T21:57:32.000Z",
-   "img": "https://cdn.ewtn.com/v1/a018aba4-2cb3-4efa-b203-587589a1ce12?f=auto",
-   "r": "Desde el inicio del siglo XX, el culto ha cesado en 674 iglesias católicas en Alemania. Los obispos señalan que no todas las desacralizaciones se anuncian en…"
+   "t": "Las supersticiones de fin de año son “adulterio espiritual”, alerta exorcista",
+   "u": "https://www.ewtnnews.com/es/mundo/europa/ano-nuevo-supersticiones-adulterio-espiritual-alerta-exorcista",
+   "d": "2026-12-30T13:16:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/a6925c9f-df16-4eb5-856b-b89900d98efe?f=auto",
+   "r": "El P. Duarte Lara, exorcista en Portugal, explica por qué es pecado recurrir a ciertas prácticas para atraer la buena suerte y propone una forma católica de…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV acepta renuncia del cardenal de Rabat, investigado por presuntos abusos",
+   "u": "https://www.ewtnnews.com/es/vaticano/el-papa-leon-xiv-acepta-renuncia-del-cardenal-de-rabat-investigado-por-presuntos-abusos",
+   "d": "2026-12-30T12:51:50.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/whatsapp-image-2025-05-02-at-15-1746191528?f=auto",
+   "r": "El cardenal se apartó en julio de su ministerio tras recibir denuncias por presuntos comportamientos inapropiados hacia mujeres adultas."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Pésame de León XIV: cardenal Arizmendi, pastor de los pueblos indígenas",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/pesame-de-leon-xiv-cardenal-arizmendi-pastor-pueblos-indigenas.html",
+   "d": "2026-12-30T12:28:49.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/jira-17.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Santo Padre expresa su pésame y cercanía a la Iglesia mexicana por el fallecimiento del cardenal Felipe Arizmendi Esquivel, \"pastor que, durante años y con…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Marruecos: monseñor Dorado sucede a López Romero en la arquidiócesis de Rabat",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/marruecos-arquidiocesis-rabat-dorado-sucede-lopez-romero.html",
+   "d": "2026-12-30T12:22:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/dicembre/28/q3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El Papa ha aceptado la renuncia del cardenal al gobierno pastoral. Lo sustituye el misionero oblato, hasta ahora coadjutor y administrador apostólico «sede…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Oración para despedir el año que termina y recibir el Año Nuevo",
+   "u": "https://www.ewtnnews.com/es/mundo/oracion-para-despedir-el-ano-que-termina-y-recibir-el-ano-nuevo",
+   "d": "2026-12-30T12:13:42.000Z",
+   "img": "https://cdn.ewtn.com/v1/9d6aed97-55a7-43fd-88db-29eb7d8578ad?f=auto",
+   "r": "El Papa León XIV invitó a comenzar el 2027 ofreciéndoselo al Señor. Te compartimos una oración para rezar en familia, en comunidad o con amigos antes de la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Taizé, en Łódź: jóvenes europeos bajo el signo del encuentro y la paz",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/taize-lodz-jovenes-encuentro-paz-iglesia.html",
+   "d": "2026-12-30T11:54:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/29/jira-18.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La ciudad polaca acoge por primera vez el encuentro europeo de jóvenes promovido por la comunidad de Taizé, que llega a su 49ª edición. La oración en común,…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "TEXTO COMPLETO: Catequesis del Papa León XIV sobre la identidad y misión de los sacerdotes",
+   "u": "https://www.ewtnnews.com/es/vaticano/catequesis-leon-identidad-mision-sacerdotes",
+   "d": "2026-12-30T11:34:34.000Z",
+   "img": "https://cdn.ewtn.com/v1/1dc84bcc-86bc-4b90-b02f-4ba748eb7a8a?f=auto",
+   "r": "El Papa centró su reflexión en el decreto Presbyterorum Ordinis sobre el ministerio y la vida de los presbíteros. Lea aquí la catequesis completa pronunciada…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "8 retos de la Iglesia Católica en España para el año 2027",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/retos-iglesia-catolica-espana-2027",
+   "d": "2026-12-30T11:28:38.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/plenaria_osa1cs?f=auto",
+   "r": "La Iglesia Católica en España afronta varios desafíos en 2027, entre ellos el nombramiento de obispos, la interlocución con el Gobierno, la aplicación de la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV explica por qué el sacerdocio está reservado a los hombres",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-sacerdocio-hombres",
+   "d": "2026-12-30T10:24:11.000Z",
+   "img": "https://cdn.ewtn.com/v1/1c3c9a16-5012-4f57-98da-26bd002c644d?f=auto",
+   "r": "En relación con el celibato sacerdotal, el Papa recordó que el Concilio Vaticano II subraya que esta forma de vida permite a los presbíteros unirse más…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa agradece a los sacerdotes que trabajan en medio de las dificultades",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-gracias-a-los-sacerdotes-audiencia-general.html",
+   "d": "2026-12-30T10:20:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/30/2026-12-30-udienza-generale/1798625512267.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "En la audiencia general celebrada en el Aula Pablo VI, León XIV vuelve a abordar el decreto conciliar Presbyterorum Ordinis, sobre el ministerio y la vida de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Emergencia climática: daños por más de 136 mil millones de dólares",
+   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/emergencia-climatica-danos-paraguay-brasil-estados-unidos.html",
+   "d": "2026-12-30T10:09:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/29/08/1798527724591.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El balance de los diez fenómenos climáticos extremos más costosos del año, según el informe de Christian Aid. Mientras tanto, El Niño se acerca al punto…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Papa León: Cuba y Estados Unidos deben dialogar por el bien del pueblo cubano",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/llamado-del-papa-cuba-y-estados-unidos-deben-dialogar.html",
+   "d": "2026-12-30T09:54:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/30/2026-12-30-udienza-generale/1798624317187.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Este miércoles, durante su saludo a los peregrinos, al culminar la catequesis, el Papa León XIV manifestó su preocupación frente a las tensiones políticas y…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Fallece en México el cardenal Felipe Arizmendi Esquivel",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/fallece-en-mexico-el-cardenal-felipe-arismendi-esquivel.html",
+   "d": "2026-12-30T08:46:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/jira-01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Obispo emérito de San Cristóbal de Las Casas en México, cardenal Felipe Arizmendi, falleció este 29 de diciembre luego de un fecundo y generoso ministerio al…"
   },
   {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
-   "t": "Cien años de historia y fe.",
+   "t": "Cien años de historia y fe de la comunidad Mercedaria en Ñuble.",
    "u": "https://diocesisdechillan.cl/cien-anos-de-historia-y-fe/",
    "d": "2026-12-29T20:42:53.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-nuestra_cien-anos-de-historia-y_02.jpg",
-   "r": "NUESTRA COMUNIDAD MERCEDARIA CELEBRÓ SU CENTENARIO. The post Cien años de historia y fe. appeared first on Diócesis San Bartolomé de Chillán ."
+   "r": "NUESTRA COMUNIDAD MERCEDARIA CELEBRÓ SU CENTENARIO. The post Cien años de historia y fe de la comunidad Mercedaria en Ñuble. appeared first on Diócesis San…"
   },
   {
    "src": "diocesis",
@@ -112,36 +262,6 @@
    "r": "En el marco del domingo en que la Iglesia celebra la fiesta de la Sagrada Familia, en el tiempo de Navidad, veinticinco niños y niñas de la comunidad de la…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Salta tiene un nuevo santuario arquidiocesano",
-   "u": "https://www.ewtnnews.com/es/mundo/america/salta-nuevo-santuario-arquidiocesano",
-   "d": "2026-12-29T20:29:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/cbe49389-41b0-449c-91f3-7b857e6addad?f=auto",
-   "r": "Al cumplirse 300 años de la canonización de San Francisco Solano, la parroquia dedicada a él en la localidad de El Galpón, de la Arquidiócesis de Salta, fue…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "En estas diócesis de California hay dispensa de la obligación de asistir a Misa el 1 de enero",
-   "u": "https://www.ewtnnews.com/es/mundo/america/diocesis-california-dispensa-misa-enero",
-   "d": "2026-12-29T19:15:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cathedral-of-our-lady-of-the-angels-seat-of-the-roman-catholic-archdiocese-of-los-angeles-credit-david-castor-public-domain-cna-1745456838?f=auto",
-   "r": "Varios obispos de California han dispensado a sus fieles de la obligación de asistir a Misa el 1 de enero de 2027, Solemnidad de Santa María, Madre de Dios."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El pueblo de Cuba no quiere guerra pero el ataque de EE.UU. le dio esperanza, dice sacerdote cubano",
-   "u": "https://www.ewtnnews.com/es/mundo/america/testimonio-sacerdote-cuba-ataque-eeuu",
-   "d": "2026-12-29T18:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/5f4f533c-4840-45c9-9a18-c4425890b779?f=auto",
-   "r": "Desde Camagüey, el P. Alberto Reyes, precisa que el ataque ha demostrado que hay una “voluntad real” de ayudar para abrir un camino de libertad y democracia…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -152,26 +272,6 @@
    "r": "Las Naciones Unidas siguen haciendo un llamamiento a la comunidad internacional para que aporte más recursos y establezca corredores humanitarios seguros, de…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispos argentinos se unen a la oración de Cuba y claman por el bienestar de su pueblo",
-   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-argentinos-oracion-cuba-bienestar",
-   "d": "2026-12-29T17:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cuba-shutterstock-290126-1783000426?f=auto",
-   "r": "En comunión con los obispos cubanos, la Iglesia argentina pidió priorizar la dignidad y el bienestar del pueblo de Cuba y evitar nuevas confrontaciones."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hakuna construye una maternidad en Burundi, el país más pobre del mundo",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/hakuna-construye-maternidad-burundi",
-   "d": "2026-12-29T16:36:15.000Z",
-   "img": "https://cdn.ewtn.com/v1/361b227a-9469-467c-a5e8-69a171740b6d?f=auto",
-   "r": "El movimiento Hakuna, fundado por el sacerdote José Pedro Manglano, se ha propuesto construir una maternidad en Burundi, el país más pobre del mundo, donde…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -180,106 +280,6 @@
    "d": "2026-12-29T16:31:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2024/10/21/05/1729482198447.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La Habana ha roto relaciones diplomáticas con Washington. Trump: «Queremos una Cuba libre y la tendremos». Mientras tanto, en Estados Unidos crece la polémica…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cuba y Estados Unidos: El compromiso de la Santa Sede con el diálogo",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/cuba-y-estados-unidos-el-compromiso-de-la-santa-sede-con-el-dia.html",
-   "d": "2026-12-29T15:08:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2022/12/04/02833_CUBA1998.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Poco más de diez años después de los hechos que definieron aquel proceso, las renovadas tensiones entre Cuba y Estados Unidos generan preocupación por el…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La “JMJ” de Chad. Bani: Los jóvenes, un recurso para construir la paz y la justicia",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/chad-foro-nacional-jovenes-obispos.html",
-   "d": "2026-12-29T14:49:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/whatsapp-image-2026-12-28-at-16-55-13-5-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Casi 2 mil jóvenes se han reunido en Doba, en el sur del país, en el 5.º Foro Nacional. Entre cantos, oraciones y diálogos con nueve prelados de la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Lesoto, sor Julia y las abejas que siembran esperanza",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/sisters-project-lesoto-sor-julia-abejas-iglesia-esperanza.html",
-   "d": "2026-12-29T14:42:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/21/ps212-foto-copertina.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "A través de la empresa JMM Beekeeping, sor Julia ‘Masina Mafike, de la Congregación de las Siervas de Cristo Sacerdote, ofrece oportunidades de trabajo a…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Mozambique, el arzobispo Saúre: la persecución contra los cristianos va en aumento",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/mozambique-arzobispo-persecucion-cristianos-aumento-entrevista.html",
-   "d": "2026-12-29T14:15:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2024/02/28/08/1709104663917.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En el norte del país, la violencia yihadista se está extendiendo, lo que sigue provocando el desplazamiento de la población y debilitando a las comunidades…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Niño. Al menos 200 muertos en Latinoamérica",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/el-nino-damnificados-latinoamerica-iglesia-solidaridad.html",
-   "d": "2026-12-29T12:17:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/27/20/1798401421114.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Paraguay, Ecuador y Bolivia registran las emergencias más graves. Ante los efectos del fenómeno en diferentes países del continente, la Iglesia se ha…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Condolencias del Papa: el cardenal Herranz, testigo de amor a la Iglesia",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/condolencias-del-papa-el-cardenal-herranz-testigo-de-la-iglesia.html",
-   "d": "2026-12-29T12:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/10/26/00045_21032004.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa León XIV envía condolencias a los familiares del cardenal Julián Herranz Casado, fallecido este 29 de diciembre: “uniéndome a todos para encomendar a…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "«2026» del Papa León XIV: misionero entre la fragilidad y belleza del mundo",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/2026-del-papa-leon-xiv-misionero-fragilidad-y-belleza.html",
-   "d": "2026-12-29T11:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/06/10/2026-06-10-viaggio-apostolico-in-spagna---visita-al-centro-penit/1781083570203.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Desde el cierre de la Puerta Santa del Jubileo hasta la bendición «Urbi et Orbi» de Navidad: doce meses repletos de compromisos y viajes, en los que León XIV…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Cuba, la noche de las explosiones en La Habana y el temor a una escalada",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/cuba-noche-explosiones-la-habana-temor-escalada.html",
-   "d": "2026-12-29T10:08:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/28/12/1798458111123.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El testimonio desde la capital cubana de Paola Larghi, representante del Comité Internacional para el Desarrollo de los Pueblos (CISP). En un país que ya se…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Max, un cachorro acogido en la familia pontificia",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/max-un-cachorro-acogido-en-la-familia-pontificia.html",
-   "d": "2026-12-29T09:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/asset-jpgil-cucciolo-di-chow-chow-di-sei-mesi-affidato-alle-cure-della-famiglia-pontificia.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Como regalo anónimo destinado al Papa León XIV, un chow chow de seis meses llamado Max ha sido confiado al cuidado de toda la familia papal. Vatican News…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "RD Congo: Los casos de ébola superan los 14.000",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/rd-congo-los-casos-de-ebola-superan-los-14-000.html",
-   "d": "2026-12-28T17:17:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/25/13/1798201612902.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Más de 7.000 personas han fallecido desde el inicio de la epidemia, la segunda más mortífera registrada hasta la fecha. En el este del país, los…"
   },
   {
    "src": "diocesis",
