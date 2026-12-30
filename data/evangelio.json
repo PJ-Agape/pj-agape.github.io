@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-28": {
-   "titulo": "Los Santos Inocentes",
-   "cita": "Mt 2,13-18",
-   "frase": "Levántate, toma al niño y a su madre, y huye a Egipto.",
-   "reflexion": "sZUMCco3uG8",
-   "video": "tdxCHl3O2pw"
-  },
   "2026-12-29": {
    "titulo": "5o día de la Octava de Navidad",
    "cita": "Lc 2,22-35",
@@ -60,6 +53,11 @@
    "titulo": "1er día después de la Epifanía del Señor",
    "cita": "Mt 4,12-17.23-25",
    "frase": "Conviértanse, porque el Reino de los Cielos está cerca."
+  },
+  "2027-01-08": {
+   "titulo": "2o día después de la Epifanía del Señor",
+   "cita": "Mc 6,34-44",
+   "frase": "Este es un lugar desierto, y ya es muy tarde."
   }
  }
 }

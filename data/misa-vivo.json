@@ -3,17 +3,21 @@
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
  "via": "rss",
  "vistos": [
+  "Santa Misa de Hoy | Sexto Día de la Octava de Navidad (30-12-2026) | Pbro. Santiago Martín, FM",
+  "“Sin Reglas es Imposible vivir” | Homilía, Octava de Navidad (30-12-2026) | P. Santiago Martín, FM",
   "Homilía│ Fiesta de los Santos Inocentes, Mártires 28.12.2026│ Pbro. Javier Martín FM│",
   "La Santa Misa de Hoy | V día dentro de la octava de Navidad (29-12-2026) | P. Alberto Hernandez, FM",
   "“No le Hagas Sufrir a la Virgen” | Homilía, Octava de Navidad (29-12-2026) | P. Santiago Martín, FM",
   "Homilía│ Sagrada Familia: Jesús, María y José 27.12.2026│ Pbro. Javier Martín│ www.magnificat.tv│",
   "La Santa Misa de Hoy | Fiesta de los Santos Inocentes, mártires (28-12-2026) | P. Javier Martín, FM",
-  "El aborto Demuestra la maldad de la Sociedad que lo Admite | Homilía, Santos Inocentes | P. Santiago",
-  "La Santa Misa de Hoy | Sagrada Familia: Jesús, María y José (27-12-2026) | Pbro. Javier Martín, FM",
-  "“Paga el precio de tener familia si no quieres perderla” | Homilía, Sagrada Familia | P. Santiago M"
+  "El aborto Demuestra la maldad de la Sociedad que lo Admite | Homilía, Santos Inocentes | P. Santiago"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
+  "2026-12-30": {
+   "id": "XPyPq1lJuJ8",
+   "title": "Santa Misa de Hoy | Sexto Día de la Octava de Navidad (30-12-2026) | Pbro. Santiago Martín, FM"
+  },
   "2026-12-29": {
    "id": "0bqnKM9lBcI",
    "title": "La Santa Misa de Hoy | V día dentro de la octava de Navidad (29-12-2026) | P. Alberto Hernandez, FM"
@@ -53,10 +57,6 @@
   "2026-12-20": {
    "id": "jYNmpjUf-Ac",
    "title": "La Santa Misa de Hoy | IV Domingo de Adviento | 20-12-2026 | Pbro. Javier Martín, FM"
-  },
-  "2026-12-19": {
-   "id": "ptoOK3ryLd0",
-   "title": "Santa Misa de Hoy | Feria de Adviento (19-12-2026) | Pbro. Santiago Martín, FM"
   }
  }
 }
