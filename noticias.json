@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:16:25.662Z",
+ "actualizado": "2026-12-30T23:58:46.666Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -25,6 +25,86 @@
    "src": "aci",
    "fuente": "ACI Prensa",
    "sec": "iglesia",
+   "t": "10 canciones católicas de 2026 para recibir el Año Nuevo con fe y esperanza",
+   "u": "https://www.ewtnnews.com/es/mundo/canciones-en-clave-de-fe-para-recibir-el-ano-nuevo-con-alegria",
+   "d": "2026-12-30T23:21:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/19b513df-5d9c-40a2-a395-a6d652e53595?f=auto",
+   "r": "Diez canciones de artistas católicos que marcaron el 2026 y pueden ayudarte a comenzar el 2027 con fe, esperanza y gratitud a Dios."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Catedral de Santiago de Guatemala celebrará el Año Jubilar Compostelano 2027 con indulgencias",
+   "u": "https://www.ewtnnews.com/es/mundo/america/guatemala-jubilar-compostelano-2027-indulgencias",
+   "d": "2026-12-30T23:09:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/bb0eed62-3faa-4276-9cfd-960f6a144c84?f=auto",
+   "r": "El Año Jubilar Compostelano o Jacobeo se celebra en Santiago de Compostela (España) cuando la fiesta del Apóstol Santiago, 25 de julio, cae en domingo, lo que…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Erigen nuevo Santuario de la Vida en Durango para hacerle frente al aborto en México",
+   "u": "https://www.ewtnnews.com/es/vida-y-familia/santuario-vida-aborto-durango-mexico",
+   "d": "2026-12-30T22:03:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/831b0de5-bf44-4d75-bac7-e8a029d3810c?f=auto",
+   "r": "En Durango (México) se erigió un Santuario de la Vida para hacerle frente al aborto y la cultura de la muerte."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Mes a mes, las intenciones de oración de la Iglesia en Chile para 2027",
+   "u": "https://www.ewtnnews.com/es/mundo/america/intenciones-oracion-iglesia-chile-2027",
+   "d": "2026-12-30T21:02:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cruz-shutterstock-060526-1778078178?f=auto",
+   "r": "Al igual que el Papa León XIV, la Conferencia Episcopal de Chile presentó las intenciones de oración para cada mes del 2027. En algunos meses, la Iglesia…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Departamento de Estado de EE.UU. condena \"asesinato devastador\" de más de 30 cristianos en Mozambique",
+   "u": "https://www.ewtnnews.com/es/mundo/condena-asesinato-30-cristianos-mozambique",
+   "d": "2026-12-30T20:18:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/en/shutterstock_2716778149_gl6sse?f=auto",
+   "r": "El brutal ataque ocurrió el 20 de diciembre en la provincia de Niassa, en la región norte del país."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obispos de Chile se unen a las oraciones por Cuba",
+   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-chile-unen-oraciones-cuba",
+   "d": "2026-12-30T19:16:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Oracion-Nancy-Godoy-02112026_ocbfk8?f=auto",
+   "r": "Los obispos de la Conferencia Episcopal de Chile (CeCh) aseguraron su oración por los hermanos de Cuba y se unieron al pedido de “anteponer el bienestar y la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "La Iglesia prescribe la abstinencia de carne los viernes, pero este 1 de enero hay una excepción",
+   "u": "https://www.ewtnnews.com/es/mundo/abstinencia-carne-viernes-enero-excepcion",
+   "d": "2026-12-30T18:27:10.000Z",
+   "img": "https://cdn.ewtn.com/v1/de5de15f-362f-41fe-bfe3-12e161d99378?f=auto",
+   "r": "Al igual que ocurrió el 25 de diciembre, los católicos podrán comer carne este viernes 1 de enero de 2027 sin necesidad de sustituir la abstinencia por otra…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Fides: 21 misioneros asesinados en 2026",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/fides-21-misioneros-asesinados-en-2026.html",
+   "d": "2026-12-30T17:16:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/ottobre/22/La-chiesa-della-missione-a-WauAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "La Agencia Fides ha publicado su informe anual sobre misioneros y trabajadores pastorales asesinados por la violencia en todo el mundo. Entre las víctimas se…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
    "t": "Hombre armado huye tras disparar contra un sacerdote católico en Goa, India, durante un apagón",
    "u": "https://www.ewtnnews.com/es/mundo/disparar-sacerdote-catolico-goa-apagon",
    "d": "2026-12-30T17:00:00.000Z",
@@ -39,7 +119,7 @@
    "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-exsequias-cardenal-herranzinsigne-canonista-servidor.html",
    "d": "2026-12-30T16:39:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/30/2026-12-30-cappella-papale-per-le-esequie-del-signor-cardinale-j/1798648057339.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa León XIV celebró, esta tarde, en la basílica de San Pedro, la Misa de exequias del cardenal español Julián Herranz Casado, presidente emérito del…"
+   "r": "El Papa León XIV celebró, esta tarde, en la Basílica de San Pedro, la Misa de exequias del cardenal español Julián Herranz Casado, presidente emérito del…"
   },
   {
    "src": "aci",
@@ -102,36 +182,6 @@
    "r": "El Santo Padre compartió un momento de oración con los peregrinos y, en unas palabras improvisadas en español, les deseó un feliz Año Nuevo."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa lamenta la muerte del Cardenal Arizmendi y destaca su “afecto de padre” hacia los indígenas",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-muerte-cardenal-arizmendi",
-   "d": "2026-12-30T13:59:08.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/ARIZMENDI17926_s8gyuy?f=auto",
-   "r": "El Papa León XIV encomendó a la intercesión de Nuestra Señora de Guadalupe al Cardenal mexicano Felipe Arizmendi Esquivel, fallecido el 29 de diciembre a los…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Las supersticiones de fin de año son “adulterio espiritual”, alerta exorcista",
-   "u": "https://www.ewtnnews.com/es/mundo/europa/ano-nuevo-supersticiones-adulterio-espiritual-alerta-exorcista",
-   "d": "2026-12-30T13:16:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/a6925c9f-df16-4eb5-856b-b89900d98efe?f=auto",
-   "r": "El P. Duarte Lara, exorcista en Portugal, explica por qué es pecado recurrir a ciertas prácticas para atraer la buena suerte y propone una forma católica de…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV acepta renuncia del cardenal de Rabat, investigado por presuntos abusos",
-   "u": "https://www.ewtnnews.com/es/vaticano/el-papa-leon-xiv-acepta-renuncia-del-cardenal-de-rabat-investigado-por-presuntos-abusos",
-   "d": "2026-12-30T12:51:50.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/whatsapp-image-2025-05-02-at-15-1746191528?f=auto",
-   "r": "El cardenal se apartó en julio de su ministerio tras recibir denuncias por presuntos comportamientos inapropiados hacia mujeres adultas."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -152,16 +202,6 @@
    "r": "El Papa ha aceptado la renuncia del cardenal al gobierno pastoral. Lo sustituye el misionero oblato, hasta ahora coadjutor y administrador apostólico «sede…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Oración para despedir el año que termina y recibir el Año Nuevo",
-   "u": "https://www.ewtnnews.com/es/mundo/oracion-para-despedir-el-ano-que-termina-y-recibir-el-ano-nuevo",
-   "d": "2026-12-30T12:13:42.000Z",
-   "img": "https://cdn.ewtn.com/v1/9d6aed97-55a7-43fd-88db-29eb7d8578ad?f=auto",
-   "r": "El Papa León XIV invitó a comenzar el 2027 ofreciéndoselo al Señor. Te compartimos una oración para rezar en familia, en comunidad o con amigos antes de la…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -170,36 +210,6 @@
    "d": "2026-12-30T11:54:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/29/jira-18.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La ciudad polaca acoge por primera vez el encuentro europeo de jóvenes promovido por la comunidad de Taizé, que llega a su 49ª edición. La oración en común,…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "TEXTO COMPLETO: Catequesis del Papa León XIV sobre la identidad y misión de los sacerdotes",
-   "u": "https://www.ewtnnews.com/es/vaticano/catequesis-leon-identidad-mision-sacerdotes",
-   "d": "2026-12-30T11:34:34.000Z",
-   "img": "https://cdn.ewtn.com/v1/1dc84bcc-86bc-4b90-b02f-4ba748eb7a8a?f=auto",
-   "r": "El Papa centró su reflexión en el decreto Presbyterorum Ordinis sobre el ministerio y la vida de los presbíteros. Lea aquí la catequesis completa pronunciada…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "8 retos de la Iglesia Católica en España para el año 2027",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/retos-iglesia-catolica-espana-2027",
-   "d": "2026-12-30T11:28:38.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/plenaria_osa1cs?f=auto",
-   "r": "La Iglesia Católica en España afronta varios desafíos en 2027, entre ellos el nombramiento de obispos, la interlocución con el Gobierno, la aplicación de la…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El Papa León XIV explica por qué el sacerdocio está reservado a los hombres",
-   "u": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-sacerdocio-hombres",
-   "d": "2026-12-30T10:24:11.000Z",
-   "img": "https://cdn.ewtn.com/v1/1c3c9a16-5012-4f57-98da-26bd002c644d?f=auto",
-   "r": "En relación con el celibato sacerdotal, el Papa recordó que el Concilio Vaticano II subraya que esta forma de vida permite a los presbíteros unirse más…"
   },
   {
    "src": "vatican",
@@ -270,16 +280,6 @@
    "d": "2026-12-29T17:23:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/25/03/1798164734033.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Las Naciones Unidas siguen haciendo un llamamiento a la comunidad internacional para que aporte más recursos y establezca corredores humanitarios seguros, de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "EE. UU.-Cuba, Guterres: Abstenerse de cualquier nueva acción militar",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/eeuu-onu-cuba-guterres-abstenerse-otras-accciones-militares.html",
-   "d": "2026-12-29T16:31:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2024/10/21/05/1729482198447.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La Habana ha roto relaciones diplomáticas con Washington. Trump: «Queremos una Cuba libre y la tendremos». Mientras tanto, en Estados Unidos crece la polémica…"
   },
   {
    "src": "diocesis",
