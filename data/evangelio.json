@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-29": {
-   "titulo": "5o día de la Octava de Navidad",
-   "cita": "Lc 2,22-35",
-   "frase": "Mis ojos han visto la salvación que preparaste delante de todos los pueblos.",
-   "reflexion": "lfYiUJSs4_s",
-   "video": "JKvyB7yjKTc"
-  },
   "2026-12-30": {
    "titulo": "6o día de la Octava de Navidad",
    "cita": "Lc 2,36-40",
@@ -60,6 +53,11 @@
    "titulo": "2o día después de la Epifanía del Señor",
    "cita": "Mc 6,34-44",
    "frase": "Este es un lugar desierto, y ya es muy tarde."
+  },
+  "2027-01-09": {
+   "titulo": "3er día después de la Epifanía del Señor",
+   "cita": "Mc 6,45-52",
+   "frase": "Una vez que los despidió, se retiró a la montaña para orar."
   }
  }
 }
