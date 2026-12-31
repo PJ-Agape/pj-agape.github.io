@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T23:58:46.666Z",
+ "actualizado": "2026-12-31T07:14:43.044Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,46 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Francia: buscan a 2 sospechosos tras incendio que dañó iglesia católica en Lyon",
+   "u": "https://www.ewtnnews.com/es/mundo/incendio-parroquia-catolica-lyon-sospechosos",
+   "d": "2026-12-31T03:01:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/4631f572-0870-422c-8363-6854b5c0361f?f=auto",
+   "r": "Los feligreses se reunieron para la misa la mañana después del incendio con preguntas sobre lo sucedido, y su sacerdote ha estado recibiendo muchos mensajes…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Sacerdote mexicano advierte que rituales supersticiosos de Año Nuevo nacen del miedo",
+   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-rituales-supersticiosos-ano-nuevo",
+   "d": "2026-12-31T02:07:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/cb89a248-cc96-4d60-993e-a15ba5b4dd77?f=auto",
+   "r": "Un sacerdote mexicano explica cómo los rituales y supersticiones que se realizan en Año Nuevo tienen raíz en el miedo."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Las 10 noticias más leídas de 2026",
+   "u": "https://www.ewtnnews.com/es/mundo/las-10-noticias-mas-leidas-de-2026",
+   "d": "2026-12-31T01:01:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/4549439d-9d72-471b-a698-f76440912104?f=auto",
+   "r": "Te compartimos las 10 notas más leídas de este 2026 que ya termina. La última de la lista ciertamente suscitó muchas reacciones."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Tres compromisos que la Iglesia Católica en México quiere que cada católico asuma en 2027",
+   "u": "https://www.ewtnnews.com/es/mundo/america/tres-compromisos-iglesia-catolica-2027",
+   "d": "2026-12-31T00:04:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/38edfb2f-5b16-44a2-851e-6eccbd12879f?f=auto",
+   "r": "Los obispos de México propusieron tres compromisos concretos para que todos los católicos puedan “caminar juntos” este 2027."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -122,36 +162,6 @@
    "r": "El Papa León XIV celebró, esta tarde, en la Basílica de San Pedro, la Misa de exequias del cardenal español Julián Herranz Casado, presidente emérito del…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "León XIV elogia el ejemplo “discreto y sin aparecer” del Cardenal Herranz",
-   "u": "https://www.ewtnnews.com/es/vaticano/leon-xiv-elogia-cardenal-herranz",
-   "d": "2026-12-30T16:15:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/33634bc5-0c7f-44ed-bc92-57421dbc3dc8?f=auto",
-   "r": "Durante la Misa funeral del Cardenal Herranz, el Papa León XIV recordó su estrecha colaboración con 7 Pontífices desde San Juan XXIII y su dedicación discreta…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Conozca a los beatos y venerables católicos de 2026 de las Américas",
-   "u": "https://www.ewtnnews.com/es/mundo/america/beatos-venerables-catolicos-2026-americas",
-   "d": "2026-12-30T16:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/9a8e6c3f-6a28-48d8-9ded-bf221999d557?f=auto",
-   "r": "Diez católicos que evangelizaron las Américas fueron declarados \"venerables\" o \"beatos\" este año, hitos en el proceso de canonización."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El presidente Milei destacó el diálogo con los obispos y valoró la labor social de la Iglesia",
-   "u": "https://www.ewtnnews.com/es/mundo/america/milei-dialogo-obispos-labor-social",
-   "d": "2026-12-30T15:30:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/javier-milei-matias-lynch-shutterstock?f=auto",
-   "r": "El mandatario destacó el aporte de la Iglesia a los sectores vulnerables y expresó su voluntad de mantener la cooperación institucional."
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -170,16 +180,6 @@
    "d": "2026-12-30T14:53:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/foto-ugaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En la última audiencia general de 2026, los niños de la parroquia de la Sagrada Familia en el distrito de Salinella, en Tarento, donaron una caja con cartas y…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "¿Ya tienes tus propósitos para 2027? El Papa León XIV propone incluir estas intenciones de oración",
-   "u": "https://www.ewtnnews.com/es/vaticano/intenciones-oracion-papa-leon-xiv",
-   "d": "2026-12-30T14:33:32.000Z",
-   "img": "https://cdn.ewtn.com/v1/d7c1891f-293a-47f1-ab2f-67ff7d25945b?f=auto",
-   "r": "El Santo Padre compartió un momento de oración con los peregrinos y, en unas palabras improvisadas en español, les deseó un feliz Año Nuevo."
   },
   {
    "src": "vatican",
