@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T07:14:43.044Z",
+ "actualizado": "2026-12-31T17:28:58.965Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,106 @@
   }
  },
  "items": [
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Mozambique: 1.800 personas huyen del terror en Nipepe. La Iglesia se solidariza",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/mozambique-1-800-personas-huyen-del-terror-en-nipepe-la-iglesi.html",
+   "d": "2026-12-31T14:45:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/31/jira-01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Niños, mujeres embarazadas y ancianos han huido de sus hogares para escapar de los ataques y la violencia armada en el norte del país, buscando refugio en el…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Año Santo Compostelano 2027: Los peregrinos tejerán “un auténtico campo de estrellas”, dice León XIV",
+   "u": "https://www.ewtnnews.com/es/mundo/espana/ano-santo-compostelano-2027-peregrinos-leon-xiv",
+   "d": "2026-12-31T14:36:45.000Z",
+   "img": "https://cdn.ewtn.com/v1/e8fdc0f9-cd95-47ec-9573-3cecb136f0f6?f=auto",
+   "r": "El Papa León XIV pidió que el Año Santo Compostelano 2027 sea “un tiempo de gracia y un revulsivo espiritual” para las comunidades cristianas."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Gaza, padre Romanelli: la paz es posible pero se necesitan medidas concretas",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/gaza-padre-romanelli-paz-guerra-emergencia-derechos-iglesia.html",
+   "d": "2026-12-31T14:02:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/24/19/1798136517687.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El párroco de la Sagrada Familia relata a los medios de comunicación vaticanos la dramática situación de la población de la Franja, donde el número de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El camino del diálogo, a pesar de todo",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/el-camino-del-dialogo-a-pesar-de-todo-editorial.html",
+   "d": "2026-12-31T13:27:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/25/12/1798198640607.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Una mirada al año que termina con las palabras de León XIV Leer todo"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Taizé, Krajewski: deseamos la paz. Próximo encuentro en Oporto en 2027",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/taize-krajewski-paz-proximo-encuentro-oporto.html",
+   "d": "2026-12-31T12:18:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/30/12/1798631275783.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El cardenal arzobispo de Łódź, ciudad que acoge el 49º Encuentro Europeo de Jóvenes organizado por la Comunidad de Taizé, habla en una entrevista sobre la…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Gallagher: Benedicto XVI aún tiene mucho que enseñarnos",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/gallagher-benedicto-xvi-aun-tiene-mucho-que-ensenarnos.html",
+   "d": "2026-12-31T11:51:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/31/bxvi-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El secretario para las Relaciones con los Estados y las Organizaciones Internacionales de la Santa Sede presidió esta mañana, 31 de diciembre, en la Basílica…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Obtén una indulgencia plenaria para el cierre del año y el inicio de 2027",
+   "u": "https://www.ewtnnews.com/es/mundo/obten-indulgencia-plenaria-para-el-cierre-del-ano-y-el-inicio-de-2025",
+   "d": "2026-12-31T11:46:27.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/creyentes-rezando-301223?f=auto",
+   "r": "Durante la víspera del 31 de diciembre y el primer día del nuevo año, la Iglesia Católica ofrece la oportunidad de obtener indulgencias plenarias, como…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El último día del año recordamos a San Silvestre, el primer pontífice “administrador”",
+   "u": "https://www.ewtnnews.com/es/mundo/el-ultimo-dia-del-ano-recordamos-a-san-silvestre-el-primer-papa-administrador",
+   "d": "2026-12-31T11:26:54.000Z",
+   "img": "https://cdn.ewtn.com/v1/c38fcbe8-22bb-4892-8d24-5e07fff29ae9?f=auto",
+   "r": "Cada 31 de diciembre la Iglesia recuerda a San Silvestre (270-335), trigésimo tercer Papa de la Iglesia Católica. Su pontificado duró alrededor de 21 años,…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "10 historias que hicieron de 2026 un verdadero año de esperanza",
+   "u": "https://www.ewtnnews.com/es/mundo/8-historias-que-hicieron-de-2025-un-verdadero-ano-de-esperanza",
+   "d": "2026-12-31T11:00:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Olivia_Alexandre_Hamelin_in_Lourdes_Daniel_Ibanez_fgc98d?f=auto",
+   "r": "Historias de personas que encontraron en la fe una razón para seguir adelante y compartir su esperanza con los demás."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Bajo el signo de la unidad, el 2026 de León XIV: voz de paz en un mundo herido",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-2026-viajes-mision-pontificado-paz.html",
+   "d": "2026-12-31T10:58:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/11/18/10/1794994068474.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "El año de los viajes internacionales y las visitas en Italia, de la primera encíclica, de la operación en el Gemelli, de los nuevos cardenales, de los…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -102,36 +202,6 @@
    "r": "Al igual que el Papa León XIV, la Conferencia Episcopal de Chile presentó las intenciones de oración para cada mes del 2027. En algunos meses, la Iglesia…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Departamento de Estado de EE.UU. condena \"asesinato devastador\" de más de 30 cristianos en Mozambique",
-   "u": "https://www.ewtnnews.com/es/mundo/condena-asesinato-30-cristianos-mozambique",
-   "d": "2026-12-30T20:18:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/en/shutterstock_2716778149_gl6sse?f=auto",
-   "r": "El brutal ataque ocurrió el 20 de diciembre en la provincia de Niassa, en la región norte del país."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obispos de Chile se unen a las oraciones por Cuba",
-   "u": "https://www.ewtnnews.com/es/mundo/america/obispos-chile-unen-oraciones-cuba",
-   "d": "2026-12-30T19:16:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Oracion-Nancy-Godoy-02112026_ocbfk8?f=auto",
-   "r": "Los obispos de la Conferencia Episcopal de Chile (CeCh) aseguraron su oración por los hermanos de Cuba y se unieron al pedido de “anteponer el bienestar y la…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "La Iglesia prescribe la abstinencia de carne los viernes, pero este 1 de enero hay una excepción",
-   "u": "https://www.ewtnnews.com/es/mundo/abstinencia-carne-viernes-enero-excepcion",
-   "d": "2026-12-30T18:27:10.000Z",
-   "img": "https://cdn.ewtn.com/v1/de5de15f-362f-41fe-bfe3-12e161d99378?f=auto",
-   "r": "Al igual que ocurrió el 25 de diciembre, los católicos podrán comer carne este viernes 1 de enero de 2027 sin necesidad de sustituir la abstinencia por otra…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -140,16 +210,6 @@
    "d": "2026-12-30T17:16:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/ottobre/22/La-chiesa-della-missione-a-WauAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "La Agencia Fides ha publicado su informe anual sobre misioneros y trabajadores pastorales asesinados por la violencia en todo el mundo. Entre las víctimas se…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Hombre armado huye tras disparar contra un sacerdote católico en Goa, India, durante un apagón",
-   "u": "https://www.ewtnnews.com/es/mundo/disparar-sacerdote-catolico-goa-apagon",
-   "d": "2026-12-30T17:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/662bd51f-2b72-424e-b790-8b5cf25f76d3?f=auto",
-   "r": "El P. Pradeep Correia ha trabajado con personas que luchan contra la adicción durante más de 15 años; la policía aún no ha establecido por qué alguien atacó…"
   },
   {
    "src": "vatican",
@@ -202,56 +262,6 @@
    "r": "El Papa ha aceptado la renuncia del cardenal al gobierno pastoral. Lo sustituye el misionero oblato, hasta ahora coadjutor y administrador apostólico «sede…"
   },
   {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Taizé, en Łódź: jóvenes europeos bajo el signo del encuentro y la paz",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/taize-lodz-jovenes-encuentro-paz-iglesia.html",
-   "d": "2026-12-30T11:54:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/29/jira-18.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La ciudad polaca acoge por primera vez el encuentro europeo de jóvenes promovido por la comunidad de Taizé, que llega a su 49ª edición. La oración en común,…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "El Papa agradece a los sacerdotes que trabajan en medio de las dificultades",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-gracias-a-los-sacerdotes-audiencia-general.html",
-   "d": "2026-12-30T10:20:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/30/2026-12-30-udienza-generale/1798625512267.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la audiencia general celebrada en el Aula Pablo VI, León XIV vuelve a abordar el decreto conciliar Presbyterorum Ordinis, sobre el ministerio y la vida de…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Emergencia climática: daños por más de 136 mil millones de dólares",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/emergencia-climatica-danos-paraguay-brasil-estados-unidos.html",
-   "d": "2026-12-30T10:09:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/29/08/1798527724591.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El balance de los diez fenómenos climáticos extremos más costosos del año, según el informe de Christian Aid. Mientras tanto, El Niño se acerca al punto…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Papa León: Cuba y Estados Unidos deben dialogar por el bien del pueblo cubano",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/llamado-del-papa-cuba-y-estados-unidos-deben-dialogar.html",
-   "d": "2026-12-30T09:54:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/30/2026-12-30-udienza-generale/1798624317187.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Este miércoles, durante su saludo a los peregrinos, al culminar la catequesis, el Papa León XIV manifestó su preocupación frente a las tensiones políticas y…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Fallece en México el cardenal Felipe Arizmendi Esquivel",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/fallece-en-mexico-el-cardenal-felipe-arismendi-esquivel.html",
-   "d": "2026-12-30T08:46:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/jira-01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Obispo emérito de San Cristóbal de Las Casas en México, cardenal Felipe Arizmendi, falleció este 29 de diciembre luego de un fecundo y generoso ministerio al…"
-  },
-  {
    "src": "diocesis",
    "fuente": "Diócesis de Chillán",
    "sec": "diocesis",
@@ -270,16 +280,6 @@
    "d": "2026-12-29T20:34:23.000Z",
    "img": "https://diocesisdechillan.cl/wp-content/uploads/2026/12/parroquia-cristo-r_primera-comunion-en-cris_02-225x300.jpg",
    "r": "En el marco del domingo en que la Iglesia celebra la fiesta de la Sagrada Familia, en el tiempo de Navidad, veinticinco niños y niñas de la comunidad de la…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Haití: La ONU destina 7,5 millones de dólares mientras continúa la emergencia",
-   "u": "https://www.vaticannews.va/es/mundo/news/2026-12/haiti-la-onu-destina-7-5-millones-de-dolares.html",
-   "d": "2026-12-29T17:23:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/25/03/1798164734033.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "Las Naciones Unidas siguen haciendo un llamamiento a la comunidad internacional para que aporte más recursos y establezca corredores humanitarios seguros, de…"
   },
   {
    "src": "diocesis",
