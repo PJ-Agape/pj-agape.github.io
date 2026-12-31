@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:28:58.965Z",
+ "actualizado": "2026-12-31T23:52:46.783Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,86 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "“Aún tenemos mucho que aprender de Joseph Ratzinger”",
+   "u": "https://www.ewtnnews.com/es/mundo/gallagher-aun-mucho-aprender-joseph-ratzinger",
+   "d": "2026-12-31T22:22:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/en/2025091618094_76d98cc9b296b600973bf5af3296cb08cf2e476574e6edbdc6c7e522c1cc0767_mznlcw?f=auto",
+   "r": "En la Misa por el cuarto aniversario de la muerte de Benedicto XVI, el arzobispo Paul Richard Gallagher reflexionó sobre la vigencia de las enseñanzas del…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "21 misioneros y agentes pastorales fueron asesinados en 2026, 6 de ellos en América",
+   "u": "https://www.ewtnnews.com/es/mundo/misioneros-pastorales-asesinados-2026-america",
+   "d": "2026-12-31T20:56:33.000Z",
+   "img": "https://cdn.ewtn.com/v1/3478adb5-9911-4cc4-8ae4-0ffb63e52798?f=auto",
+   "r": "Con nueve casos, África es el continente con más asesinatos de misioneros y agentes pastorales registrados en 2026. América registró seis homicidios."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "En 2027 se exhibirá la carta de Navidad que Benedicto XVI escribió al Niño Jesús en 1934",
+   "u": "https://www.ewtnnews.com/es/mundo/europa/carta-navidad-benedicto-xvi-1934",
+   "d": "2026-12-31T19:10:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/e7c61f6f-35e8-44a5-8a3f-495726db54e9?f=auto",
+   "r": "El 31 de diciembre se recuerda el fallecimiento del Papa bávaro. Una nueva exposición reunirá escritos del joven Ratzinger con motivo del centenario de su…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Cien años de Benedicto XVI: conmemoraciones en el Vaticano, Baviera y el mundo",
+   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/cien-anos-de-benedicto-xvi-conmemoraciones-en-el-vaticano.html",
+   "d": "2026-12-31T18:33:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/febbraio/28/7.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Celebraciones litúrgicas, congresos, exposiciones, conciertos, encuentros académicos y espacios de diálogo están previstos en los cinco continentes a lo largo…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "Ucrania, el obispo de Kyiv: «En Navidad hubo bombardeos y tensión, pero la vivimos con fe»",
+   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/ucrania-el-obispo-de-kyiv-en-navidad-hubo-bombardeos-y-tension.html",
+   "d": "2026-12-31T18:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/incontro-natalizio-in-una-parrocchia-a-kyiv-s-e-m-kryvytskyi.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "«También en este momento, alrededor de 30 misiles vuelan en nuestra dirección». El ordinario de la Diócesis Latina de Kyiv-Zhytomyr relata a los medios…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "TEXTO COMPLETO: Homilía del Papa León XIV en las Vísperas de Santa María, Madre de Dios",
+   "u": "https://www.ewtnnews.com/es/vaticano/homilia-papa-leon-xiv-visperas-santa-maria-madre-dios",
+   "d": "2026-12-31T18:15:04.000Z",
+   "img": "https://cdn.ewtn.com/v1/9db7da3f-2cd7-464e-a894-328989b624fd?f=auto",
+   "r": "El Papa León XIV explicó cómo la Virgen María nos enseña a reconocer la acción de Dios en nuestras vidas y a darle gracias por el año que termina."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Al concluir el 2026, León XIV invita a contemplar al Niño Jesús junto a María",
+   "u": "https://www.ewtnnews.com/es/vaticano/concluye-2026-leon-xiv-nino-jesus-maria",
+   "d": "2026-12-31T18:13:45.000Z",
+   "img": "https://cdn.ewtn.com/v1/66b875c2-ba17-4845-9770-dfe9f3bddd9c?f=auto",
+   "r": "En su homilía de fin de año en la Basílica de San Pedro, el Papa León XIV explicó cómo la Virgen María nos enseña a reconocer la acción de Dios en nuestras…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa en el Te Deum: «Con la fe de María podemos llegar a ser tejedores de esperanza»",
+   "u": "https://www.vaticannews.va/es/papa/news/2026-12/te-deum-papa-la-fe-de-maria-podemos-ser-tejedores-de-esperanza.html",
+   "d": "2026-12-31T17:00:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/31/2026-12-31-maria-santissima-madre-di-dio--primi-vespri-e-te-deum/1798736833491.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Ante el final del 2026, el Papa León XIV señaló a la Santísima Madre de Dios como paradigma de agradecimiento y alabanza. La Virgen María, «que sabe guardar…"
+  },
   {
    "src": "vatican",
    "fuente": "Vatican News",
@@ -152,56 +232,6 @@
    "r": "Te compartimos las 10 notas más leídas de este 2026 que ya termina. La última de la lista ciertamente suscitó muchas reacciones."
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Tres compromisos que la Iglesia Católica en México quiere que cada católico asuma en 2027",
-   "u": "https://www.ewtnnews.com/es/mundo/america/tres-compromisos-iglesia-catolica-2027",
-   "d": "2026-12-31T00:04:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/38edfb2f-5b16-44a2-851e-6eccbd12879f?f=auto",
-   "r": "Los obispos de México propusieron tres compromisos concretos para que todos los católicos puedan “caminar juntos” este 2027."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "10 canciones católicas de 2026 para recibir el Año Nuevo con fe y esperanza",
-   "u": "https://www.ewtnnews.com/es/mundo/canciones-en-clave-de-fe-para-recibir-el-ano-nuevo-con-alegria",
-   "d": "2026-12-30T23:21:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/19b513df-5d9c-40a2-a395-a6d652e53595?f=auto",
-   "r": "Diez canciones de artistas católicos que marcaron el 2026 y pueden ayudarte a comenzar el 2027 con fe, esperanza y gratitud a Dios."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Catedral de Santiago de Guatemala celebrará el Año Jubilar Compostelano 2027 con indulgencias",
-   "u": "https://www.ewtnnews.com/es/mundo/america/guatemala-jubilar-compostelano-2027-indulgencias",
-   "d": "2026-12-30T23:09:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/bb0eed62-3faa-4276-9cfd-960f6a144c84?f=auto",
-   "r": "El Año Jubilar Compostelano o Jacobeo se celebra en Santiago de Compostela (España) cuando la fiesta del Apóstol Santiago, 25 de julio, cae en domingo, lo que…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Erigen nuevo Santuario de la Vida en Durango para hacerle frente al aborto en México",
-   "u": "https://www.ewtnnews.com/es/vida-y-familia/santuario-vida-aborto-durango-mexico",
-   "d": "2026-12-30T22:03:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/831b0de5-bf44-4d75-bac7-e8a029d3810c?f=auto",
-   "r": "En Durango (México) se erigió un Santuario de la Vida para hacerle frente al aborto y la cultura de la muerte."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Mes a mes, las intenciones de oración de la Iglesia en Chile para 2027",
-   "u": "https://www.ewtnnews.com/es/mundo/america/intenciones-oracion-iglesia-chile-2027",
-   "d": "2026-12-30T21:02:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/cruz-shutterstock-060526-1778078178?f=auto",
-   "r": "Al igual que el Papa León XIV, la Conferencia Episcopal de Chile presentó las intenciones de oración para cada mes del 2027. En algunos meses, la Iglesia…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -230,36 +260,6 @@
    "d": "2026-12-30T15:00:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/29/image002aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "En Castel Gandolfo se expone el tapiz del siglo XVII encargado por Urbano VIII para la capilla pontificia. En los Museos Vaticanos, el misterio de Belén ocupa…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Con León soñando con viajar en un mundo sin guerra",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/con-leo-sonando-con-viajar-en-un-mundo-sin-guerra.html",
-   "d": "2026-12-30T14:53:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/foto-ugaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En la última audiencia general de 2026, los niños de la parroquia de la Sagrada Familia en el distrito de Salinella, en Tarento, donaron una caja con cartas y…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Pésame de León XIV: cardenal Arizmendi, pastor de los pueblos indígenas",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/pesame-de-leon-xiv-cardenal-arizmendi-pastor-pueblos-indigenas.html",
-   "d": "2026-12-30T12:28:49.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/jira-17.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Santo Padre expresa su pésame y cercanía a la Iglesia mexicana por el fallecimiento del cardenal Felipe Arizmendi Esquivel, \"pastor que, durante años y con…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Marruecos: monseñor Dorado sucede a López Romero en la arquidiócesis de Rabat",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/marruecos-arquidiocesis-rabat-dorado-sucede-lopez-romero.html",
-   "d": "2026-12-30T12:22:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/dicembre/28/q3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa ha aceptado la renuncia del cardenal al gobierno pastoral. Lo sustituye el misionero oblato, hasta ahora coadjutor y administrador apostólico «sede…"
   },
   {
    "src": "diocesis",
