@@ -1,19 +1,23 @@
 {
  "handle": "@magnificat.tv-fm",
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
- "via": "streams (rss 503)",
+ "via": "rss",
  "vistos": [
-  "⚡✝️ ESTRENO León XIV planta cara al cisma lefebvriano: ¿son ellos los únicos católicos verdaderos?",
-  "“Tú eres la Casa de Cristo, Recíbele” | Homilía, Octava de Navidad | P. Santiago Martín, FM",
+  "La Santa Misa de Hoy | Solemnidad de Santa María, Madre de Dios (01-01-2027) | P. Javier Martín, FM",
+  "“Empieza el año como María y con María” | Homilía, Santa María Madre de Dios | P. Santiago M",
   "Santa Misa de Hoy | Séptimo Día de la Octava de Navidad (31-12-2026) | Pbro. Santiago Martín, FM",
+  "“Tú eres la Casa de Cristo, Recíbele” | Homilía, Octava de Navidad | P. Santiago Martín, FM",
   "Homilía│ V Día de La Octava de Navidad 29.12.2026│ Pbro. Alberto Hernandez FM │ www.magnificat.tv│",
   "Santa Misa de Hoy | Sexto Día de la Octava de Navidad (30-12-2026) | Pbro. Santiago Martín, FM",
   "“Sin Reglas es Imposible vivir” | Homilía, Octava de Navidad (30-12-2026) | P. Santiago Martín, FM",
-  "Homilía│ Fiesta de los Santos Inocentes, Mártires 28.12.2026│ Pbro. Javier Martín FM│",
-  "La Santa Misa de Hoy | V día dentro de la octava de Navidad (29-12-2026) | P. Alberto Hernandez, FM"
+  "Homilía│ Fiesta de los Santos Inocentes, Mártires 28.12.2026│ Pbro. Javier Martín FM│"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
+  "2027-01-01": {
+   "id": "Obz8gsU-7nA",
+   "title": "La Santa Misa de Hoy | Solemnidad de Santa María, Madre de Dios (01-01-2027) | P. Javier Martín, FM"
+  },
   "2026-12-31": {
    "id": "IKs_mJSG0yg",
    "title": "Santa Misa de Hoy | Séptimo Día de la Octava de Navidad (31-12-2026) | Pbro. Santiago Martín, FM"
