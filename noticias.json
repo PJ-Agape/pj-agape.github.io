@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T23:52:46.783Z",
+ "actualizado": "2027-01-01T17:40:55.058Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,106 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy se celebra la Solemnidad de María Santísima, Madre de Dios",
+   "u": "https://www.ewtnnews.com/es/mundo/hoy-se-celebra-la-solemnidad-de-maria-santisima-madre-de-dios",
+   "d": "2027-01-01T17:12:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/7def5a48-7be7-47af-b5c8-d238417e6c05?f=auto",
+   "r": "El 1 de enero, primer día del año civil, es también un día de júbilo para la Iglesia Católica: el mundo cristiano celebra la Solemnidad de María Santísima,…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Pánico en Francia: Gritos de “Allah Akbar” obligan a evacuar la Catedral de Estrasburgo",
+   "u": "https://www.ewtnnews.com/es/mundo/europa/panico-francia-evacuar-catedral-estrasburgo",
+   "d": "2027-01-01T15:41:33.000Z",
+   "img": "https://cdn.ewtn.com/v1/ffaaae7a-cf77-4064-aa8b-983e99d5a775?f=auto",
+   "r": "La policía detuvo a dos hombres en Estrasburgo. Las autoridades descartaron el terrorismo y revelaron que el hombre que provocó la evacuación de la catedral…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy la Iglesia Católica celebra la Jornada Mundial de la Paz 2027",
+   "u": "https://www.ewtnnews.com/es/mundo/hoy-la-iglesia-celebra-la-jornada-mundial-de-la-paz-2025",
+   "d": "2027-01-01T13:20:08.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Leon-XIV-audiencia-general-Vatican-Media-190826_rlohd9?f=auto",
+   "r": "En su mensaje para la 60ª Jornada Mundial de la Paz, el Papa León XIV pidió prudencia ante el uso de la inteligencia artificial en el ámbito militar."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El llamamiento del Papa: Que se proteja a las comunidades cristianas de Mozambique",
+   "u": "https://www.vaticannews.va/es/papa/news/2027-01/mozambique-el-papa-que-se-proteja-el-derecho-a-la-vida-y-a-la.html",
+   "d": "2027-01-01T11:44:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/31/11/1798713710239.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Este 1 de enero, solemnidad de Santa María, Madre de Dios y Jornada Mundial de la Paz, tras el rezo de la oración mariana del Ángelus el Papa León XIV realizó…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa lamenta los ataques contra cristianos en Mozambique y pide respetar la libertad religiosa",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-ataques-cristianos-mozambique",
+   "d": "2027-01-01T11:32:39.000Z",
+   "img": "https://cdn.ewtn.com/v1/ff4f6799-bd20-4896-a3b6-6684c8753cd8?f=auto",
+   "r": "León XIV dirigió un “sentido” llamado a las autoridades para que “protejan el derecho de todos a la vida y a la libertad religiosa”."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "53 procesos de diálogo buscan restablecer la paz en el mundo",
+   "u": "https://www.vaticannews.va/es/mundo/news/2027-01/procesos-dialogo-restablecer-paz-mundo-guerra-conflicto-armado.html",
+   "d": "2027-01-01T11:30:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/monumento-da-paz-na-cidade-do-luenaaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Un centro de investigación en Cataluña, España, se dedica a estudiar las causas de los conflictos armados que remecen a las poblaciones de tantos países, con…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa invita a imitar a la Virgen María y esperar en lo que parece humanamente imposible",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-imitar-virgen-maria-esperar",
+   "d": "2027-01-01T11:11:33.000Z",
+   "img": "https://cdn.ewtn.com/v1/553f4263-f590-4500-b77f-bda85d78d7e4?f=auto",
+   "r": "El Pontífice recordó también que la paz es un don que procede de Dios."
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa en el Ángelus: La paz ya existe y es un don de Dios",
+   "u": "https://www.vaticannews.va/es/papa/news/2027-01/papa-leon-xiv-angelus-1-enero-maria-madre-de-dios-paz.html",
+   "d": "2027-01-01T11:07:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2027/01/01/12/1798802513715.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Este 1 de enero, solemnidad de Santa María, Madre de Dios, y LX Jornada Mundial de la Paz, el Papa León XIV dirigió la oración mariana del ángelus desde la…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "El Papa León XIV: La salvación nos involucra en la lucha contra las esclavitudes actuales",
+   "u": "https://www.ewtnnews.com/es/vaticano/papa-salvacion-lucha-esclavitudes-actuales",
+   "d": "2027-01-01T09:45:14.000Z",
+   "img": "https://cdn.ewtn.com/v1/293b891c-581f-4a2e-a92f-9f8af80b83f5?f=auto",
+   "r": "León XIV aseguró que existe en todo el mundo “una gran necesidad de salvación, que el culto al poder y la aceleración tecnológica no pueden garantizar de…"
+  },
+  {
+   "src": "vatican",
+   "fuente": "Vatican News",
+   "sec": "iglesia",
+   "t": "El Papa: Dios escucha, desciende y salva ¡Bienvenidos al año de gracia del Señor!",
+   "u": "https://www.vaticannews.va/es/papa/news/2027-01/papa-leon-xiv-homilia-misa-solemnidad-santa-maria-madre-de-dios.html",
+   "d": "2027-01-01T09:35:00.000Z",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2027/01/01/2027-01-01-santa-messa/1798797114495.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "r": "Este 1 de enero, solemnidad de Santa María, Madre de Dios, y LX Jornada Mundial de la Paz, el Papa León XIV presidió la Santa Misa en la Basílica de san Pedro…"
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -160,106 +260,6 @@
    "d": "2026-12-31T11:51:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/31/bxvi-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "El secretario para las Relaciones con los Estados y las Organizaciones Internacionales de la Santa Sede presidió esta mañana, 31 de diciembre, en la Basílica…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Obtén una indulgencia plenaria para el cierre del año y el inicio de 2027",
-   "u": "https://www.ewtnnews.com/es/mundo/obten-indulgencia-plenaria-para-el-cierre-del-ano-y-el-inicio-de-2025",
-   "d": "2026-12-31T11:46:27.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/creyentes-rezando-301223?f=auto",
-   "r": "Durante la víspera del 31 de diciembre y el primer día del nuevo año, la Iglesia Católica ofrece la oportunidad de obtener indulgencias plenarias, como…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "El último día del año recordamos a San Silvestre, el primer pontífice “administrador”",
-   "u": "https://www.ewtnnews.com/es/mundo/el-ultimo-dia-del-ano-recordamos-a-san-silvestre-el-primer-papa-administrador",
-   "d": "2026-12-31T11:26:54.000Z",
-   "img": "https://cdn.ewtn.com/v1/c38fcbe8-22bb-4892-8d24-5e07fff29ae9?f=auto",
-   "r": "Cada 31 de diciembre la Iglesia recuerda a San Silvestre (270-335), trigésimo tercer Papa de la Iglesia Católica. Su pontificado duró alrededor de 21 años,…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "10 historias que hicieron de 2026 un verdadero año de esperanza",
-   "u": "https://www.ewtnnews.com/es/mundo/8-historias-que-hicieron-de-2025-un-verdadero-ano-de-esperanza",
-   "d": "2026-12-31T11:00:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/Olivia_Alexandre_Hamelin_in_Lourdes_Daniel_Ibanez_fgc98d?f=auto",
-   "r": "Historias de personas que encontraron en la fe una razón para seguir adelante y compartir su esperanza con los demás."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Bajo el signo de la unidad, el 2026 de León XIV: voz de paz en un mundo herido",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-2026-viajes-mision-pontificado-paz.html",
-   "d": "2026-12-31T10:58:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/11/18/10/1794994068474.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El año de los viajes internacionales y las visitas en Italia, de la primera encíclica, de la operación en el Gemelli, de los nuevos cardenales, de los…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Francia: buscan a 2 sospechosos tras incendio que dañó iglesia católica en Lyon",
-   "u": "https://www.ewtnnews.com/es/mundo/incendio-parroquia-catolica-lyon-sospechosos",
-   "d": "2026-12-31T03:01:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/4631f572-0870-422c-8363-6854b5c0361f?f=auto",
-   "r": "Los feligreses se reunieron para la misa la mañana después del incendio con preguntas sobre lo sucedido, y su sacerdote ha estado recibiendo muchos mensajes…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Sacerdote mexicano advierte que rituales supersticiosos de Año Nuevo nacen del miedo",
-   "u": "https://www.ewtnnews.com/es/mundo/america/sacerdote-rituales-supersticiosos-ano-nuevo",
-   "d": "2026-12-31T02:07:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/cb89a248-cc96-4d60-993e-a15ba5b4dd77?f=auto",
-   "r": "Un sacerdote mexicano explica cómo los rituales y supersticiones que se realizan en Año Nuevo tienen raíz en el miedo."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Las 10 noticias más leídas de 2026",
-   "u": "https://www.ewtnnews.com/es/mundo/las-10-noticias-mas-leidas-de-2026",
-   "d": "2026-12-31T01:01:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/4549439d-9d72-471b-a698-f76440912104?f=auto",
-   "r": "Te compartimos las 10 notas más leídas de este 2026 que ya termina. La última de la lista ciertamente suscitó muchas reacciones."
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "Fides: 21 misioneros asesinados en 2026",
-   "u": "https://www.vaticannews.va/es/iglesia/news/2026-12/fides-21-misioneros-asesinados-en-2026.html",
-   "d": "2026-12-30T17:16:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/ottobre/22/La-chiesa-della-missione-a-WauAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "La Agencia Fides ha publicado su informe anual sobre misioneros y trabajadores pastorales asesinados por la violencia en todo el mundo. Entre las víctimas se…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "León XIV sobre el cardenal Herranz: Insigne canonista y devoto servidor de la Iglesia",
-   "u": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-exsequias-cardenal-herranzinsigne-canonista-servidor.html",
-   "d": "2026-12-30T16:39:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/30/2026-12-30-cappella-papale-per-le-esequie-del-signor-cardinale-j/1798648057339.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "El Papa León XIV celebró, esta tarde, en la Basílica de San Pedro, la Misa de exequias del cardenal español Julián Herranz Casado, presidente emérito del…"
-  },
-  {
-   "src": "vatican",
-   "fuente": "Vatican News",
-   "sec": "iglesia",
-   "t": "La Natividad Barberini, la Navidad tejida para el Papa",
-   "u": "https://www.vaticannews.va/es/vaticano/news/2026-12/la-natividad-barberini-la-navidad-tejida-para-el-papa.html",
-   "d": "2026-12-30T15:00:00.000Z",
-   "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/29/image002aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "r": "En Castel Gandolfo se expone el tapiz del siglo XVII encargado por Urbano VIII para la capilla pontificia. En los Museos Vaticanos, el misterio de Belén ocupa…"
   },
   {
    "src": "diocesis",
