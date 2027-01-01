@@ -1,16 +1,16 @@
 {
  "handle": "@magnificat.tv-fm",
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
- "via": "rss",
+ "via": "streams (rss 503)",
  "vistos": [
-  "Santa Misa de Hoy | Séptimo Día de la Octava de Navidad (31-12-2026) | Pbro. Santiago Martín, FM",
+  "⚡✝️ ESTRENO León XIV planta cara al cisma lefebvriano: ¿son ellos los únicos católicos verdaderos?",
   "“Tú eres la Casa de Cristo, Recíbele” | Homilía, Octava de Navidad | P. Santiago Martín, FM",
+  "Santa Misa de Hoy | Séptimo Día de la Octava de Navidad (31-12-2026) | Pbro. Santiago Martín, FM",
   "Homilía│ V Día de La Octava de Navidad 29.12.2026│ Pbro. Alberto Hernandez FM │ www.magnificat.tv│",
   "Santa Misa de Hoy | Sexto Día de la Octava de Navidad (30-12-2026) | Pbro. Santiago Martín, FM",
   "“Sin Reglas es Imposible vivir” | Homilía, Octava de Navidad (30-12-2026) | P. Santiago Martín, FM",
   "Homilía│ Fiesta de los Santos Inocentes, Mártires 28.12.2026│ Pbro. Javier Martín FM│",
-  "La Santa Misa de Hoy | V día dentro de la octava de Navidad (29-12-2026) | P. Alberto Hernandez, FM",
-  "“No le Hagas Sufrir a la Virgen” | Homilía, Octava de Navidad (29-12-2026) | P. Santiago Martín, FM"
+  "La Santa Misa de Hoy | V día dentro de la octava de Navidad (29-12-2026) | P. Alberto Hernandez, FM"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
@@ -53,10 +53,6 @@
   "2026-12-22": {
    "id": "iN74voLMZ7E",
    "title": "La Santa Misa de Hoy | Feria de Adviento (22-12-2026) | Pbro. Javier Martín, FM"
-  },
-  "2026-12-21": {
-   "id": "TfZLLVaMwHg",
-   "title": "La Santa Misa de Hoy | Feria de Adviento (21-12-2026) | Pbro. Javier Martín, FM"
   }
  }
 }
