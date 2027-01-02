@@ -3,17 +3,21 @@
  "channelId": "UCLc_sOTchYgGsTCMuXs3Duw",
  "via": "rss",
  "vistos": [
+  "“No Olvides que No eres Dios” | Homilía, Santos Basilio y Gregorio  (02-01-2027) | P. Santiago M",
+  "Santa Misa de Hoy | Santos Basilio Magno y Gregorio Nacianceno (02-01-2027) | Pbro. Santiago Martín",
   "Alarma por el abandono del catolicismo en favor del lefebvrianismo. Trump y el sufrimiento de Cuba",
   "La Santa Misa de Hoy | Solemnidad de Santa María, Madre de Dios (01-01-2027) | P. Javier Martín, FM",
   "“Empieza el año como María y con María” | Homilía, Santa María Madre de Dios | P. Santiago M",
   "Santa Misa de Hoy | Séptimo Día de la Octava de Navidad (31-12-2026) | Pbro. Santiago Martín, FM",
   "“Tú eres la Casa de Cristo, Recíbele” | Homilía, Octava de Navidad | P. Santiago Martín, FM",
-  "Homilía│ V Día de La Octava de Navidad 29.12.2026│ Pbro. Alberto Hernandez FM │ www.magnificat.tv│",
-  "Santa Misa de Hoy | Sexto Día de la Octava de Navidad (30-12-2026) | Pbro. Santiago Martín, FM",
-  "“Sin Reglas es Imposible vivir” | Homilía, Octava de Navidad (30-12-2026) | P. Santiago Martín, FM"
+  "Homilía│ V Día de La Octava de Navidad 29.12.2026│ Pbro. Alberto Hernandez FM │ www.magnificat.tv│"
  ],
  "fuente": "Magnificat TV (YouTube)",
  "days": {
+  "2027-01-02": {
+   "id": "sdFqqPdEoCY",
+   "title": "Santa Misa de Hoy | Santos Basilio Magno y Gregorio Nacianceno (02-01-2027) | Pbro. Santiago Martín"
+  },
   "2027-01-01": {
    "id": "Obz8gsU-7nA",
    "title": "La Santa Misa de Hoy | Solemnidad de Santa María, Madre de Dios (01-01-2027) | P. Javier Martín, FM"
@@ -53,10 +57,6 @@
   "2026-12-23": {
    "id": "b8xWGyyNVJU",
    "title": "Santa Misa de Hoy | Feria de Adviento (23-12-2026) | Pbro. Santiago Martín, FM"
-  },
-  "2026-12-22": {
-   "id": "iN74voLMZ7E",
-   "title": "La Santa Misa de Hoy | Feria de Adviento (22-12-2026) | Pbro. Javier Martín, FM"
   }
  }
 }

@@ -1,13 +1,6 @@
 {
  "fuente": "evangeliodeldia.org · El Libro del Pueblo de Dios",
  "days": {
-  "2026-12-31": {
-   "titulo": "7o día de la Octava de Navidad",
-   "cita": "Jn 1,1-18",
-   "frase": "De su plenitud, todos nosotros hemos participado y hemos recibido gracia sobre gracia.",
-   "reflexion": "tfIM8PXjh0U",
-   "video": "FOyfc_EI4DI"
-  },
   "2027-01-01": {
    "titulo": "Santa María, Madre de Dios",
    "cita": "Lc 2,16-21",
@@ -60,6 +53,11 @@
    "titulo": "Bautizmo del Señor",
    "cita": "Mc 1,7-11",
    "frase": "Tú eres mi Hijo muy querido, en ti tengo puesta toda mi predilección."
+  },
+  "2027-01-11": {
+   "titulo": "Lunes de la 1.ª semana del Tiempo Ordinario",
+   "cita": "Mc 1,14-20",
+   "frase": "El tiempo se ha cumplido: el Reino de Dios está cerca. Conviértanse y crean en la Buena Noticia."
   }
  }
 }
