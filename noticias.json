@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T00:03:56.277Z",
+ "actualizado": "2027-01-02T07:01:10.753Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,26 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Hoy celebramos a San Basilio Magno y a San Gregorio Nacianceno, Doctores de la Iglesia",
+   "u": "https://www.ewtnnews.com/es/mundo/santo-del-dia-2-de-enero-san-basilio-y-san-gregorio-santoral-catolico",
+   "d": "2027-01-02T05:01:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/6755639b-8de2-4b7b-a62b-030e3e4fedae?f=auto",
+   "r": "Cada 2 de enero, la Iglesia Católica celebra a dos de los primeros y más grandes Doctores de la Iglesia. Ambos vivieron durante el siglo IV y fueron cercanos…"
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Santos y festividades católicas destacadas del mes de enero 2027 según el Calendario Litúrgico",
+   "u": "https://www.ewtnnews.com/es/mundo/los-santos-y-fiestas-catolicas-mas-destacadas-del-calendario-liturgico-en-enero",
+   "d": "2027-01-02T02:52:55.000Z",
+   "img": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/santosenero?f=auto",
+   "r": ""
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -160,26 +180,6 @@
    "d": "2026-12-31T22:22:00.000Z",
    "img": "https://cdn.ewtn.com/v1/ewtn-news/en/2025091618094_76d98cc9b296b600973bf5af3296cb08cf2e476574e6edbdc6c7e522c1cc0767_mznlcw?f=auto",
    "r": "En la Misa por el cuarto aniversario de la muerte de Benedicto XVI, el arzobispo Paul Richard Gallagher reflexionó sobre la vigencia de las enseñanzas del…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "21 misioneros y agentes pastorales fueron asesinados en 2026, 6 de ellos en América",
-   "u": "https://www.ewtnnews.com/es/mundo/misioneros-pastorales-asesinados-2026-america",
-   "d": "2026-12-31T20:56:33.000Z",
-   "img": "https://cdn.ewtn.com/v1/3478adb5-9911-4cc4-8ae4-0ffb63e52798?f=auto",
-   "r": "Con nueve casos, África es el continente con más asesinatos de misioneros y agentes pastorales registrados en 2026. América registró seis homicidios."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "En 2027 se exhibirá la carta de Navidad que Benedicto XVI escribió al Niño Jesús en 1934",
-   "u": "https://www.ewtnnews.com/es/mundo/europa/carta-navidad-benedicto-xvi-1934",
-   "d": "2026-12-31T19:10:00.000Z",
-   "img": "https://cdn.ewtn.com/v1/e7c61f6f-35e8-44a5-8a3f-495726db54e9?f=auto",
-   "r": "El 31 de diciembre se recuerda el fallecimiento del Papa bávaro. Una nueva exposición reunirá escritos del joven Ratzinger con motivo del centenario de su…"
   },
   {
    "src": "vatican",
