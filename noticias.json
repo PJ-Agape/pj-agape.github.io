@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:40:55.058Z",
+ "actualizado": "2027-01-02T00:03:56.277Z",
  "fuentes": {
   "vatican": {
    "nombre": "Vatican News",
@@ -21,6 +21,36 @@
   }
  },
  "items": [
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Guía para armar el set de LEGO de la Sagrada Familia",
+   "u": "https://www.ewtnnews.com/es/mundo/america/armar-set-lego-sagrada-familia",
+   "d": "2027-01-01T21:46:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/a095766f-57fe-4424-9b2a-cadef7a52b09?f=auto",
+   "r": "El set de LEGO más grande de todos los tiempos rinde homenaje a la iglesia más alta del mundo, la Sagrada Familia, diseñada por el devoto católico Antoni Gaudí."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "Fundación pontificia regala calendario 2027 con foto que refleja el espíritu misionero de León XIV",
+   "u": "https://www.ewtnnews.com/es/mundo/america/calendario-2027-acn-misionero-leon-xiv",
+   "d": "2027-01-01T19:20:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/38deef3f-918b-4773-96d7-214dac8afcd8?f=auto",
+   "r": "La foto, tomada en 2020, muestra al entonces Obispo de Chiclayo, Mons. Robert Prevost, montado en una mula en una sola rural de la diócesis peruana."
+  },
+  {
+   "src": "aci",
+   "fuente": "ACI Prensa",
+   "sec": "iglesia",
+   "t": "¿Por qué la Iglesia en México celebrará la Epifanía el 3 de enero y no el 6?",
+   "u": "https://www.ewtnnews.com/es/mundo/america/iglesia-mexico-epifania-3-enero",
+   "d": "2027-01-01T18:04:00.000Z",
+   "img": "https://cdn.ewtn.com/v1/489ef3bf-7b07-46a4-8428-4b6a31f73412?f=auto",
+   "r": "La Epifanía del Señor es una de las dos solemnidades que la Conferencia del Episcopado Mexicano ha dispuesto que se trasladen al domingo."
+  },
   {
    "src": "aci",
    "fuente": "ACI Prensa",
@@ -172,26 +202,6 @@
    "r": "«También en este momento, alrededor de 30 misiles vuelan en nuestra dirección». El ordinario de la Diócesis Latina de Kyiv-Zhytomyr relata a los medios…"
   },
   {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "TEXTO COMPLETO: Homilía del Papa León XIV en las Vísperas de Santa María, Madre de Dios",
-   "u": "https://www.ewtnnews.com/es/vaticano/homilia-papa-leon-xiv-visperas-santa-maria-madre-dios",
-   "d": "2026-12-31T18:15:04.000Z",
-   "img": "https://cdn.ewtn.com/v1/9db7da3f-2cd7-464e-a894-328989b624fd?f=auto",
-   "r": "El Papa León XIV explicó cómo la Virgen María nos enseña a reconocer la acción de Dios en nuestras vidas y a darle gracias por el año que termina."
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Al concluir el 2026, León XIV invita a contemplar al Niño Jesús junto a María",
-   "u": "https://www.ewtnnews.com/es/vaticano/concluye-2026-leon-xiv-nino-jesus-maria",
-   "d": "2026-12-31T18:13:45.000Z",
-   "img": "https://cdn.ewtn.com/v1/66b875c2-ba17-4845-9770-dfe9f3bddd9c?f=auto",
-   "r": "En su homilía de fin de año en la Basílica de San Pedro, el Papa León XIV explicó cómo la Virgen María nos enseña a reconocer la acción de Dios en nuestras…"
-  },
-  {
    "src": "vatican",
    "fuente": "Vatican News",
    "sec": "iglesia",
@@ -210,16 +220,6 @@
    "d": "2026-12-31T14:45:00.000Z",
    "img": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/31/jira-01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "r": "Niños, mujeres embarazadas y ancianos han huido de sus hogares para escapar de los ataques y la violencia armada en el norte del país, buscando refugio en el…"
-  },
-  {
-   "src": "aci",
-   "fuente": "ACI Prensa",
-   "sec": "iglesia",
-   "t": "Año Santo Compostelano 2027: Los peregrinos tejerán “un auténtico campo de estrellas”, dice León XIV",
-   "u": "https://www.ewtnnews.com/es/mundo/espana/ano-santo-compostelano-2027-peregrinos-leon-xiv",
-   "d": "2026-12-31T14:36:45.000Z",
-   "img": "https://cdn.ewtn.com/v1/e8fdc0f9-cd95-47ec-9573-3cecb136f0f6?f=auto",
-   "r": "El Papa León XIV pidió que el Año Santo Compostelano 2027 sea “un tiempo de gracia y un revulsivo espiritual” para las comunidades cristianas."
   },
   {
    "src": "vatican",
